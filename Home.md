@@ -8,7 +8,5 @@
 * Presentation and Publications
 * Vocabularies
 
-
-
-
 [[Documentation|Documentation (Proposals, presentations, and other related documents)]].
+
