@@ -1,7 +1,7 @@
 # Mission Statement
 
 * [Documentation and Proposals](https://github.com/OHDSI/OncologyWG/wiki/Presentations-and-publications)
-* ETL
+* [ETL Documentation](https://github.com/OHDSI/OncologyWG/wiki/ETL-Documentation)
 * Forum discussions
 * Meeting Notes
 * Other Standardization Efforts
