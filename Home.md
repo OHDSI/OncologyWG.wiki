@@ -7,5 +7,5 @@
 * [Meeting Notes](https://github.com/OHDSI/OncologyWG/wiki/Forum-Discussions) 
 * [Other Standardization Efforts](https://github.com/OHDSI/OncologyWG/wiki/Forum-Discussions)  
 * [Presentation and Publications](https://github.com/OHDSI/OncologyWG/wiki/Presentations-and-publications)
-* Vocabularies
+* [Vocabularies](https://github.com/OHDSI/OncologyWG/wiki/Presentations-and-publications)
 
