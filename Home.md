@@ -8,5 +8,3 @@
 * [Presentation and Publications](https://github.com/OHDSI/OncologyWG/wiki/Presentations-and-publications)
 * Vocabularies
 
-[[Documentation|Documentation (Proposals, presentations, and other related documents)]].
-
