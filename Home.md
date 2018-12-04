@@ -1,6 +1,6 @@
 # Mission Statement
 
-* Documentation (Proposals, presentations, and other related documents)
+* Documentation and Proposals
 * ETL
 * Forum discussions
 * Meeting Notes
