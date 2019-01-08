@@ -1,0 +1,77 @@
+This document details instructions for mapping and ETLing NAACCR treatment data into the OMOP CDM.  NAACCR treatment data will be stored differently within various tumor registry software systems.  The document assumes an idealized, generic tumor registry system.  The hope is that instructions specific to actual tumor registry systems will be drafted as they are encountered by the OHDSI community.
+
+The document only currently provides an example of ETLing NAACCR treatment data with no attempt to make connections to lower level clinical events. Thus, no insertions into the EPISODE_EVENT table.  Further vocabulary work will be necessary be able to provide such examples.
+
+# Patient Identity
+
+The insertion of any NAACCR treatment data will require the mapping of patient identity from NAACCR to the OMOP PERSON table.  How this is achieved will be unique to each institution's OMOP instance.  However, in most cases NAACCR Item #2300 'Medical Record Number' will be used to map from a tumor registry patient to an OMOP Person entry.  For the purposes of this document, we will assume this mapping has occurred and been placed into a @person_id variable.
+
+# Chemotherapy Data
+
+* Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
+    
+    ```SQL
+    SELECT @episode_concept_id = c1.concept_id
+    FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
+                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+    WHERE c1.domain_id = 'Episode'
+    AND concept_relationship.relationship_id = 'Maps to'
+    AND c2.domain_id = 'Episode'
+    AND c2.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1390'
+    ```
+* Extract the value into an @naaccr_item_1390_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1390 'RX Summ--Chemo'.
+
+* Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Chemotherapy') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+
+    ```SQL
+    SELECT   @episode_object_concept_id = c1.concept_id
+           , @episode_source_concept_id = c2.concept_id
+    FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
+                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+    WHERE c1.domain_id = 'Treatment'
+    AND concept_relationship.relationship_id = 'Maps to'
+    AND c2.domain_id = 'Treatment'
+    AND c2.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1390_' || @naaccr_item_1390_value
+    ```
+* Not all possible values of NAACCR Item #1390 'RX Summ--Chemo' map to a standard Treatment concept ('Chemotherapy').  Some of NAACCR Item #1390's possible values represent the absence of a Chemotherapy treatment.  Absence of data is not represented within OMOP.
+  * If a standard Treatment concept cannot be mapped, then stop.  No entry should be inserted into the EPISODE table.
+  * If a standard Treatment concept can be mapped, then proceed.
+
+* Extract the value into an @episode_start_date variable from the column in the table in you tumor registry mapped to NAACCR Item #1220 'RX Date Chemo'.
+
+* Extract the appropriate value into an @episode_concept_type_id variable.
+
+    ```SQL
+    SELECT @episode_concept_type_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Episode Type'
+    AND concept_name = 'Pre-made treatment abstraction with no clinical events connections.'
+    ```
+* Execute the following SQL to insert an entry into the OMOP EPISODE table:
+
+    ```SQL
+     INSERT INTO EPISODE(
+                           episode_id
+                         , person_id
+                         , episode_concept_id
+                         , episode_start_date
+                         , episode_start_datetime
+                         , episode_parent_id
+                         , episode_type_concept_id
+                         , episode_source_value
+                         , episode_source_concept_id
+                        )
+     VALUES             (
+                           @next_episode_id
+                         , @person_id
+                         , @episode_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @next_episode_id
+                         , @episode_type_concept_id
+                         , @naaccr_item_1390_value
+                         , @episode_source_concept_id                   
+                        );
+    ```
