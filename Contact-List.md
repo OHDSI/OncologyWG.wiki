@@ -30,6 +30,7 @@
 *	Rachel Chee	rachelhfchee@gmail.com
 *	Rashedul Hasan	MdRashedul.Hasan@fda.hhs.gov
 *	Rimma Belenkaya	rimma.belenkaya@gmail.com
+*	Robert Miller	rmiller1@tuftsmedicalcenter.org
 *	RuiJun Chen	rc3179@cumc.columbia.edu
 *	Seng Chan You	applegna@gmail.com
 *	Shantha Bethusamy	bethusas@mskcc.org
