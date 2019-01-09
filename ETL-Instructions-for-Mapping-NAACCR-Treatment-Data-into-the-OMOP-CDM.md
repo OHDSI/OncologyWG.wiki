@@ -81,3 +81,80 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
                          , @episode_source_concept_id                   
                         );
     ```
+
+
+# Hormone Therapy  Treatment Data
+Hormone therapy treatment data in NAACCR is stored in the following NAACCR items:
+
+* NAACCR Item #1400 'RX Summ--Hormone'
+* NAACCR Item #1230 'RX Summ--Hormone'
+
+Here are the steps to map these NAACCR items into the OMOP EPISODE table.
+
+1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
+    
+    ```SQL
+    SELECT @episode_concept_id = c1.concept_id
+    FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
+                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+    WHERE c1.domain_id = 'Episode'
+    AND concept_relationship.relationship_id = 'Maps to'
+    AND c2.domain_id = 'Episode'
+    AND c2.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1390'
+    ```
+2. Extract the value into an @naaccr_item_1400_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1400 'RX Summ--Hormone'.
+
+3. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept (' 	Hormone therapy') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+
+    ```SQL
+    SELECT   @episode_object_concept_id = c1.concept_id
+           , @episode_source_concept_id = c2.concept_id
+    FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
+                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+    WHERE c1.domain_id = 'Treatment'
+    AND concept_relationship.relationship_id = 'Maps to'
+    AND c2.domain_id = 'Treatment'
+    AND c2.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1400_' || @naaccr_item_1400_value
+    ```
+4. Not all possible values of NAACCR Item #1400 'RX Summ--Hormone' map to a standard Treatment concept (' 	Hormone therapy').  Some of NAACCR Item #1400's possible values represent the absence of a Hormone therapy treatment.  Absence of data is not represented within OMOP.
+  * If a standard Treatment concept cannot be mapped, then stop.  No entry should be inserted into the EPISODE table.
+  * If a standard Treatment concept can be mapped, then proceed.
+
+5. Extract the value into an @episode_start_date variable from the column in the table in you tumor registry mapped to NAACCR Item #1230 'RX Date Hormone'.
+
+6. Extract the appropriate value into an @episode_concept_type_id variable.
+
+    ```SQL
+    SELECT @episode_concept_type_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Episode Type'
+    AND concept_name = 'Pre-made treatment abstraction with no clinical events connections.'
+    ```
+7. Execute the following SQL to insert an entry into the OMOP EPISODE table:
+
+    ```SQL
+     INSERT INTO EPISODE(
+                           episode_id
+                         , person_id
+                         , episode_concept_id
+                         , episode_start_date
+                         , episode_start_datetime
+                         , episode_parent_id
+                         , episode_type_concept_id
+                         , episode_source_value
+                         , episode_source_concept_id
+                        )
+     VALUES             (
+                           @next_episode_id
+                         , @person_id
+                         , @episode_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @next_episode_id
+                         , @episode_type_concept_id
+                         , @naaccr_item_1390_value
+                         , @episode_source_concept_id                   
+                        );
+    ```
