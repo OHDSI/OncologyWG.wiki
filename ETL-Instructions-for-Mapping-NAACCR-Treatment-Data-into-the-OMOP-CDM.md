@@ -267,7 +267,7 @@ Radiotherapy treatment data in NAACCR is stored in the following NAACCR items (g
 
 * NAACCR Item #1533 'Total Dose'
 
-Here are the steps to map these NAACCR items into the OMOP EPISODE table.
+Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables.
 
 1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
     
