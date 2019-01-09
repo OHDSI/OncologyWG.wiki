@@ -264,7 +264,7 @@ Radiotherapy treatment data in NAACCR is stored in the following NAACCR items (g
 * NAACCR Item #1524 'Phase II Radiation Primary Treatment Volume'
 * NAACCR Item #1525 'Phase II Radiation to Draining Lymph Nodes'
 * NAACCR Item #1527 'Phase II Total Dose'
-
+* NAACCR Item #1533 'Number of Phases of Rad Treatment to this Volume'
 * NAACCR Item #1533 'Total Dose'
 
 Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases, we will need to potentially create parent/child relationship entries within the EPISODE table to represent each phase.  Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables.  
