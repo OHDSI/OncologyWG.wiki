@@ -4,6 +4,8 @@ The document only currently provides an example of ETLing NAACCR treatment data 
 
 # Patient Identity
 
+
+
 The insertion of any NAACCR treatment data will require the mapping of patient identity from NAACCR to the OMOP PERSON table.  How this is achieved will be unique to each institution's OMOP instance.  However, in most cases NAACCR Item #2300 'Medical Record Number' will be used to map from a tumor registry patient to an OMOP Person entry.  For the purposes of this document, we will assume this mapping has occurred and been placed into a @person_id variable.
 
 # Chemotherapy Treatment Data
@@ -12,7 +14,7 @@ Chemotherapy treatment data in NAACCR is stored int the following NAACCR itesm:
 * NAACCR Item #1390 'RX Summ--Chemo'
 * NAACCR Item #1220 'RX Date Chemo'
 
-1  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
+1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
     
     ```SQL
     SELECT @episode_concept_id = c1.concept_id
@@ -24,9 +26,9 @@ Chemotherapy treatment data in NAACCR is stored int the following NAACCR itesm:
     AND c2.vocabulary_id = 'NAACCR'
     AND c2.concept_code = '1390'
     ```
-2 Extract the value into an @naaccr_item_1390_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1390 'RX Summ--Chemo'.
+2. Extract the value into an @naaccr_item_1390_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1390 'RX Summ--Chemo'.
 
-3 Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Chemotherapy') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+3. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Chemotherapy') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
 
     ```SQL
     SELECT   @episode_object_concept_id = c1.concept_id
@@ -39,13 +41,13 @@ Chemotherapy treatment data in NAACCR is stored int the following NAACCR itesm:
     AND c2.vocabulary_id = 'NAACCR'
     AND c2.concept_code = '1390_' || @naaccr_item_1390_value
     ```
-* Not all possible values of NAACCR Item #1390 'RX Summ--Chemo' map to a standard Treatment concept ('Chemotherapy').  Some of NAACCR Item #1390's possible values represent the absence of a Chemotherapy treatment.  Absence of data is not represented within OMOP.
+4. Not all possible values of NAACCR Item #1390 'RX Summ--Chemo' map to a standard Treatment concept ('Chemotherapy').  Some of NAACCR Item #1390's possible values represent the absence of a Chemotherapy treatment.  Absence of data is not represented within OMOP.
   * If a standard Treatment concept cannot be mapped, then stop.  No entry should be inserted into the EPISODE table.
   * If a standard Treatment concept can be mapped, then proceed.
 
-* Extract the value into an @episode_start_date variable from the column in the table in you tumor registry mapped to NAACCR Item #1220 'RX Date Chemo'.
+5. Extract the value into an @episode_start_date variable from the column in the table in you tumor registry mapped to NAACCR Item #1220 'RX Date Chemo'.
 
-* Extract the appropriate value into an @episode_concept_type_id variable.
+6. Extract the appropriate value into an @episode_concept_type_id variable.
 
     ```SQL
     SELECT @episode_concept_type_id = concept_id
@@ -53,7 +55,7 @@ Chemotherapy treatment data in NAACCR is stored int the following NAACCR itesm:
     WHERE vocabulary_id = 'Episode Type'
     AND concept_name = 'Pre-made treatment abstraction with no clinical events connections.'
     ```
-* Execute the following SQL to insert an entry into the OMOP EPISODE table:
+7. Execute the following SQL to insert an entry into the OMOP EPISODE table:
 
     ```SQL
      INSERT INTO EPISODE(
