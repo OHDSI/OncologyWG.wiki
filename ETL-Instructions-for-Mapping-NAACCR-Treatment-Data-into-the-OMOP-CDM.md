@@ -397,3 +397,66 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
                          , @naaccr_item_1532_value        
                         );
     ```
+
+14. To insert a modifier attribute NAACCR Item #1533 'Total Dose' for the EPISODE entry inserted in step 8, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Total Dose') into an @measurement_concept_id variable:
+    
+    ```SQL
+    SELECT  @measurement_concept_id = c1.concept_id
+          , @measurement_source_value = '1533'
+          , @measurement_source_concept_id = c1.concept_id
+    FROM concept c1 
+    WHERE c1.domain_id = 'Measurement'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1533'
+    ```
+10. Extract the value into an @naaccr_item_1533_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1532 'Total Dose'.
+
+11. Extract the appropriate value into an @measurement_type_concept_id variable.
+
+    ```SQL
+    SELECT @measurement_type_concept_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Meas Type'
+    AND concept_name = 'Tumor Registry'
+    ```
+
+
+11. Extract the appropriate value into an @unit_concept_id variable.
+
+    ```SQL
+    SELECT @unit_concept_id = concept_id
+    FROM concept
+    WHERE domain_id = 'Unit'
+    AND concept_name = 'cGy'
+    ```
+
+13. Execute the following SQL to insert an entry into the OMOP MEASUREMENT table:
+
+    ```SQL
+     INSERT INTO MEASUREMENT(
+                           measurement_id
+                         , person_id
+                         , measurement_concept_id
+                         , measurement_date
+                         , measurement_datetime
+                         , measurement_type_concept_id
+                         , value_as_number
+                         , unit_concept_id
+                         , measurement_source_value
+                         , measurement_source_concept_id
+                         , value_source_value
+                        )
+     VALUES             (
+                           @next_measurement_id
+                         , @person_id
+                         , @measurement_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @measurement_type_concept_id
+                         , @naaccr_item_1533_value
+                         , @unit_concept_id
+                         , @measurement_source_value
+                         , @measurement_source_concept_id
+                         , @naaccr_item_1533_value        
+                        );
+    ```
