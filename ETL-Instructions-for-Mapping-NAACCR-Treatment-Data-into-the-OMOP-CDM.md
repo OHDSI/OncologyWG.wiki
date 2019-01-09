@@ -267,7 +267,7 @@ Radiotherapy treatment data in NAACCR is stored in the following NAACCR items (g
 
 * NAACCR Item #1533 'Total Dose'
 
-Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables.
+Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases, we will need to potentially create parent/child relationship entries within the EPISODE table to represent each phase.  Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables.  
 
 1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
     
@@ -279,11 +279,11 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREME
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Episode'
     AND c2.vocabulary_id = 'NAACCR'
-    AND c2.concept_code = '1410'
+    AND c2.concept_code = '1506'
     ```
-2. Extract the value into an @naaccr_item_1410_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1410 'RX Summ--BRM'.
+2. Extract the value into an @naaccr_item_1506_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1506 'Phase I Radiation Treatment Modality'.
 
-3. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept (' 	Hormone therapy') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+3. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Radio') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
 
     ```SQL
     SELECT   @episode_object_concept_id = c1.concept_id
@@ -294,15 +294,17 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREME
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Treatment'
     AND c2.vocabulary_id = 'NAACCR'
-    AND c2.concept_code = '1410_' || @naaccr_item_1410_value
+    AND c2.concept_code = '1506_' || @naaccr_item_1506_value
     ```
-4. Not all possible values of NAACCR Item #1410 'RX Summ--BRM' map to a standard Treatment concept ('Hormone therapy').  Some of NAACCR Item #1410's possible values represent the absence of a Immunological therapy treatment.  Absence of data is not represented within OMOP.
+4. Not all possible values of NAACCR Item #1506 'Phase I Radiation Treatment Modality' map to a standard Treatment concept ('Radiotherapy').  Some of NAACCR Item #1506's possible values represent the absence of  radiotherapy treatment.  Absence of data is not represented within OMOP.
   * If a standard Treatment concept cannot be mapped, then stop.  No entry should be inserted into the EPISODE table.
   * If a standard Treatment concept can be mapped, then proceed.
 
-5. Extract the value into an @episode_start_date variable from the column in the table in you tumor registry mapped to NAACCR Item #1240 'RX Date BRM'.
+5. Extract the value into an @episode_start_date variable from the column in the table in you tumor registry mapped to NAACCR Item #1210 'RX Date Radiation'.
 
-6. Extract the appropriate value into an @episode_concept_type_id variable.
+6. Extract the value into an @episode_end_date variable from the column in the table in you tumor registry mapped to NAACCR Item #3220 'RX Date Rad Ended'.
+
+7. Extract the appropriate value into an @episode_concept_type_id variable.
 
     ```SQL
     SELECT @episode_concept_type_id = concept_id
@@ -336,3 +338,27 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREME
                          , @episode_source_concept_id                   
                         );
     ```
+8. To insert a modifier attribute of the EPISODE entry inserted in the prior step for NAACCR Item #1532 'Number of Phases of Rad Treatment to this Volume', execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Number of Phases of Rad Treatment to this Volume') into an @measurement_concept_id variable:
+    
+    ```SQL
+    SELECT  @measurement_concept_id = c1.concept_id
+          , @measurement_source_value = '1532'
+          , @measurement_source_concept_id = c1.concept_id
+    FROM concept c1 
+    WHERE c1.domain_id = 'Measurement'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1532'
+    ```
+9. Extract the value into an @naaccr_item_1532_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1532 'Number of Phases of Rad Treatment to this Volume''.
+
+10. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Meas Value concept into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+
+    ```SQL
+    SELECT   @value_as_concept_id = c1.concept_id
+           , @value_source_value = @naaccr_item_1532_value
+    FROM concept c1 
+    WHERE c1.domain_id = 'Meas Value'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c1.concept_code = '1532_' || @naaccr_item_1532_value
+
+
