@@ -7,8 +7,9 @@ The document only currently provides an example of ETLing NAACCR treatment data 
 The insertion of any NAACCR treatment data will require the mapping of patient identity from NAACCR to the OMOP PERSON table.  How this is achieved will be unique to each institution's OMOP instance.  However, in most cases NAACCR Item #2300 'Medical Record Number' will be used to map from a tumor registry patient to an OMOP Person entry.  For the purposes of this document, we will assume this mapping has occurred and been placed into a @person_id variable.
 
 # Chemotherapy Treatment Data
-Chemotherapy treatment data in NAACCR is stored in the following NAACCR items:
+Chemotherapy treatment data in NAACCR is stored in the following NAACCR items (grouped by OMOP destination table):
 
+## Episode
 * NAACCR Item #1390 'RX Summ--Chemo'
 * NAACCR Item #1220 'RX Date Chemo'
 
@@ -83,8 +84,9 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
     ```
 
 # Hormone Therapy Treatment Data
-Hormone therapy treatment data in NAACCR is stored in the following NAACCR items:
+Hormone therapy treatment data in NAACCR is stored in the following NAACCR items (grouped by OMOP destination table):
 
+## Episode
 * NAACCR Item #1400 'RX Summ--Hormone'
 * NAACCR Item #1230 'RX Date Hormone'
 
@@ -158,8 +160,9 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
                         );
     ```
 # Immunological Therapy Treatment Data
-Immunological therapy treatment data in NAACCR is stored in the following NAACCR items:
+Immunological therapy treatment data in NAACCR is stored in the following NAACCR items (grouped by OMOP destination table):
 
+## Episode
 * NAACCR Item #1410 'RX Summ--BRM'
 * NAACCR Item #1240 'RX Date BRM'
 
@@ -233,7 +236,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
                         );
     ```
 # Radiotherapy Treatment Data
-Radiotherapy treatment data in NAACCR is stored in the following NAACCR items:
+Radiotherapy treatment data in NAACCR is stored in the following NAACCR items (grouped by OMOP destination table):
 
 ## Episode
 * NAACCR Item #1506 'Phase I Radiation Treatment Modality'
@@ -242,7 +245,7 @@ Radiotherapy treatment data in NAACCR is stored in the following NAACCR items:
 * NAACCR Item #1210 'RX Date Radiation'
 * NAACCR Item #3220 'RX Date Rad Ended'
 
-##Measurement
+## Measurement
 * NAACCR Item #1501 'Phase I Dose per Fraction'
 * NAACCR Item #1502 'Phase I Radiation External Beam Planning Tech'
 * NAACCR Item #1503 'Phase I Number of Fractions'
