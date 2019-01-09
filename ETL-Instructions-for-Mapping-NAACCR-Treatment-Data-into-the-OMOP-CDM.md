@@ -7,9 +7,12 @@ The document only currently provides an example of ETLing NAACCR treatment data 
 The insertion of any NAACCR treatment data will require the mapping of patient identity from NAACCR to the OMOP PERSON table.  How this is achieved will be unique to each institution's OMOP instance.  However, in most cases NAACCR Item #2300 'Medical Record Number' will be used to map from a tumor registry patient to an OMOP Person entry.  For the purposes of this document, we will assume this mapping has occurred and been placed into a @person_id variable.
 
 # Chemotherapy Treatment Data
-Chemotherapy treatment data in NAACCR is stored NAACCR Item #1390 'RX Summ--Chemo'.
+Chemotherapy treatment data in NAACCR is stored int the following NAACCR itesm:
 
-*  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
+* NAACCR Item #1390 'RX Summ--Chemo'
+* NAACCR Item #1220 'RX Date Chemo'
+
+1  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
     
     ```SQL
     SELECT @episode_concept_id = c1.concept_id
@@ -21,9 +24,9 @@ Chemotherapy treatment data in NAACCR is stored NAACCR Item #1390 'RX Summ--Chem
     AND c2.vocabulary_id = 'NAACCR'
     AND c2.concept_code = '1390'
     ```
-* Extract the value into an @naaccr_item_1390_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1390 'RX Summ--Chemo'.
+2 Extract the value into an @naaccr_item_1390_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1390 'RX Summ--Chemo'.
 
-* Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Chemotherapy') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+3 Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Chemotherapy') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
 
     ```SQL
     SELECT   @episode_object_concept_id = c1.concept_id
