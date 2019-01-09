@@ -87,7 +87,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
 Hormone therapy treatment data in NAACCR is stored in the following NAACCR items:
 
 * NAACCR Item #1400 'RX Summ--Hormone'
-* NAACCR Item #1230 'RX Summ--Hormone'
+* NAACCR Item #1230 'RX Date Hormone'
 
 Here are the steps to map these NAACCR items into the OMOP EPISODE table.
 
