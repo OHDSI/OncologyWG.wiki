@@ -232,3 +232,104 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
                          , @episode_source_concept_id                   
                         );
     ```
+# Radiotherapy Treatment Data
+Radiotherapy treatment data in NAACCR is stored in the following NAACCR items:
+
+## Episode
+* NAACCR Item #1506 'Phase I Radiation Treatment Modality'
+* NAACCR Item #1516 'Phase II Radiation Treatment Modality'
+* NAACCR Item #1526 'Phase III Radiation Treatment Modality'
+* NAACCR Item #1210 'RX Date Radiation'
+* NAACCR Item #3220 'RX Date Rad Ended'
+
+##Measurement
+* NAACCR Item #1501 'Phase I Dose per Fraction'
+* NAACCR Item #1502 'Phase I Radiation External Beam Planning Tech'
+* NAACCR Item #1503 'Phase I Number of Fractions'
+* NAACCR Item #1504 'Phase I Radiation Primary Treatment Volume'
+* NAACCR Item #1505 'Phase I Radiation to Draining Lymph Nodes'
+* NAACCR Item #1507 'Phase I Total Dose'
+* NAACCR Item #1511 'Phase II Dose per Fraction'
+* NAACCR Item #1512 'Phase II Radiation External Beam Planning Tech'
+* NAACCR Item #1513 'Phase II Number of Fractions'
+* NAACCR Item #1514 'Phase II Radiation Primary Treatment Volume'
+* NAACCR Item #1515 'Phase II Radiation to Draining Lymph Nodes'
+* NAACCR Item #1517 'Phase II Total Dose'
+* NAACCR Item #1521 'Phase II Dose per Fraction'
+* NAACCR Item #1522 'Phase II Radiation External Beam Planning Tech'
+* NAACCR Item #1513 'Phase II Number of Fractions'
+* NAACCR Item #1524 'Phase II Radiation Primary Treatment Volume'
+* NAACCR Item #1525 'Phase II Radiation to Draining Lymph Nodes'
+* NAACCR Item #1527 'Phase II Total Dose'
+
+* NAACCR Item #1533 'Total Dose'
+
+Here are the steps to map these NAACCR items into the OMOP EPISODE table.
+
+1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
+    
+    ```SQL
+    SELECT @episode_concept_id = c1.concept_id
+    FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
+                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+    WHERE c1.domain_id = 'Episode'
+    AND concept_relationship.relationship_id = 'Maps to'
+    AND c2.domain_id = 'Episode'
+    AND c2.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1410'
+    ```
+2. Extract the value into an @naaccr_item_1410_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1410 'RX Summ--BRM'.
+
+3. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept (' 	Hormone therapy') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+
+    ```SQL
+    SELECT   @episode_object_concept_id = c1.concept_id
+           , @episode_source_concept_id = c2.concept_id
+    FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
+                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+    WHERE c1.domain_id = 'Treatment'
+    AND concept_relationship.relationship_id = 'Maps to'
+    AND c2.domain_id = 'Treatment'
+    AND c2.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1410_' || @naaccr_item_1410_value
+    ```
+4. Not all possible values of NAACCR Item #1410 'RX Summ--BRM' map to a standard Treatment concept ('Hormone therapy').  Some of NAACCR Item #1410's possible values represent the absence of a Immunological therapy treatment.  Absence of data is not represented within OMOP.
+  * If a standard Treatment concept cannot be mapped, then stop.  No entry should be inserted into the EPISODE table.
+  * If a standard Treatment concept can be mapped, then proceed.
+
+5. Extract the value into an @episode_start_date variable from the column in the table in you tumor registry mapped to NAACCR Item #1240 'RX Date BRM'.
+
+6. Extract the appropriate value into an @episode_concept_type_id variable.
+
+    ```SQL
+    SELECT @episode_concept_type_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Episode Type'
+    AND concept_name = 'Pre-made treatment abstraction with no clinical events connections.'
+    ```
+7. Execute the following SQL to insert an entry into the OMOP EPISODE table:
+
+    ```SQL
+     INSERT INTO EPISODE(
+                           episode_id
+                         , person_id
+                         , episode_concept_id
+                         , episode_start_date
+                         , episode_start_datetime
+                         , episode_parent_id
+                         , episode_type_concept_id
+                         , episode_source_value
+                         , episode_source_concept_id
+                        )
+     VALUES             (
+                           @next_episode_id
+                         , @person_id
+                         , @episode_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @next_episode_id
+                         , @episode_type_concept_id
+                         , @naaccr_item_1410_value
+                         , @episode_source_concept_id                   
+                        );
+    ```
