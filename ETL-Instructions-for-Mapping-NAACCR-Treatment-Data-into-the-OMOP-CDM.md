@@ -312,7 +312,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
     WHERE vocabulary_id = 'Episode Type'
     AND concept_name = 'Pre-made treatment abstraction with no clinical events connections.'
     ```
-7. Execute the following SQL to insert an entry into the OMOP EPISODE table:
+8. Execute the following SQL to insert an entry into the OMOP EPISODE table:
 
     ```SQL
      INSERT INTO EPISODE(
@@ -338,7 +338,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
                          , @episode_source_concept_id                   
                         );
     ```
-8. To insert a modifier attribute of the EPISODE entry inserted in the prior step for NAACCR Item #1532 'Number of Phases of Rad Treatment to this Volume', execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Number of Phases of Rad Treatment to this Volume') into an @measurement_concept_id variable:
+9. To insert a modifier attribute of the EPISODE entry inserted in the prior step for NAACCR Item #1532 'Number of Phases of Rad Treatment to this Volume', execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Number of Phases of Rad Treatment to this Volume') into an @measurement_concept_id variable:
     
     ```SQL
     SELECT  @measurement_concept_id = c1.concept_id
@@ -349,9 +349,9 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
     AND c1.vocabulary_id = 'NAACCR'
     AND c2.concept_code = '1532'
     ```
-9. Extract the value into an @naaccr_item_1532_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1532 'Number of Phases of Rad Treatment to this Volume''.
+10. Extract the value into an @naaccr_item_1532_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1532 'Number of Phases of Rad Treatment to this Volume''.
 
-10. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Meas Value concept into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+11. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Meas Value concept into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
 
     ```SQL
     SELECT   @value_as_concept_id = c1.concept_id
@@ -361,4 +361,39 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
     AND c1.vocabulary_id = 'NAACCR'
     AND c1.concept_code = '1532_' || @naaccr_item_1532_value
 
+12. Extract the appropriate value into an @measurement_type_concept_id variable.
 
+    ```SQL
+    SELECT @measurement_type_concept_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Meas Type'
+    AND concept_name = 'Tumor Registry'
+    ```
+13. Execute the following SQL to insert an entry into the OMOP MEASUREMENT table:
+
+    ```SQL
+     INSERT INTO MEASUREMENT(
+                           measurement_id
+                         , person_id
+                         , measurement_concept_id
+                         , measurement_date
+                         , measurement_datetime
+                         , measurement_type_concept_id
+                         , value_as_concept_id
+                         , measurement_source_value
+                         , measurement_source_concept_id
+                         , value_source_value
+                        )
+     VALUES             (
+                           @next_measurement_id
+                         , @person_id
+                         , @measurement_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @measurement_type_concept_id
+                         , @value_as_concept_id
+                         , @measurement_source_value
+                         , @measurement_source_concept_id
+                         , @naaccr_item_1532_value        
+                        );
+    ```
