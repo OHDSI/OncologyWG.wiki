@@ -338,7 +338,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
                          , @episode_source_concept_id                   
                         );
     ```
-9. To insert a modifier attribute of the EPISODE entry inserted in the prior step for NAACCR Item #1532 'Number of Phases of Rad Treatment to this Volume', execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Number of Phases of Rad Treatment to this Volume') into an @measurement_concept_id variable:
+9. To insert a modifier attribute NAACCR Item #1532 'Number of Phases of Rad Treatment to this Volume' for the EPISODE entry inserted in step 8, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Number of Phases of Rad Treatment to this Volume') into an @measurement_concept_id variable:
     
     ```SQL
     SELECT  @measurement_concept_id = c1.concept_id
