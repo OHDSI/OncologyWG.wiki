@@ -365,7 +365,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
     AND c1.vocabulary_id = 'NAACCR'
     AND c1.concept_code = '1532_' || @naaccr_item_1532_value
 
-12. Extract the appropriate value into an @measurement_type_concept_id variable.
+12. Extract the appropriate value into a @measurement_type_concept_id variable:
 
     ```SQL
     SELECT @measurement_type_concept_id = concept_id
@@ -415,7 +415,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
     ```
 10. Extract the value into @naaccr_item_1533_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1532 'Total Dose'.
 
-11. Extract the appropriate value into an @measurement_type_concept_id variable.
+11. Extract the appropriate value into a @measurement_type_concept_id variable:
 
     ```SQL
     SELECT @measurement_type_concept_id = concept_id
