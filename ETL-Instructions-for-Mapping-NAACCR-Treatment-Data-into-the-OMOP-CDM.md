@@ -16,7 +16,7 @@ Chemotherapy treatment data in NAACCR is stored in the following NAACCR items (g
 Here are the steps to map these NAACCR items into the OMOP EPISODE table.
 
 1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
-    
+
     ```SQL
     SELECT @episode_concept_id = c1.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
@@ -79,7 +79,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
                          , @next_episode_id
                          , @episode_type_concept_id
                          , @naaccr_item_1390_value
-                         , @episode_source_concept_id                   
+                         , @episode_source_concept_id
                         );
     ```
 
@@ -93,7 +93,7 @@ Hormone therapy treatment data in NAACCR is stored in the following NAACCR items
 Here are the steps to map these NAACCR items into the OMOP EPISODE table.
 
 1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
-    
+
     ```SQL
     SELECT @episode_concept_id = c1.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
@@ -156,7 +156,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
                          , @next_episode_id
                          , @episode_type_concept_id
                          , @naaccr_item_1400_value
-                         , @episode_source_concept_id                   
+                         , @episode_source_concept_id
                         );
     ```
 # Immunological Therapy Treatment Data
@@ -169,7 +169,7 @@ Immunological therapy treatment data in NAACCR is stored in the following NAACCR
 Here are the steps to map these NAACCR items into the OMOP EPISODE table.
 
 1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
-    
+
     ```SQL
     SELECT @episode_concept_id = c1.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
@@ -232,7 +232,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
                          , @next_episode_id
                          , @episode_type_concept_id
                          , @naaccr_item_1410_value
-                         , @episode_source_concept_id                   
+                         , @episode_source_concept_id
                         );
     ```
 # Radiotherapy Treatment Data
@@ -267,10 +267,10 @@ Radiotherapy treatment data in NAACCR is stored in the following NAACCR items (g
 * NAACCR Item #1533 'Number of Phases of Rad Treatment to this Volume'
 * NAACCR Item #1533 'Total Dose'
 
-Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases, we will need to create parent/child relationship entries within the EPISODE table to represent each phase.  We will create a top-level entry in EPISODE table that spans all phases and represents the entire radiotherapy treatment.  This top-level entry will be the parent of all radiotherapy phases.   Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables.  
+Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases, we will need to create parent/child relationship entries within the EPISODE table to represent each phase.  We will create a top-level entry in EPISODE table that spans all phases and represents the entire radiotherapy treatment.  This top-level entry will be the parent of all radiotherapy phases.   Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables.
 
 1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
-    
+
     ```SQL
     SELECT @episode_concept_id = c1.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
@@ -339,16 +339,16 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
                          , @next_episode_id
                          , @episode_type_concept_id
                          , @naaccr_item_1410_value
-                         , @episode_source_concept_id                   
+                         , @episode_source_concept_id
                         );
     ```
 9. To insert a modifier attribute NAACCR Item #1532 'Number of Phases of Rad Treatment to this Volume' for the EPISODE entry inserted in step 8, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Number of Phases of Rad Treatment to this Volume') into an @measurement_concept_id variable:
-    
+
     ```SQL
     SELECT  @measurement_concept_id = c1.concept_id
           , @measurement_source_value = '1532'
           , @measurement_source_concept_id = c1.concept_id
-    FROM concept c1 
+    FROM concept c1
     WHERE c1.domain_id = 'Measurement'
     AND c1.vocabulary_id = 'NAACCR'
     AND c2.concept_code = '1532'
@@ -360,7 +360,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
     ```SQL
     SELECT   @value_as_concept_id = c1.concept_id
            , @value_source_value = @naaccr_item_1532_value
-    FROM concept c1 
+    FROM concept c1
     WHERE c1.domain_id = 'Meas Value'
     AND c1.vocabulary_id = 'NAACCR'
     AND c1.concept_code = '1532_' || @naaccr_item_1532_value
@@ -398,17 +398,17 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
                          , @value_as_concept_id
                          , @measurement_source_value
                          , @measurement_source_concept_id
-                         , @naaccr_item_1532_value        
+                         , @naaccr_item_1532_value
                         );
     ```
 
 14. To insert a modifier attribute NAACCR Item #1533 'Total Dose' for the EPISODE entry inserted in step 8, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Total Dose') into an @measurement_concept_id variable:
-    
+
     ```SQL
     SELECT  @measurement_concept_id = c1.concept_id
           , @measurement_source_value = '1533'
           , @measurement_source_concept_id = c1.concept_id
-    FROM concept c1 
+    FROM concept c1
     WHERE c1.domain_id = 'Measurement'
     AND c1.vocabulary_id = 'NAACCR'
     AND c2.concept_code = '1533'
@@ -458,13 +458,13 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
                          , @unit_concept_id
                          , @measurement_source_value
                          , @measurement_source_concept_id
-                         , @naaccr_item_1533_value        
+                         , @naaccr_item_1533_value
                         );
     ```
 
 15. If more than one phases of radiotherapy treatment are represented in NAACCR, we will need to create child entries in the EPISODE table to represent each phase.  First we will create an entry in the EPISODE table to represent Phase 1 of the radiotherapy treatment and make it a child of the EPISODE entry created in step 8.
 Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
-    
+
     ```SQL
     SELECT @episode_concept_id = c1.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
@@ -527,6 +527,6 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
                          , @prior_episode_id
                          , @episode_type_concept_id
                          , @naaccr_item_1410_value
-                         , @episode_source_concept_id                   
+                         , @episode_source_concept_id
                         );
     ```
