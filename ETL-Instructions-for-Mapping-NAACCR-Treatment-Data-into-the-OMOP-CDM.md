@@ -649,3 +649,52 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
                          , @naaccr_item_1502_value
                         );
     ```
+36. To insert modifier attribute NAACCR Item #1503 'Phase I Number of Fractions' for the EPISODE entry inserted in step 25, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Phase I Number of Fractions') into a @measurement_concept_id variable, a @measurement_source_value variable and a @measurement_source_concept_id variable:
+
+    ```SQL
+    SELECT  @measurement_concept_id = c1.concept_id
+          , @measurement_source_value = '1503'
+          , @measurement_source_concept_id = c1.concept_id
+    FROM concept c1
+    WHERE c1.domain_id = 'Measurement'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1503'
+    ```
+37. Extract the value into @naaccr_item_1503_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1503 'Phase I Number of Fractions'.
+
+38. Extract the appropriate value into a @measurement_type_concept_id variable:
+
+    ```SQL
+    SELECT @measurement_type_concept_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Meas Type'
+    AND concept_name = 'Tumor Registry'
+    ```
+39. Execute the following SQL to insert an entry into the OMOP MEASUREMENT table:
+
+    ```SQL
+     INSERT INTO MEASUREMENT(
+                           measurement_id
+                         , person_id
+                         , measurement_concept_id
+                         , measurement_date
+                         , measurement_datetime
+                         , measurement_type_concept_id
+                         , value_as_number
+                         , measurement_source_value
+                         , measurement_source_concept_id
+                         , value_source_value
+                        )
+     VALUES             (
+                           @next_measurement_id
+                         , @person_id
+                         , @measurement_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @measurement_type_concept_id
+                         , @naaccr_item_1503_value
+                         , @measurement_source_value
+                         , @measurement_source_concept_id
+                         , @naaccr_item_1503_value
+                        );
+    ```
