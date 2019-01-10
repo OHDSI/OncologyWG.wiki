@@ -462,7 +462,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
                         );
     ```
 
-15. If more than one phases of radiotherapy treatment are represented in NAACCR, we will need to create child entries in the EPISODE table to represent each phase.  First we will create an entry in the EPISODE table to represent Phase 1 of the radiotherapy treatment and make it a child of the EPISODE entry created in step 8.
+15. If more than one phase of radiotherapy treatment are represented in NAACCR, we will need to create child entries in the EPISODE table to represent each phase.  First we will create an entry in the EPISODE table to represent Phase 1 of the radiotherapy treatment and make it a child of the EPISODE entry created in step 8.
 Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
 
     ```SQL
