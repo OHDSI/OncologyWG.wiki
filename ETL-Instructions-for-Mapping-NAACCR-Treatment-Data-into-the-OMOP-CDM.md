@@ -462,7 +462,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
                         );
     ```
 
-15. If more than one phase of radiotherapy treatment are represented in NAACCR, we will need to create child entries in the EPISODE table to represent each phase.  First we will create an entry in the EPISODE table to represent Phase 1 of the radiotherapy treatment and make it a child of the EPISODE entry created in step 8.
+15. If more than one phase of radiotherapy treatment is represented in NAACCR, we will need to create child entries in the EPISODE table to represent each phase.  First we will create an entry in the EPISODE table to represent Phase 1 of the radiotherapy treatment and make it a child of the EPISODE entry created in step 8.
 Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
 
     ```SQL
@@ -477,7 +477,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
     ```
 16. Extract the value into @naaccr_item_1506_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1506 'Phase I Radiation Treatment Modality'.
 
-17. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Radio') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+17. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Radiotherapy') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
 
     ```SQL
     SELECT   @episode_object_concept_id = c1.concept_id
@@ -504,7 +504,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
     WHERE vocabulary_id = 'Episode Type'
     AND concept_name = 'Pre-made treatment abstraction with no clinical events connections.'
     ```
-21. Execute the following SQL to insert an entry into the OMOP EPISODE table:
+21. Execute the following SQL to insert an entry into the OMOP EPISODE table (@prior_episode_id should be set to the value inserted into the 'episode_id' column in step 8):
 
     ```SQL
      INSERT INTO EPISODE(
