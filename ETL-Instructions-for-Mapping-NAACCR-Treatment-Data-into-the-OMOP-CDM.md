@@ -402,7 +402,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
                         );
     ```
 
-14. To insert modifier attribute NAACCR Item #1533 'Total Dose' for the EPISODE entry inserted in step 8, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Total Dose') into a @measurement_concept_id variable:
+14. To insert modifier attribute NAACCR Item #1533 'Total Dose' for the EPISODE entry inserted in step 8, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Total Dose') into a @measurement_concept_id variable, a @measurement_source_value variable and a @measurement_source_concept_id variable:
 
     ```SQL
     SELECT  @measurement_concept_id = c1.concept_id
