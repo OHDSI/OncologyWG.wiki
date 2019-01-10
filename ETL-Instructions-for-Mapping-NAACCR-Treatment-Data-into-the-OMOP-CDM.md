@@ -267,7 +267,7 @@ Radiotherapy treatment data in NAACCR is stored in the following NAACCR items (g
 * NAACCR Item #1533 'Number of Phases of Rad Treatment to this Volume'
 * NAACCR Item #1533 'Total Dose'
 
-Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases, we will need to create parent/child relationship entries within the EPISODE table to represent each phase.  We will create a top-level entry in EPISODE table that spans all phases and represents the entire radiotherapy treatment.  This top-level entry will be the parent of all radiotherapy phases.   Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables.
+Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases, we will need to create parent/child relationship entries within the EPISODE table to represent each phase.  We will create a top-level entry in the EPISODE table that spans all phases and represents the entire radiotherapy treatment.  This top-level entry will be the parent of all radiotherapy phases.   Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables.
 
 1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
 
