@@ -355,7 +355,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
     ```
 10. Extract the value into @naaccr_item_1532_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1532 'Number of Phases of Rad Treatment to this Volume''.
 
-11. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Meas Value concept into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+11. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Meas Value concept into an @value_as_concept_id variable and an @value_source_value variable:
 
     ```SQL
     SELECT   @value_as_concept_id = c1.concept_id
