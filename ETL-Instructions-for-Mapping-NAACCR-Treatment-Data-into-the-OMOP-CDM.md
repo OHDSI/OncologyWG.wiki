@@ -321,6 +321,8 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
                          , episode_concept_id
                          , episode_start_date
                          , episode_start_datetime
+                         , episode_end_date
+                         , episode_end_datetime
                          , episode_parent_id
                          , episode_type_concept_id
                          , episode_source_value
@@ -332,6 +334,8 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
                          , @episode_concept_id
                          , @episode_start_date
                          , @episode_start_date
+                         , @episode_end_date
+                         , @episode_end_date
                          , @next_episode_id
                          , @episode_type_concept_id
                          , @naaccr_item_1410_value
