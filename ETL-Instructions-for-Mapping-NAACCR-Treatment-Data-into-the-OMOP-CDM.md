@@ -267,7 +267,7 @@ Radiotherapy treatment data in NAACCR is stored in the following NAACCR items (g
 * NAACCR Item #1533 'Number of Phases of Rad Treatment to this Volume'
 * NAACCR Item #1533 'Total Dose'
 
-Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases, we will need to potentially create parent/child relationship entries within the EPISODE table to represent each phase.  Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables.  
+Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases, we will need to create parent/child relationship entries within the EPISODE table to represent each phase.  We will create a top-level entry in EPISODE table that spans all phases and represents the entire radiotherapy treatment.  This top-level entry will be the parent of all radiotherapy phases.   Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables.  
 
 1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
     
@@ -419,9 +419,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
     WHERE vocabulary_id = 'Meas Type'
     AND concept_name = 'Tumor Registry'
     ```
-
-
-11. Extract the appropriate value into an @unit_concept_id variable.
+12. Extract the appropriate value into an @unit_concept_id variable.
 
     ```SQL
     SELECT @unit_concept_id = concept_id
@@ -429,7 +427,6 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
     WHERE domain_id = 'Unit'
     AND concept_name = 'cGy'
     ```
-
 13. Execute the following SQL to insert an entry into the OMOP MEASUREMENT table:
 
     ```SQL
@@ -458,5 +455,74 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
                          , @measurement_source_value
                          , @measurement_source_concept_id
                          , @naaccr_item_1533_value        
+                        );
+    ```
+
+15. If more than one phases of radiotherapy treatment are represented in NAACCR, we will need to create child entries in the EPISODE table to represent each phase.  First we will create an entry in the EPISODE table to represent Phase 1 of the radiotherapy treatment and make it a child of the EPISODE entry created in step 8.
+Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
+    
+    ```SQL
+    SELECT @episode_concept_id = c1.concept_id
+    FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
+                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+    WHERE c1.domain_id = 'Episode'
+    AND concept_relationship.relationship_id = 'Maps to'
+    AND c2.domain_id = 'Episode'
+    AND c2.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1506'
+    ```
+16. Extract the value into an @naaccr_item_1506_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1506 'Phase I Radiation Treatment Modality'.
+
+17. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Radio') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+
+    ```SQL
+    SELECT   @episode_object_concept_id = c1.concept_id
+           , @episode_source_concept_id = c2.concept_id
+    FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
+                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+    WHERE c1.domain_id = 'Treatment'
+    AND concept_relationship.relationship_id = 'Maps to'
+    AND c2.domain_id = 'Treatment'
+    AND c2.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1506_' || @naaccr_item_1506_value
+    ```
+18. Not all possible values of NAACCR Item #1506 'Phase I Radiation Treatment Modality' map to a standard Treatment concept ('Radiotherapy').  Some of NAACCR Item #1506's possible values represent the absence of  radiotherapy treatment.  Absence of data is not represented within OMOP.
+  * If a standard Treatment concept cannot be mapped, then stop.  No entry should be inserted into the EPISODE table.
+  * If a standard Treatment concept can be mapped, then proceed.
+
+19. Extract the value into an @episode_start_date variable from the column in the table in you tumor registry mapped to NAACCR Item #1210 'RX Date Radiation'.
+
+20. Extract the appropriate value into an @episode_concept_type_id variable.
+
+    ```SQL
+    SELECT @episode_concept_type_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Episode Type'
+    AND concept_name = 'Pre-made treatment abstraction with no clinical events connections.'
+    ```
+21. Execute the following SQL to insert an entry into the OMOP EPISODE table:
+
+    ```SQL
+     INSERT INTO EPISODE(
+                           episode_id
+                         , person_id
+                         , episode_concept_id
+                         , episode_start_date
+                         , episode_start_datetime
+                         , episode_parent_id
+                         , episode_type_concept_id
+                         , episode_source_value
+                         , episode_source_concept_id
+                        )
+     VALUES             (
+                           @next_episode_id
+                         , @person_id
+                         , @episode_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @prior_episode_id
+                         , @episode_type_concept_id
+                         , @naaccr_item_1410_value
+                         , @episode_source_concept_id                   
                         );
     ```
