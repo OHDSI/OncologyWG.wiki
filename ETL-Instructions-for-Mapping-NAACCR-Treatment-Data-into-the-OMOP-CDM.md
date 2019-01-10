@@ -283,7 +283,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
     ```
 2. Extract the value into an @naaccr_item_1506_value variable from the column in the table in you tumor registry mapped to NAACCR Item #1506 'Phase I Radiation Treatment Modality'.
 
-3. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Radio') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+3. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Radiothearpy') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
 
     ```SQL
     SELECT   @episode_object_concept_id = c1.concept_id
