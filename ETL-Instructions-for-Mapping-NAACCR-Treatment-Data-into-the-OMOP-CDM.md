@@ -909,7 +909,8 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
   * If a standard Treatment concept cannot be mapped, then stop.  No entry should be inserted into the EPISODE table.
   * If a standard Treatment concept can be mapped, then proceed.
 
-59. NAACCR does not contain sufficient data items to be able to track the start or end of a phase II of radiotherapy.  So we will leave the episode_start_date, episode_start_datetime, episode_end_date and episode_end_datetime null.
+59. NAACCR does not contain sufficient data items to be able to track the start or end of a phase II of radiotherapy if a phase III phase is also is tracked.  So we will leave the episode_start_date, episode_start_datetime, episode_end_date and episode_end_datetime null if a phase III is tracked.  Otherwise,
+Extract the value into @episode_end_date variable from the column in the table in your tumor registry mapped to NAACCR Item #3220 'RX Date Rad Ended'.
 
 60. Extract the appropriate value into an @episode_concept_type_id variable.
 
@@ -926,6 +927,8 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
                            episode_id
                          , person_id
                          , episode_concept_id
+                         , episode_end_date
+                         , episode_end_datetime                        
                          , episode_parent_id
                          , episode_type_concept_id
                          , episode_source_value
@@ -935,6 +938,8 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
                            @next_episode_id
                          , @person_id
                          , @episode_concept_id
+                         , @episode_end_date
+                         , @episode_end_date
                          , @prior_episode_id
                          , @episode_type_concept_id
                          , @naaccr_item_1516_value
