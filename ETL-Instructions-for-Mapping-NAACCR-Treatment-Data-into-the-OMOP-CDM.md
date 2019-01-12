@@ -1288,8 +1288,6 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
                          , @naaccr_item_1517_value
                         );
     ```
---moomin
-
 91. If a phase III of radiotherapy treatment is represented in NAACCR, we will need to create child entry in the EPISODE table to represent it.  First we will create an entry in the EPISODE table to represent phase III of the radiotherapy treatment and make it a child of the EPISODE entry created in step 8.
 Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
 
