@@ -364,7 +364,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
     WHERE c1.domain_id = 'Meas Value'
     AND c1.vocabulary_id = 'NAACCR'
     AND c1.concept_code = '1532_' || @naaccr_item_1532_value
-
+    ```
 12. Extract the appropriate value into a @measurement_type_concept_id variable:
 
     ```SQL
@@ -612,7 +612,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
     WHERE c1.domain_id = 'Meas Value'
     AND c1.vocabulary_id = 'NAACCR'
     AND c1.concept_code = '1502_' || @naaccr_item_1502_value
-
+    ```
 34. Extract the appropriate value into a @measurement_type_concept_id variable:
 
     ```SQL
@@ -721,7 +721,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
     WHERE c1.domain_id = 'Meas Value'
     AND c1.vocabulary_id = 'NAACCR'
     AND c1.concept_code = '1504_' || @naaccr_item_1504_value
-
+    ```
 43. Extract the appropriate value into a @measurement_type_concept_id variable:
 
     ```SQL
@@ -780,7 +780,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
     WHERE c1.domain_id = 'Meas Value'
     AND c1.vocabulary_id = 'NAACCR'
     AND c1.concept_code = '1505_' || @naaccr_item_1505_value
-
+    ```
 48. Extract the appropriate value into a @measurement_type_concept_id variable:
 
     ```SQL
@@ -1023,7 +1023,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
     WHERE c1.domain_id = 'Meas Value'
     AND c1.vocabulary_id = 'NAACCR'
     AND c1.concept_code = '1512_' || @naaccr_item_1512_value
-
+    ```
 70. Extract the appropriate value into a @measurement_type_concept_id variable:
 
     ```SQL
@@ -1132,7 +1132,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
     WHERE c1.domain_id = 'Meas Value'
     AND c1.vocabulary_id = 'NAACCR'
     AND c1.concept_code = '1514_' || @naaccr_item_1514_value
-
+    ```
 79. Extract the appropriate value into a @measurement_type_concept_id variable:
 
     ```SQL
@@ -1191,7 +1191,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
     WHERE c1.domain_id = 'Meas Value'
     AND c1.vocabulary_id = 'NAACCR'
     AND c1.concept_code = '1515_' || @naaccr_item_1515_value
-
+    ```
 84. Extract the appropriate value into a @measurement_type_concept_id variable:
 
     ```SQL
@@ -1371,6 +1371,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
 99. Extract the value into @naaccr_item_1521_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1521 'Phase III Dose per Fraction'.
 
 100. Extract the appropriate value into a @measurement_type_concept_id variable:
+
     ```SQL
     SELECT @measurement_type_concept_id = concept_id
     FROM concept
