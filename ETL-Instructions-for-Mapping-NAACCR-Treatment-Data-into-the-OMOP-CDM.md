@@ -338,7 +338,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
                          , @episode_end_date
                          , @next_episode_id
                          , @episode_type_concept_id
-                         , @naaccr_item_1410_value
+                         , @naaccr_item_1506_value
                          , @episode_source_concept_id
                         );
     ```
@@ -526,7 +526,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
                          , @episode_start_date
                          , @prior_episode_id
                          , @episode_type_concept_id
-                         , @naaccr_item_1410_value
+                         , @naaccr_item_1506_value
                          , @episode_source_concept_id
                         );
     ```
@@ -877,7 +877,6 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
                          , @naaccr_item_1507_value
                         );
     ```
-moomim
 55. If a phase II of radiotherapy treatment is represented in NAACCR, we will need to create child entry in the EPISODE table to represent it.  First we will create an entry in the EPISODE table to represent phase II of the radiotherapy treatment and make it a child of the EPISODE entry created in step 8.
 Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
 
@@ -938,7 +937,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
                          , @episode_concept_id
                          , @prior_episode_id
                          , @episode_type_concept_id
-                         , @naaccr_item_1410_value
+                         , @naaccr_item_1516_value
                          , @episode_source_concept_id
                         );
     ```
@@ -1286,6 +1285,423 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
                          , @unit_concept_id
                          , @measurement_source_value
                          , @measurement_source_concept_id
-                         , @naaccr_item_1507_value
+                         , @naaccr_item_1517_value
+                        );
+    ```
+--moomin
+
+91. If a phase III of radiotherapy treatment is represented in NAACCR, we will need to create child entry in the EPISODE table to represent it.  First we will create an entry in the EPISODE table to represent phase III of the radiotherapy treatment and make it a child of the EPISODE entry created in step 8.
+Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
+
+    ```SQL
+    SELECT @episode_concept_id = c1.concept_id
+    FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
+                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+    WHERE c1.domain_id = 'Episode'
+    AND concept_relationship.relationship_id = 'Maps to'
+    AND c2.domain_id = 'Episode'
+    AND c2.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1526'
+    ```
+92. Extract the value into @naaccr_item_1526_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1526 'Phase III Radiation Treatment Modality'.
+
+93. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Radiotherapy') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+
+    ```SQL
+    SELECT   @episode_object_concept_id = c1.concept_id
+           , @episode_source_concept_id = c2.concept_id
+    FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
+                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+    WHERE c1.domain_id = 'Treatment'
+    AND concept_relationship.relationship_id = 'Maps to'
+    AND c2.domain_id = 'Treatment'
+    AND c2.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1526_' || @naaccr_item_1526_value
+    ```
+94. Not all possible values of NAACCR Item #1526 'Phase IIII Radiation Treatment Modality' map to a standard Treatment concept ('Radiotherapy').  Some of NAACCR Item #15@6's possible values represent the absence of  radiotherapy treatment.  Absence of data is not represented within OMOP.
+  * If a standard Treatment concept cannot be mapped, then stop.  No entry should be inserted into the EPISODE table.
+  * If a standard Treatment concept can be mapped, then proceed.
+
+95. Extract the value into @episode_end_date variable from the column in the table in your tumor registry mapped to NAACCR Item #3220 'RX Date Rad Ended'.
+
+96. Extract the appropriate value into an @episode_concept_type_id variable.
+
+    ```SQL
+    SELECT @episode_concept_type_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Episode Type'
+    AND concept_name = 'Pre-made treatment abstraction with no clinical events connections.'
+    ```
+97. Execute the following SQL to insert an entry into the OMOP EPISODE table (@prior_episode_id should be set to the value inserted into the 'episode_id' column in step 8):
+
+    ```SQL
+     INSERT INTO EPISODE(
+                           episode_id
+                         , person_id
+                         , episode_concept_id
+                         , episode_end_date
+                         , episode_end_datetime
+                         , episode_parent_id
+                         , episode_type_concept_id
+                         , episode_source_value
+                         , episode_source_concept_id
+                        )
+     VALUES             (
+                           @next_episode_id
+                         , @person_id
+                         , @episode_concept_id
+                         , @episode_end_date
+                         , @episode_end_date
+                         , @prior_episode_id
+                         , @episode_type_concept_id
+                         , @naaccr_item_1526_value
+                         , @episode_source_concept_id
+                        );
+    ```
+
+98. To insert modifier attribute NAACCR Item #1521 'Phase III Dose per Fraction' for the EPISODE entry inserted in step 25, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Phase I Dose per Fraction') into a @measurement_concept_id variable, a @measurement_source_value variable and a @measurement_source_concept_id variable:
+
+    ```SQL
+    SELECT  @measurement_concept_id = c1.concept_id
+          , @measurement_source_value = '1521'
+          , @measurement_source_concept_id = c1.concept_id
+    FROM concept c1
+    WHERE c1.domain_id = 'Measurement'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1521'
+    ```
+99. Extract the value into @naaccr_item_1521_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1521 'Phase III Dose per Fraction'.
+
+100. Extract the appropriate value into a @measurement_type_concept_id variable:
+
+    ```SQL
+    SELECT @measurement_type_concept_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Meas Type'
+    AND concept_name = 'Tumor Registry'
+    ```
+101. Extract the appropriate value into an @unit_concept_id variable.
+
+    ```SQL
+    SELECT @unit_concept_id = concept_id
+    FROM concept
+    WHERE domain_id = 'Unit'
+    AND concept_name = 'cGy'
+    ```
+102. Execute the following SQL to insert an entry into the OMOP MEASUREMENT table:
+
+    ```SQL
+     INSERT INTO MEASUREMENT(
+                           measurement_id
+                         , person_id
+                         , measurement_concept_id
+                         , measurement_date
+                         , measurement_datetime
+                         , measurement_type_concept_id
+                         , value_as_number
+                         , unit_concept_id
+                         , measurement_source_value
+                         , measurement_source_concept_id
+                         , value_source_value
+                        )
+     VALUES             (
+                           @next_measurement_id
+                         , @person_id
+                         , @measurement_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @measurement_type_concept_id
+                         , @naaccr_item_1521_value
+                         , @unit_concept_id
+                         , @measurement_source_value
+                         , @measurement_source_concept_id
+                         , @naaccr_item_1521_value
+                        );
+    ```
+103. To insert modifier attribute NAACCR Item #1522 'Phase III Radiation External Beam Planning Tech' for the EPISODE entry inserted in step 97, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Phase III Radiation External Beam Planning Tech') into a @measurement_concept_id variable, a @measurement_source_value variable and a @measurement_source_concept_id variable:
+
+    ```SQL
+    SELECT  @measurement_concept_id = c1.concept_id
+          , @measurement_source_value = '1522'
+          , @measurement_source_concept_id = c1.concept_id
+    FROM concept c1
+    WHERE c1.domain_id = 'Measurement'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1522'
+    ```
+104. Extract the value into @naaccr_item_1522_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1522 'Phase III Radiation External Beam Planning Tech'.
+
+105. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Meas Value concept into a @value_as_concept_id variable and a @value_source_value variable:
+
+    ```SQL
+    SELECT   @value_as_concept_id = c1.concept_id
+           , @value_source_value = @naaccr_item_1522_value
+    FROM concept c1
+    WHERE c1.domain_id = 'Meas Value'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c1.concept_code = '1522_' || @naaccr_item_1522_value
+
+106. Extract the appropriate value into a @measurement_type_concept_id variable:
+
+    ```SQL
+    SELECT @measurement_type_concept_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Meas Type'
+    AND concept_name = 'Tumor Registry'
+    ```
+107. Execute the following SQL to insert an entry into the OMOP MEASUREMENT table:
+
+    ```SQL
+     INSERT INTO MEASUREMENT(
+                           measurement_id
+                         , person_id
+                         , measurement_concept_id
+                         , measurement_date
+                         , measurement_datetime
+                         , measurement_type_concept_id
+                         , value_as_concept_id
+                         , measurement_source_value
+                         , measurement_source_concept_id
+                         , value_source_value
+                        )
+     VALUES             (
+                           @next_measurement_id
+                         , @person_id
+                         , @measurement_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @measurement_type_concept_id
+                         , @value_as_concept_id
+                         , @measurement_source_value
+                         , @measurement_source_concept_id
+                         , @naaccr_item_1522_value
+                        );
+    ```
+108. To insert modifier attribute NAACCR Item #1523 'Phase III Number of Fractions' for the EPISODE entry inserted in step 97, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Phase III Number of Fractions') into a @measurement_concept_id variable, a @measurement_source_value variable and a @measurement_source_concept_id variable:
+
+    ```SQL
+    SELECT  @measurement_concept_id = c1.concept_id
+          , @measurement_source_value = '1523'
+          , @measurement_source_concept_id = c1.concept_id
+    FROM concept c1
+    WHERE c1.domain_id = 'Measurement'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1523'
+    ```
+109. Extract the value into @naaccr_item_1523_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1523 'Phase III Number of Fractions'.
+
+110. Extract the appropriate value into a @measurement_type_concept_id variable:
+
+    ```SQL
+    SELECT @measurement_type_concept_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Meas Type'
+    AND concept_name = 'Tumor Registry'
+    ```
+111. Execute the following SQL to insert an entry into the OMOP MEASUREMENT table:
+
+    ```SQL
+     INSERT INTO MEASUREMENT(
+                           measurement_id
+                         , person_id
+                         , measurement_concept_id
+                         , measurement_date
+                         , measurement_datetime
+                         , measurement_type_concept_id
+                         , value_as_number
+                         , measurement_source_value
+                         , measurement_source_concept_id
+                         , value_source_value
+                        )
+     VALUES             (
+                           @next_measurement_id
+                         , @person_id
+                         , @measurement_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @measurement_type_concept_id
+                         , @naaccr_item_1523_value
+                         , @measurement_source_value
+                         , @measurement_source_concept_id
+                         , @naaccr_item_1523_value
+                        );
+    ```
+
+112. To insert modifier attribute NAACCR Item #1524 'Phase III Radiation Primary Treatment Volume' for the EPISODE entry inserted in step 97, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Phase III Radiation Primary Treatment Volume') into a @measurement_concept_id variable, a @measurement_source_value variable and a @measurement_source_concept_id variable:
+
+    ```SQL
+    SELECT  @measurement_concept_id = c1.concept_id
+          , @measurement_source_value = '1524'
+          , @measurement_source_concept_id = c1.concept_id
+    FROM concept c1
+    WHERE c1.domain_id = 'Measurement'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1524'
+    ```
+113. Extract the value into @naaccr_item_1524_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1524 'Phase III Radiation Primary Treatment Volume'.
+
+114. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Meas Value concept into a @value_as_concept_id variable and a @value_source_value variable:
+
+    ```SQL
+    SELECT   @value_as_concept_id = c1.concept_id
+           , @value_source_value = @naaccr_item_1524_value
+    FROM concept c1
+    WHERE c1.domain_id = 'Meas Value'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c1.concept_code = '1524_' || @naaccr_item_1524_value
+
+115. Extract the appropriate value into a @measurement_type_concept_id variable:
+
+    ```SQL
+    SELECT @measurement_type_concept_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Meas Type'
+    AND concept_name = 'Tumor Registry'
+    ```
+116. Execute the following SQL to insert an entry into the OMOP MEASUREMENT table:
+
+    ```SQL
+     INSERT INTO MEASUREMENT(
+                           measurement_id
+                         , person_id
+                         , measurement_concept_id
+                         , measurement_date
+                         , measurement_datetime
+                         , measurement_type_concept_id
+                         , value_as_concept_id
+                         , measurement_source_value
+                         , measurement_source_concept_id
+                         , value_source_value
+                        )
+     VALUES             (
+                           @next_measurement_id
+                         , @person_id
+                         , @measurement_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @measurement_type_concept_id
+                         , @value_as_concept_id
+                         , @measurement_source_value
+                         , @measurement_source_concept_id
+                         , @naaccr_item_1524_value
+                        );
+    ```
+117. To insert modifier attribute NAACCR Item #1525 'Phase III Radiation to Draining Lymph Nodes' for the EPISODE entry inserted in step 97, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Phase III Radiation to Draining Lymph Nodes') into a @measurement_concept_id variable, a @measurement_source_value variable and a @measurement_source_concept_id variable:
+
+    ```SQL
+    SELECT  @measurement_concept_id = c1.concept_id
+          , @measurement_source_value = '1525'
+          , @measurement_source_concept_id = c1.concept_id
+    FROM concept c1
+    WHERE c1.domain_id = 'Measurement'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1525'
+    ```
+118. Extract the value into @naaccr_item_1525_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1525 'Phase III Radiation to Draining Lymph Nodes'.
+
+119. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Meas Value concept into a @value_as_concept_id variable and a @value_source_value variable:
+
+    ```SQL
+    SELECT   @value_as_concept_id = c1.concept_id
+           , @value_source_value = @naaccr_item_1525_value
+    FROM concept c1
+    WHERE c1.domain_id = 'Meas Value'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c1.concept_code = '1525_' || @naaccr_item_1525_value
+
+120. Extract the appropriate value into a @measurement_type_concept_id variable:
+
+    ```SQL
+    SELECT @measurement_type_concept_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Meas Type'
+    AND concept_name = 'Tumor Registry'
+    ```
+121. Execute the following SQL to insert an entry into the OMOP MEASUREMENT table:
+
+    ```SQL
+     INSERT INTO MEASUREMENT(
+                           measurement_id
+                         , person_id
+                         , measurement_concept_id
+                         , measurement_date
+                         , measurement_datetime
+                         , measurement_type_concept_id
+                         , value_as_concept_id
+                         , measurement_source_value
+                         , measurement_source_concept_id
+                         , value_source_value
+                        )
+     VALUES             (
+                           @next_measurement_id
+                         , @person_id
+                         , @measurement_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @measurement_type_concept_id
+                         , @value_as_concept_id
+                         , @measurement_source_value
+                         , @measurement_source_concept_id
+                         , @naaccr_item_1525_value
+                        );
+    ```
+
+122. To insert modifier attribute NAACCR Item #1527 'Phase I Total Dose' for the EPISODE entry inserted in step 97, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Phase I Total Dose') into a @measurement_concept_id variable, a @measurement_source_value variable and a @measurement_source_concept_id variable:
+
+    ```SQL
+    SELECT  @measurement_concept_id = c1.concept_id
+          , @measurement_source_value = '1527'
+          , @measurement_source_concept_id = c1.concept_id
+    FROM concept c1
+    WHERE c1.domain_id = 'Measurement'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '1527'
+    ```
+123. Extract the value into @naaccr_item_1527_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1527 'Phase III Total Dose'.
+
+124. Extract the appropriate value into a @measurement_type_concept_id variable:
+
+    ```SQL
+    SELECT @measurement_type_concept_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Meas Type'
+    AND concept_name = 'Tumor Registry'
+    ```
+125. Extract the appropriate value into an @unit_concept_id variable.
+
+    ```SQL
+    SELECT @unit_concept_id = concept_id
+    FROM concept
+    WHERE domain_id = 'Unit'
+    AND concept_name = 'cGy'
+    ```
+126. Execute the following SQL to insert an entry into the OMOP MEASUREMENT table:
+
+    ```SQL
+     INSERT INTO MEASUREMENT(
+                           measurement_id
+                         , person_id
+                         , measurement_concept_id
+                         , measurement_date
+                         , measurement_datetime
+                         , measurement_type_concept_id
+                         , value_as_number
+                         , unit_concept_id
+                         , measurement_source_value
+                         , measurement_source_concept_id
+                         , value_source_value
+                        )
+     VALUES             (
+                           @next_measurement_id
+                         , @person_id
+                         , @measurement_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @measurement_type_concept_id
+                         , @naaccr_item_1527_value
+                         , @unit_concept_id
+                         , @measurement_source_value
+                         , @measurement_source_concept_id
+                         , @naaccr_item_1527_value
                         );
     ```
