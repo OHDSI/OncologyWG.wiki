@@ -1372,7 +1372,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
 
 100. Extract the appropriate value into a @measurement_type_concept_id variable:
 
-    ```SQL
+```SQL
     SELECT @measurement_type_concept_id = concept_id
     FROM concept
     WHERE vocabulary_id = 'Meas Type'
