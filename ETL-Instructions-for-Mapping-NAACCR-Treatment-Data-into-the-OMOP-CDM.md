@@ -1368,7 +1368,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
     AND c1.vocabulary_id = 'NAACCR'
     AND c2.concept_code = '1521'
     ```
-99. Extract the value into @naaccr_item_1521_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1521 'Phase III Dose per Fraction'.
+99. hello
 
 100. Hello
 
