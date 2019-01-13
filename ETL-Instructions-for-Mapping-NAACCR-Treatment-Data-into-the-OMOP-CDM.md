@@ -1708,3 +1708,17 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
                          , @naaccr_item_1527_value
                         );
 ```
+
+# Surgery Treatment Data
+Surgery treatment data in NAACCR/SEER is stored in the following NAACCR items (grouped by OMOP destination table):
+
+## Episode
+* NAACCR Item #1290 'RX Summ--Surg Prim Site'
+* NAACCR Item #1200 'RX Date Surgery'
+
+## Measurement
+* NAACCR Item #1320 'RX Summ--Surgical Margins'
+* NAACCR Item #3180 'RX Date Surg Disch'
+* NAACCR Item #3190 'Readm Same Hosp 30 Days'
+
+NAACCR/SEER use different sets of surgery codes for different sites.  NAACCR/SEER call these sets of codes 'Site-Specific Surgery Codes'.  NAACCR/SEER define a 'site' by a list of ICDO3 topography codes.  See here for a  SEER's crosswalk from surgery sties to ICDO3 topography codes: https://seer.cancer.gov/manuals/2018/appendixc.html. Unfortunately, NAACCR/SEER reuses the same numeric codes across different sites. For example, code '50' for the Prostate Site (ICDO3 topography codes C61.9) means 'Radical prostatectomy, NOS; total prostatectomy, NOS' and code '50' for the Breast Site (C500, C50.1, C50.2, C50.3, C50.4, C50.5, C50.6, C50.7, C50.8, C50.9) means 'Modified radical mastectomy'.
