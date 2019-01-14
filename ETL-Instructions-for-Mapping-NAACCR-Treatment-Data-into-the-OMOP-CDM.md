@@ -1721,8 +1721,20 @@ Surgery treatment data in NAACCR/SEER is stored in the following NAACCR items (g
 * NAACCR Item #3180 'RX Date Surg Disch'
 * NAACCR Item #3190 'Readm Same Hosp 30 Days'
 
-NAACCR/SEER use different sets of surgery codes for different 'sites'.  NAACCR/SEER calls these sets of surgery codes 'Site-Specific Surgery Codes'.  NAACCR/SEER define a 'site' by a list of ICDO3 topography codes.  See here for SEER's crosswalk from surgery sites to ICDO3 topography codes: https://seer.cancer.gov/manuals/2018/appendixc.html. Unfortunately, NAACCR/SEER reuses the same numeric codes across different sites. For example, code '50' for the Prostate Site (ICDO3 topography code C61.9) means 'Radical prostatectomy, NOS; total prostatectomy, NOS'.  However,  code '50' for the Breast Site (C500, C50.1, C50.2, C50.3, C50.4, C50.5, C50.6, C50.7, C50.8, C50.9) means 'Modified radical mastectomy'.  Consequently, in order to map NAACCR/SEER surgery data into the OMOP CDM, we will need to take into account the ICDO3 topography code of the surgery's tumor.
-Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables (this example will be for mapping for the Breast Site code 41 'Total (simple) mastectomy WITHOUT removal of uninvolved contralateral breast').
+NAACCR/SEER use different sets of surgery codes for different 'sites'.  NAACCR/SEER calls these sets of surgery codes 'Site-Specific Surgery Codes'.  NAACCR/SEER defines a 'site' by a list of ICDO3 topography codes.  See here for SEER's crosswalk from surgery sites to ICDO3 topography codes: https://seer.cancer.gov/manuals/2018/appendixc.html. Unfortunately, NAACCR/SEER reuses the same numeric codes across different sites. Code '50' for the Prostate Site (ICDO3 topography code C61.9) means 'Radical prostatectomy, NOS; total prostatectomy, NOS'.  However, code '50' for the Breast Site (C50.0, C50.1, C50.2, C50.3, C50.4, C50.5, C50.6, C50.7, C50.8, C50.9) means 'Modified radical mastectomy'.  Consequently, in order to map NAACCR/SEER surgery data into the OMOP CDM, we will need to take into account the ICDO3 topography code of the surgery's tumor.   This is accomplished by the OMOP vocabulary encoding the ICDO3 topography code into the concept_code column of the CONCEPT table for NAACCR surgery code entries.   For example, for the Prostate Site for code '50' 'Radical prostatectomy, NOS; total prostatectomy, NOS' this one entry:
+* '1290_C619_50'
+For example, for the Breast Site for code '50' 'Modified radical mastectomy' these 9 entries: 
+* '1290_C500_50'
+* '1290_C501_50',
+* '1290_C502_50',
+* '1290_C503_50'
+* '1290_C504_50' 
+* '1290_C505_50' 
+* '1290_C506_50' 
+* '1290_C507_50' 
+* '1290_C508_50' 
+* '1290_C509_50' 
+Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables (this example will be for mapping for the Breast Site code 41 'Total (simple) mastectomy WITHOUT removal of uninvolved contralateral breast' for ICDO3 topography code C50.1 'Central portion of breast'.
 
 1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
 
@@ -1741,7 +1753,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREME
 
 3. Extract the value into @naaccr_item_400_value variable from the column in the table in your tumor registry mapped to NAACCR Item #400 'Primary Site' for the surgery mapped in step 2.  In NAACCR/SEER, each treatment will be associated with an ICDO3 site (NAACCR Item #400 'Primary Site') and histology (NAACCR Item #522 'Histologic Type ICD-O-3') for a patient.
 
-4. Using the ICD03 topography extracted into @naaccr_item_400_value variable, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Total (simple) mastectomy WITHOUT removal of uninvolved contralateral breast') for an  into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+4. Using the NAACCR item code extracted into @naaccr_item_1290_value variable and the ICD03 topography extracted into @naaccr_item_400_value variable, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Total (simple) mastectomy WITHOUT removal of uninvolved contralateral breast') for an into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
 
 ```SQL
     SELECT   @episode_object_concept_id = c1.concept_id
