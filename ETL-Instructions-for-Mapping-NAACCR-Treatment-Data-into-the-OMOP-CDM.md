@@ -1820,9 +1820,9 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREME
     AND c1.vocabulary_id = 'NAACCR'
     AND c2.concept_code = '1320'
 ```
-68. Extract the value into @naaccr_item_1320_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1320 'RX Summ--Surgical Margins'.
+10. Extract the value into @naaccr_item_1320_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1320 'RX Summ--Surgical Margins'.
 
-69. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Meas Value concept into a @value_as_concept_id variable and a @value_source_value variable:
+11. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Meas Value concept into a @value_as_concept_id variable and a @value_source_value variable:
 
 ```SQL
     SELECT   @value_as_concept_id = c1.concept_id
@@ -1832,7 +1832,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREME
     AND c1.vocabulary_id = 'NAACCR'
     AND c1.concept_code = '1320_' || @naaccr_item_1320_value
 ```
-70. Extract the appropriate value into a @measurement_type_concept_id variable:
+12. Extract the appropriate value into a @measurement_type_concept_id variable:
 
 ```SQL
     SELECT @measurement_type_concept_id = concept_id
@@ -1840,7 +1840,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREME
     WHERE vocabulary_id = 'Meas Type'
     AND concept_name = 'Tumor Registry'
 ```
-71. Execute the following SQL to insert an entry into the OMOP MEASUREMENT table:
+13. Execute the following SQL to insert an entry into the OMOP MEASUREMENT table:
 
 ```SQL
      INSERT INTO MEASUREMENT(
