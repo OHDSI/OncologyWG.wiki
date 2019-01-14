@@ -1917,3 +1917,64 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREME
                          , @naaccr_item_3180_value
                         );
 ```
+
+
+18. To insert modifier attribute NAACCR Item #3190 'Readm Same Hosp 30 Days' for the EPISODE entry inserted in step 8, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Measurement concept ('Readm Same Hosp 30 Days') into a @measurement_concept_id variable, a @measurement_source_value variable and a @measurement_source_concept_id variable:
+
+```SQL
+    SELECT  @measurement_concept_id = c1.concept_id
+          , @measurement_source_value = '3190'
+          , @measurement_source_concept_id = c1.concept_id
+    FROM concept c1
+    WHERE c1.domain_id = 'Measurement'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c2.concept_code = '3190'
+```
+19. Extract the value into @naaccr_item_3190_value variable from the column in the table in your tumor registry mapped to NAACCR Item #3190 'Readm Same Hosp 30 Days'.
+
+20. Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Meas Value concept into a @value_as_concept_id variable and a @value_source_value variable:
+
+```SQL
+    SELECT   @value_as_concept_id = c1.concept_id
+           , @value_source_value = @naaccr_item_3190_value
+    FROM concept c1
+    WHERE c1.domain_id = 'Meas Value'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c1.concept_code = '3190_' || @naaccr_item_3190_value
+```
+21. Extract the appropriate value into a @measurement_type_concept_id variable:
+
+```SQL
+    SELECT @measurement_type_concept_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Meas Type'
+    AND concept_name = 'Tumor Registry'
+```
+22. Execute the following SQL to insert an entry into the OMOP MEASUREMENT table:
+
+```SQL
+     INSERT INTO MEASUREMENT(
+                           measurement_id
+                         , person_id
+                         , measurement_concept_id
+                         , measurement_date
+                         , measurement_datetime
+                         , measurement_type_concept_id
+                         , value_as_concept_id
+                         , measurement_source_value
+                         , measurement_source_concept_id
+                         , value_source_value
+                        )
+     VALUES             (
+                           @next_measurement_id
+                         , @person_id
+                         , @measurement_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @measurement_type_concept_id
+                         , @value_as_concept_id
+                         , @measurement_source_value
+                         , @measurement_source_concept_id
+                         , @naaccr_item_3190_value
+                        );
+```
