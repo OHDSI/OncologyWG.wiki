@@ -1756,7 +1756,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREME
 
 3. Extract the value into @naaccr_item_400_value variable from the column in the table in your tumor registry mapped to NAACCR Item #400 'Primary Site' for the surgery mapped in step 2.  In NAACCR/SEER, each treatment will be associated with an ICDO3 site (NAACCR Item #400 'Primary Site') and histology (NAACCR Item #522 'Histologic Type ICD-O-3').
 
-4. Using the NAACCR item code extracted into @naaccr_item_1290_value variable and the ICD03 topography extracted into @naaccr_item_400_value variable, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Total (simple) mastectomy WITHOUT removal of uninvolved contralateral breast') for an into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+4. Using the NAACCR item code extracted into @naaccr_item_1290_value variable and the ICD03 topography extracted into @naaccr_item_400_value variable, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Total (simple) mastectomy WITHOUT removal of uninvolved contralateral breast') into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
 
 ```SQL
     SELECT   @episode_object_concept_id = c1.concept_id
