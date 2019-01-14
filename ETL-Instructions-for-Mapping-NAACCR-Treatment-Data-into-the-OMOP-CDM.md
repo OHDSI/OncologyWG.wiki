@@ -1737,7 +1737,7 @@ And these 9 entries for the Breast Site for code '50' 'Modified radical mastecto
 * '1290_C508_50' 
 * '1290_C509_50' 
 
-Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables (this example will be for mapping for the Breast Site code 41 'Total (simple) mastectomy WITHOUT removal of uninvolved contralateral breast' for ICDO3 topography code C50.1 'Central portion of breast'.
+Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables (this example will be for mapping for the Breast Site code 41 'Total (simple) mastectomy WITHOUT removal of uninvolved contralateral breast' for ICDO3 topography code C50.1 'Central portion of breast').
 
 1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
 
