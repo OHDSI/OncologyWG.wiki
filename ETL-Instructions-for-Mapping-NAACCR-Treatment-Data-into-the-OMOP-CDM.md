@@ -1804,7 +1804,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREME
                          , @episode_start_date
                          , @next_episode_id
                          , @episode_type_concept_id
-                         , @naaccr_item_1390_value
+                         , @naaccr_item_1290_value
                          , @episode_source_concept_id
                         );
 ```
