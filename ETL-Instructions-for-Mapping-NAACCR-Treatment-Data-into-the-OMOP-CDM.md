@@ -20,7 +20,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
 ```SQL
     SELECT @episode_concept_id = c1.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Episode'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Episode'
@@ -35,7 +35,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
     SELECT   @episode_object_concept_id = c1.concept_id
            , @episode_source_concept_id = c2.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Treatment'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Treatment'
@@ -97,7 +97,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
 ```SQL
     SELECT @episode_concept_id = c1.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Episode'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Episode'
@@ -112,7 +112,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
     SELECT   @episode_object_concept_id = c1.concept_id
            , @episode_source_concept_id = c2.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Treatment'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Treatment'
@@ -173,7 +173,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
 ```SQL
     SELECT @episode_concept_id = c1.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Episode'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Episode'
@@ -188,7 +188,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
     SELECT   @episode_object_concept_id = c1.concept_id
            , @episode_source_concept_id = c2.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Treatment'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Treatment'
@@ -274,7 +274,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
 ```SQL
     SELECT @episode_concept_id = c1.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Episode'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Episode'
@@ -289,7 +289,7 @@ Because NAACCR breaks down the tracking of radiotherapy treatment into 3 phases,
     SELECT   @episode_object_concept_id = c1.concept_id
            , @episode_source_concept_id = c2.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Treatment'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Treatment'
@@ -468,7 +468,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
 ```SQL
     SELECT @episode_concept_id = c1.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Episode'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Episode'
@@ -483,7 +483,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
     SELECT   @episode_object_concept_id = c1.concept_id
            , @episode_source_concept_id = c2.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Treatment'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Treatment'
@@ -883,7 +883,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
 ```SQL
     SELECT @episode_concept_id = c1.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Episode'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Episode'
@@ -898,7 +898,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
     SELECT   @episode_object_concept_id = c1.concept_id
            , @episode_source_concept_id = c2.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Treatment'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Treatment'
@@ -1299,7 +1299,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
 ```SQL
     SELECT @episode_concept_id = c1.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Episode'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Episode'
@@ -1314,7 +1314,7 @@ Execute the following SQL against the OMOP vocabulary tables to retrieve a stand
     SELECT   @episode_object_concept_id = c1.concept_id
            , @episode_source_concept_id = c2.concept_id
     FROM concept c1 JOIN concept_relationship ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept c2           On concept_relationship.concept_id_2 = c2.concept_id
+                    JOIN concept c2           ON concept_relationship.concept_id_2 = c2.concept_id
     WHERE c1.domain_id = 'Treatment'
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Treatment'
@@ -1721,4 +1721,75 @@ Surgery treatment data in NAACCR/SEER is stored in the following NAACCR items (g
 * NAACCR Item #3180 'RX Date Surg Disch'
 * NAACCR Item #3190 'Readm Same Hosp 30 Days'
 
-NAACCR/SEER use different sets of surgery codes for different 'sites'.  NAACCR/SEER calls these sets of surgery codes 'Site-Specific Surgery Codes'.  NAACCR/SEER define a 'site' by a list of ICDO3 topography codes.  See here for SEER's crosswalk from surgery sties to ICDO3 topography codes: https://seer.cancer.gov/manuals/2018/appendixc.html. Unfortunately, NAACCR/SEER reuses the same numeric codes across different sites. For example, code '50' for the Prostate Site (ICDO3 topography code C61.9) means 'Radical prostatectomy, NOS; total prostatectomy, NOS'.  However,  code '50' for the Breast Site (C500, C50.1, C50.2, C50.3, C50.4, C50.5, C50.6, C50.7, C50.8, C50.9) means 'Modified radical mastectomy'.   Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables.
+NAACCR/SEER use different sets of surgery codes for different 'sites'.  NAACCR/SEER calls these sets of surgery codes 'Site-Specific Surgery Codes'.  NAACCR/SEER define a 'site' by a list of ICDO3 topography codes.  See here for SEER's crosswalk from surgery sites to ICDO3 topography codes: https://seer.cancer.gov/manuals/2018/appendixc.html. Unfortunately, NAACCR/SEER reuses the same numeric codes across different sites. For example, code '50' for the Prostate Site (ICDO3 topography code C61.9) means 'Radical prostatectomy, NOS; total prostatectomy, NOS'.  However,  code '50' for the Breast Site (C500, C50.1, C50.2, C50.3, C50.4, C50.5, C50.6, C50.7, C50.8, C50.9) means 'Modified radical mastectomy'.  Consequently, in order to map NAACCR/SEER surgery data into the OMOP CDM, we will need to take into account the ICDO3 topography code of the surgery's tumor.
+Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables (this example will be for mapping for the Breast Site code 41 'Total (simple) mastectomy WITHOUT removal of uninvolved contralateral breast').
+
+1.  Execute the following SQL against the OMOP vocabulary tables to retrieve a standard Episode concept ('Treatment Regimen') into an @episode_concept_id variable:
+
+```SQL
+    SELECT @episode_concept_id = c1.concept_id
+    FROM concept c1 JOIN concept_relationship     ON c1.concept_id = concept_relationship.concept_id_1
+                    JOIN concept c2               ON concept_relationship.concept_id_2 = c2.concept_id
+    WHERE c1.domain_id = 'Episode'
+    AND concept_relationship.relationship_id = 'Maps to'
+    AND c2.domain_id = 'Episode'
+    AND c2.vocabulary_id = 'NAACCR'
+    AND c2.concept_code ='1290'
+
+```
+2. Extract the value into @naaccr_item_1290_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1290 'RX Summ--Surg Prim Site'.
+
+3. Extract the value into @naaccr_item_400_value variable from the column in the table in your tumor registry mapped to NAACCR Item #400 'Primary Site' for the surgery mapped in step 2.  In NAACCR/SEER, each treatment will be associated with an ICDO3 site (NAACCR Item #400 'Primary Site') and histology (NAACCR Item #522 'Histologic Type ICD-O-3') for a patient.
+
+4. Using the ICD03 topography extracted into @naaccr_item_400_value variable, execute the following SQL against the OMOP vocabulary tables to retrieve a standard Treatment concept ('Total (simple) mastectomy WITHOUT removal of uninvolved contralateral breast') for an  into an @episode_object_concept_id variable and an @episode_source_concept_id variable:
+
+```SQL
+    SELECT   @episode_object_concept_id = c1.concept_id
+           , @episode_source_concept_id = c2.concept_id
+    FROM concept c1 JOIN concept_relationship     ON c1.concept_id = concept_relationship.concept_id_1
+                    JOIN concept_relationship cr2 ON c1.concept_id = concept_relationship.concept_id_1
+    WHERE c1.domain_id = 'Treatment'
+    AND c1.vocabulary_id = 'NAACCR'
+    AND c1.concept_code = '1290_' + @naaccr_item_400_value + '_' + @naaccr_item_1290_value
+
+```
+5. Not all possible values of NAACCR Item #1290 'RX Summ--Surg Prim Site' map to a standard Treatment concept ('Total (simple) mastectomy WITHOUT removal of uninvolved contralateral breast').  Some of NAACCR Item #1290's possible values represent the absence of a Surgery treatment.  Absence of data is not represented within OMOP.
+  * If a standard Treatment concept cannot be mapped, then stop.  No entry should be inserted into the EPISODE table.
+  * If a standard Treatment concept can be mapped, then proceed.
+
+6. Extract the value into @episode_start_date variable from the column in the table in your tumor registry mapped to NAACCR Item #1200 'RX Date Surgery'.
+
+7. Extract the appropriate value into an @episode_concept_type_id variable.
+
+```SQL
+    SELECT @episode_concept_type_id = concept_id
+    FROM concept
+    WHERE vocabulary_id = 'Episode Type'
+    AND concept_name = 'Pre-made treatment abstraction with no clinical events connections.'
+```
+8. Execute the following SQL to insert an entry into the OMOP EPISODE table:
+
+```SQL
+     INSERT INTO EPISODE(
+                           episode_id
+                         , person_id
+                         , episode_concept_id
+                         , episode_start_date
+                         , episode_start_datetime
+                         , episode_parent_id
+                         , episode_type_concept_id
+                         , episode_source_value
+                         , episode_source_concept_id
+                        )
+     VALUES             (
+                           @next_episode_id
+                         , @person_id
+                         , @episode_concept_id
+                         , @episode_start_date
+                         , @episode_start_date
+                         , @next_episode_id
+                         , @episode_type_concept_id
+                         , @naaccr_item_1390_value
+                         , @episode_source_concept_id
+                        );
+```
