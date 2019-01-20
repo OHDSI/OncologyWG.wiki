@@ -1723,19 +1723,19 @@ Surgery treatment data in NAACCR/SEER is stored in the following NAACCR items (g
 
 NAACCR/SEER use different sets of surgery codes for different 'sites'.  NAACCR/SEER calls these sets of surgery codes 'Site-Specific Surgery Codes'.  NAACCR/SEER defines a 'site' by a list of ICDO3 topography codes.  See here for SEER's crosswalk from surgery sites to ICDO3 topography codes: https://seer.cancer.gov/manuals/2018/appendixc.html. Unfortunately, NAACCR/SEER reuses the same numeric codes across different sites. Code '50' for the Prostate Site (ICDO3 topography code C61.9) means 'Radical prostatectomy, NOS; total prostatectomy, NOS'.  However, code '50' for the Breast Site (C50.0, C50.1, C50.2, C50.3, C50.4, C50.5, C50.6, C50.7, C50.9) means 'Modified radical mastectomy'.  Consequently, in order to map NAACCR/SEER surgery data into the OMOP CDM, we will need to take into account the ICDO3 topography code of the surgery's tumor.   This is accomplished by the OMOP vocabulary encoding the ICDO3 topography code into the 'concept_code' column of the CONCEPT table for NAACCR surgery code entries.  For example, this one entry for the Prostate Site for code '50' 'Radical prostatectomy, NOS; total prostatectomy, NOS':
 
-* '1290_C619_50'
+* '1290_Prostate_50'
 
 And these 9 entries for the Breast Site for code '50' 'Modified radical mastectomy' : 
 
-* '1290_C500_50'
-* '1290_C501_50',
-* '1290_C502_50',
-* '1290_C503_50'
-* '1290_C504_50' 
-* '1290_C505_50' 
-* '1290_C506_50' 
-* '1290_C508_50' 
-* '1290_C509_50' 
+* '1290_Breast_50'
+* '1290_Breast_50',
+* '1290_Breast_50',
+* '1290_Breast_50'
+* '1290_Breast_50' 
+* '1290_Breast_50' 
+* '1290_Breast_50' 
+* '1290_Breast_50' 
+* '1290_Breast_50' 
 
 Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREMENT tables (this example will be for mapping for the Breast Site code 41 'Total (simple) mastectomy WITHOUT removal of uninvolved contralateral breast' for ICDO3 topography code C50.1 'Central portion of breast').
 
@@ -1762,10 +1762,14 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE and MEASUREME
     SELECT   @episode_object_concept_id = c1.concept_id
            , @episode_source_concept_id = c2.concept_id
     FROM concept c1 JOIN concept_relationship     ON c1.concept_id = concept_relationship.concept_id_1
-                    JOIN concept_relationship cr2 ON c1.concept_id = concept_relationship.concept_id_1
+                    JOIN concept c2               ON concept_relationship.concept_id_2 = c2.concept_id                
     WHERE c1.domain_id = 'Treatment'
     AND c1.vocabulary_id = 'NAACCR'
-    AND c1.concept_code = '1290_' + @naaccr_item_400_value + '_' + @naaccr_item_1290_value
+    AND c1.concept_code = '1290_%%_' || @naaccr_item_1290_value
+    AND concept_relationship.relationship_id = 'Has Topography ICDO'
+    AND c2.vocabulary_id = 'ICDO3'
+    AND c2.concept_class_id = 'ICDO Topography'
+    AND c2.concept_code = @naaccr_item_400_value
 
 ```
 5. Not all possible values of NAACCR Item #1290 'RX Summ--Surg Prim Site' map to a standard Treatment concept ('Total (simple) mastectomy WITHOUT removal of uninvolved contralateral breast').  Some of NAACCR Item #1290's possible values represent the absence of a Surgery treatment.  Absence of data is not represented within OMOP.
