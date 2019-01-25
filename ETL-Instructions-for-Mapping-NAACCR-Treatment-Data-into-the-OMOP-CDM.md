@@ -102,7 +102,7 @@ Here are the steps to map these NAACCR items into the OMOP EPISODE table.
     AND concept_relationship.relationship_id = 'Maps to'
     AND c2.domain_id = 'Episode'
     AND c2.vocabulary_id = 'NAACCR'
-    AND c2.concept_code = '1390'
+    AND c2.concept_code = '1400'
 ```
 2. Extract the value into @naaccr_item_1400_value variable from the column in the table in your tumor registry mapped to NAACCR Item #1400 'RX Summ--Hormone'.
 
