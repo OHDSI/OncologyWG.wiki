@@ -13,7 +13,7 @@ Cancer diagnoses are usually represented by a combination of ICD-O-3 histology a
     AND VOCABULARY_ID = ‘ICDO3’
     ```
    The resulting value 36517865 will be stored in the CONDITION_OCCURRENCE.CONDITION_SOURCE_CONCEPT_ID field and    will be used in mapping to a standard SNOMED code (next section).
-3. 1.	Extract value of STANDARD CONCEPT ID 
+3. Extract value of STANDARD CONCEPT ID 
 Source concept ID of the combined histology/topography code is mapped to a standard concept ID in the CONCEPT_RELATIONSHIP table. The following SQL shows how to extract its value for the above example:
     ```
     SELECT CONCEPT_ID_2
