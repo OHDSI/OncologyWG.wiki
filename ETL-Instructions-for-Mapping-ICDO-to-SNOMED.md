@@ -21,7 +21,7 @@ Source concept ID of the combined histology/topography code is mapped to a stand
     WHERE CONCEPT_ID_1 = 36517865
     AND RELATIONSHIP_ID = 'Is a'
     ```
-    The resulting value [4158563] will be stored in the CONDITION_OCCURRENCE.CONDITION_ CONCEPT_ID field and/or the EPISODE.EPISODE_OBJECT_CONCEPT_ID.
+    The resulting value [4158563] will be stored in the CONDITION_OCCURRENCE.CONDITION_CONCEPT_ID field and/or the EPISODE.EPISODE_OBJECT_CONCEPT_ID.
 
 # INCOMPLETE ICD-O SOURCE CODES
 In some cases when the source data are incomplete, apply the following approach.
