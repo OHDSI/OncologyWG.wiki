@@ -1,5 +1,5 @@
 1.	Team discussed and agreed upon the scope of Milestone #1 - Rerun symposium plots with expanded participation.
-Refer to the link https://github.com/OHDSI/OncologyWG/milestones for the scope of the project.
+Refer to the link https://github.com/OHDSI/OncologyWG/milestone/4 for the scope of the project.
 2.	Team agreed upon all the tasks included in Milestone #1. Refer to the link https://github.com/OHDSI/OncologyWG/milestone/4 for all the tasks included in this milestone.
 3.	The goal with Milestone #1 is to rerun and validate with as many tumor registry sites as possible. 
 4.	For Milestone #2 - Creating standard vocabularies for diagnostic modifiers, a decision was made to discuss the outreach plan to work with NAACCR, Caps, IMO, OROT, HemOnc to incorporate/sync their vocabularies into OMOP. This task will be the first agenda item to be discussed in the Outreach/Research subgroup meeting to be held on Tue, 10/15 at 10AM. Following which we can confirm the tasks for Milestone #2. 
