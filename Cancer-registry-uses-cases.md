@@ -20,13 +20,13 @@
                 (2) Compare tumor registry chemo with identified chemo regimens
                 (3) Validate identified chemo regimens against Beacon
 ##         Current: 
-###             (1) Compare uptake of newer medications vs. older medications
-###             (2) Number of medications taken daily by a cancer patient in the 
+                (1) Compare uptake of newer medications vs. older medications
+                (2) Number of medications taken daily by a cancer patient in the 
 ##         Future: 
-###             (1) Speed of drug administrations and the risk of allergic reaction/rejection
-###             (2) Reducing time of administration
-###             (3) Comparative effectiveness of adhering to the administration rules vs deviations
+                (1) Speed of drug administrations and the risk of allergic reaction/rejection
+                (2) Reducing time of administration
+                (3) Comparative effectiveness of adhering to the administration rules vs deviations
 
 # 5.	Disease progression
-##         (1)	Invite PPRISSM? (Jeremy)
-##         (2)	Flatiron PRW?
+           (1)	Invite PPRISSM? (Jeremy)
+           (2)	Flatiron PRW?
