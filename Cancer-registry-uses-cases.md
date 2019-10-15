@@ -16,9 +16,9 @@
 
 # 4. Treatments (drug) 
 ##         Complete: 
-###             (1) Identify treatment regimens
-###             (2) Compare tumor registry chemo with identified chemo regimens
-###             (3) Validate identified chemo regimens against Beacon
+                (1) Identify treatment regimens
+                (2) Compare tumor registry chemo with identified chemo regimens
+                (3) Validate identified chemo regimens against Beacon
 ##         Current: 
 ###             (1) Compare uptake of newer medications vs. older medications
 ###             (2) Number of medications taken daily by a cancer patient in the 
