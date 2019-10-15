@@ -28,5 +28,7 @@
                 (3) Comparative effectiveness of adhering to the administration rules vs deviations
 
 # 5.	Disease progression
-           (1)	Invite PPRISSM? (Jeremy)
-           (2)	Flatiron PRW?
+##         Current:
+                (1)	Invite PPRISSM? (Jeremy)
+##         Future:
+                (1)	Flatiron PRW?
