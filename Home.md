@@ -17,5 +17,4 @@
 
 # CDM/Vocabulary Subgroup
 
-* [CDM/Vocabulary Subgroup Meeting Notes](https://github.com/OHDSI/OncologyWG/wiki/Outreach-Research-Subgroup-Meeting-(10-15-2019))
-* [Cancer registry use Cases for validating extended Oncology CDM ](https://github.com/OHDSI/OncologyWG/wiki/Cancer-registry-uses-cases)
+* [CDM/Vocabulary Subgroup Meeting Notes](https://github.com/OHDSI/OncologyWG/wiki/CDM-Vocabulary-Subgroup-Meeting)
