@@ -6,7 +6,7 @@
 
 # Outreach/Research Subgroup
 
-* [Outreach/Research Subgroup Meeting Notes 10/15/2019](https://github.com/OHDSI/OncologyWG/wiki/Meeting-Notes)
+* [Outreach/Research Subgroup Meeting Notes](https://github.com/OHDSI/OncologyWG/wiki/Meeting-Notes)
 * [Cancer registry use Cases for validating extended Oncology CDM ](https://github.com/OHDSI/OncologyWG/wiki/Cancer-registry-uses-cases)
 
 
