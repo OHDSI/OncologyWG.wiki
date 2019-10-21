@@ -4,6 +4,8 @@
  <col width=232 style='mso-width-source:userset;mso-width-alt:8484;width:174pt'>
  <col width=141 style='mso-width-source:userset;mso-width-alt:5156;width:106pt'>
  <col width=191 style='mso-width-source:userset;mso-width-alt:6985;width:143pt'>
+ <col width=191 style='mso-width-source:userset;mso-width-alt:6985;width:143pt'>
+ <col width=191 style='mso-width-source:userset;mso-width-alt:6985;width:143pt'>
  <tr height=20 style='height:15.0pt'>
   <td height=20 width=108 style='height:15.0pt;width:81pt'>Outreach Opportunity</td>
   <td width=232 style='width:174pt'>Use Case/Data</td>
