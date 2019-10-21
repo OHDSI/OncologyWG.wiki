@@ -9,22 +9,22 @@
 <td>Issue</td>
  </tr>
  <tr >
-  <td height=20 style='height:15.0pt'>JCO CCI Special Edition</td>
+  <td>JCO CCI Special Edition</td>
   <td>Data – Cancer classification system</td>
-  <td align=right>Peter Yu</td>
-  <td align=right>Peter.Yu@hhchealth.org</td>
-  <td align=right>Christian (and Dima?) will get back to them</td>
-  <td align=right>Harmonizing and integrating data representation structures is a foundational necessity. </td>
+  <td>Peter Yu</td>
+  <td>Peter.Yu@hhchealth.org</td>
+  <td>Christian (and Dima?) will get back to them</td>
+  <td>Harmonizing and integrating data representation structures is a foundational necessity. </td>
  </tr>
- <tr height=20 style='height:15.0pt'>
-  <td height=20 style='height:15.0pt'>IMO</td>
+ <tr >
+  <td >IMO</td>
   <td>Data – Cancer classification system</td>
-  <td align=right>Andy Kanter</td>
-  <td align=right></td>
-  <td align=right>Christian (and Dima?) will get back to them</td>
-  <td align=right>Harmonizing and integrating data representation structures is a foundational necessity. </td>
+  <td >Andy Kanter</td>
+  <td ></td>
+  <td >Christian (and Dima?) will get back to them</td>
+  <td >Harmonizing and integrating data representation structures is a foundational necessity. </td>
  </tr>
-<tr height=20 style='height:15.0pt'>
+<tr >
   <td height=20 style='height:15.0pt'>EU opportunity to run extended Oncology CDM (Tumor registry)</td>
   <td>Data - Tumor registry</td>
   <td align=right>Michael Gurley</td>
