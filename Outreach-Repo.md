@@ -148,6 +148,7 @@
 <td align=right>Joseph	</td>
 <td align=right>joseph.finkelstein@mssm.edu</td>	
 <td align=right>Christian</td>
+<td align=right></td>
 </tr>
 <tr height=20 style='height:15.0pt'>
 <td align=right>Montefiore	</td>
@@ -155,6 +156,7 @@
 <td align=right>Parsa	</td>
 <td align=right>Parsa.mirhaji@einstein.yu.edu	</td>
 <td align=right>Christian</td>
+<td align=right></td>
 </tr>
 <tr height=20 style='height:15.0pt'>
 <td align=right>PIONEER	</td>
@@ -162,6 +164,7 @@
 <td align=right>Tom	</td>
 <td align=right>thomas.abbott@astellas.com	</td>
 <td align=right>Christian</td>
+<td align=right></td>
 </tr>
 <tr height=20 style='height:15.0pt'>
 <td align=right>HARMONY	</td>
@@ -169,20 +172,31 @@
 <td align=right>Santiago	</td>
 <td align=right>harmonyoffice@ibsal.es	</td>
 <td align=right>Christian</td>
+<td align=right></td>
 </tr>
 <tr height=20 style='height:15.0pt'>
 <td align=right>MCOD	</td>
 <td align=right>Data – Cancer classification system</td>
+<td align=right></td>
+<td align=right></td>
+<td align=right></td>
+<td align=right></td>
+
 </tr>	
 <tr height=20 style='height:15.0pt'>		
 <td align=right>Columbia	</td>
 <td align=right>Data		</td>
+<td align=right></td>
+<td align=right></td>
+<td align=right></td>
+<td align=right></td>
 </tr>
 <tr height=20 style='height:15.0pt'>	
 <td align=right>Ideker Lab UC San Diego	Methods	</td>
 <td align=right>Dexter	</td>
 <td align=right>dexterpratt.bio@gmail.com	</td>
 <td align=right>Christian</td>
+<td align=right></td>
 </tr>
 <tr height=20 style='height:15.0pt'>
 <td align=right>Vibhor Gupta	</td>
@@ -190,6 +204,7 @@
 <td align=right>Vibhor	
 <td align=right>vgupta@pangaeadata.ai	</td>
 <td align=right>Christian</td>
+<td align=right></td>
 </tr>
 <tr height=20 style='height:15.0pt'>
 <td align=right>
