@@ -25,15 +25,15 @@
   <td >Harmonizing and integrating data representation structures is a foundational necessity. </td>
  </tr>
 <tr >
-  <td height=20 style='height:15.0pt'>EU opportunity to run extended Oncology CDM (Tumor registry)</td>
+  <td>EU opportunity to run extended Oncology CDM (Tumor registry)</td>
   <td>Data - Tumor registry</td>
   <td align=right>Michael Gurley</td>
   <td align=right></td>
   <td align=right>Michael Gurley</td>
   <td align=right>Bring in all of CAPRICORN’s data?</td>
  </tr>
-<tr height=20 style='height:15.0pt'>
-  <td height=20 style='height:15.0pt'>Korean to run extended Oncology</td>
+<tr >
+  <td >Korean to run extended Oncology</td>
   <td>Use Case/Data - Tumor registry</td>
   <td align=right>Chang</td>
   <td align=right>sehee.chang@evidnet.co.kr
@@ -41,8 +41,8 @@
   <td align=right>Andrew</td>
   <td align=right></td>
  </tr>
-<tr height=20 style='height:15.0pt'>
-  <td height=20 style='height:15.0pt'>Ajou University data </td>
+<tr>
+  <td>Ajou University data </td>
   <td>Use Case/Data – Tumor registry</td>
   <td align=right>Chan</td>
   <td align=right>applegna@gmail.com
@@ -50,8 +50,8 @@
   <td align=right>Andrew</td>
   <td align=right></td>
  </tr>
-<tr height=20 style='height:15.0pt'>
-  <td height=20 style='height:15.0pt'>Providence</td>
+<tr>
+  <td>Providence</td>
   <td>Use Case/Data – Tumor registry</td>
   <td align=right>Paul</td>
   <td align=right>paul.tittel@providence.org
@@ -60,8 +60,8 @@
 </td>
   <td align=right></td>
  </tr>
-<tr height=20 style='height:15.0pt'>
-  <td height=20 style='height:15.0pt'>NAACCR
+<tr>
+  <td>NAACCR
 </td>
   <td>Data – Cancer classification system
 </td>
@@ -73,8 +73,8 @@
   <td align=right>Wait until our vocab is finished tweaking and tested against use cases; Columbia NAACCR-to-OMOP ETLs
 </td>
  </tr>
-<tr height=20 style='height:15.0pt'>
-  <td height=20 style='height:15.0pt'>CAP
+<tr>
+  <td>CAP
 </td>
   <td>Data – Cancer classification system
 </td>
@@ -87,8 +87,8 @@
 </td>
  </tr>
 
-<tr height=20 style='height:15.0pt'>
-  <td height=20 style='height:15.0pt'>Nebraska Lexicon
+<tr>
+  <td>Nebraska Lexicon
 </td>
   <td>Data – Cancer classification system
 </td>
@@ -100,8 +100,8 @@
   <td align=right>Wait until our vocab is finished tweaking and tested against use cases
 </td>
  </tr>
-<tr height=20 style='height:15.0pt'>
-  <td height=20 style='height:15.0pt'>ICD-O
+<tr>
+  <td>ICD-O
 </td>
   <td>Data – Cancer classification system
 </td>
@@ -113,8 +113,8 @@
   <td align=right>Wait until our vocab is finished tweaking and tested against use cases
 </td>
  </tr>
-<tr height=20 style='height:15.0pt'>
-  <td height=20 style='height:15.0pt'>SEER
+<tr>
+  <td>SEER
 </td>
   <td>Data – Cancer classification system
 </td>
@@ -126,8 +126,8 @@
   <td align=right>Wait until our vocab is finished tweaking and tested against use cases
 </td>
  </tr>
-<tr height=20 style='height:15.0pt'>
-  <td height=20 style='height:15.0pt'>CD2H
+<tr >
+  <td >CD2H
 </td>
   <td>Data – Cancer classification system
 </td>
@@ -142,7 +142,7 @@
 </td>
  </tr>
 
-<tr height=20 style='height:15.0pt'></td>
+<tr></td>
 <td align=right>Mount Sinai	</td>
 <td align=right>Data	</td>
 <td align=right>Joseph	</td>
@@ -150,7 +150,7 @@
 <td align=right>Christian</td>
 <td align=right></td>
 </tr>
-<tr height=20 style='height:15.0pt'>
+<tr>
 <td align=right>Montefiore	</td>
 <td align=right>Data	</td>
 <td align=right>Parsa	</td>
@@ -158,7 +158,7 @@
 <td align=right>Christian</td>
 <td align=right></td>
 </tr>
-<tr height=20 style='height:15.0pt'>
+<tr>
 <td align=right>PIONEER	</td>
 <td align=right>Use cases and data	</td>
 <td align=right>Tom	</td>
@@ -166,7 +166,7 @@
 <td align=right>Christian</td>
 <td align=right></td>
 </tr>
-<tr height=20 style='height:15.0pt'>
+<tr>
 <td align=right>HARMONY	</td>
 <td align=right>Use cases and data	</td>
 <td align=right>Santiago	</td>
@@ -174,7 +174,7 @@
 <td align=right>Christian</td>
 <td align=right></td>
 </tr>
-<tr height=20 style='height:15.0pt'>
+<tr>
 <td align=right>MCOD	</td>
 <td align=right>Data – Cancer classification system</td>
 <td align=right></td>
@@ -183,7 +183,7 @@
 <td align=right></td>
 
 </tr>	
-<tr height=20 style='height:15.0pt'>		
+<tr>		
 <td align=right>Columbia	</td>
 <td align=right>Data		</td>
 <td align=right></td>
@@ -191,14 +191,14 @@
 <td align=right></td>
 <td align=right></td>
 </tr>
-<tr height=20 style='height:15.0pt'>	
+<tr>	
 <td align=right>Ideker Lab UC San Diego	Methods	</td>
 <td align=right>Dexter	</td>
 <td align=right>dexterpratt.bio@gmail.com	</td>
 <td align=right>Christian</td>
 <td align=right></td>
 </tr>
-<tr height=20 style='height:15.0pt'>
+<tr>
 <td align=right>Vibhor Gupta	</td>
 <td align=right>Methods	</td>
 <td align=right>Vibhor	
@@ -206,7 +206,7 @@
 <td align=right>Christian</td>
 <td align=right></td>
 </tr>
-<tr height=20 style='height:15.0pt'>
+<tr>
 <td align=right>
 Ray Chen	</td>
 <td align=right></td>
@@ -215,7 +215,7 @@ Ray Chen	</td>
 <td align=right>Andrew</td>
 <td align=right></td>
 </tr>
-<tr height=20 style='height:15.0pt'>
+<tr>
 <td align=right>Jeremy 	</td>	
 <td align=right></td>
 <td align=right></td>
@@ -223,7 +223,7 @@ Ray Chen	</td>
 <td align=right>Andrew</td>
 <td align=right></td>
 </tr>
-<tr height=20 style='height:15.0pt'>
+<tr>
 <td align=right>Iannis Drakos	</td>	
 <td align=right></td>
 <td align=right></td>
@@ -231,7 +231,7 @@ Ray Chen	</td>
 <td align=right>Christian</td>	
 <td align=right></td>
 </tr>
-<tr height=20 style='height:15.0pt'>
+<tr>
 <td align=right>Maxim	</td>	
 <td align=right></td>
 <td align=right></td>
@@ -239,7 +239,7 @@ Ray Chen	</td>
 <td align=right>Andrew</td>
 <td align=right></td>
 </tr>
-<tr height=20 style='height:15.0pt'>
+<tr>
 <td align=right>Sean Khozin	</td>	
 <td align=right></td>
 <td align=right></td>
@@ -247,7 +247,7 @@ Ray Chen	</td>
 <td align=right>Christian (to include Andrew)</td>
 <td align=right></td>
 </tr>
-<tr height=20 style='height:15.0pt'>
+<tr>
 <td align=right>Chris Chute	</td>	
 <td align=right></td>
 <td align=right></td>
