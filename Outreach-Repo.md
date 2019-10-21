@@ -1,5 +1,4 @@
-<table border=0 cellpadding=0 cellspacing=0 width=672 style='border-collapse:
- collapse;table-layout:fixed;width:504pt'>
+<table>
  <tr>
   <td>Outreach Opportunity</td>
   <td>Use Case/Data</td>
