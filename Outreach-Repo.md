@@ -194,27 +194,51 @@
 <tr height=20 style='height:15.0pt'>
 <td align=right>
 Ray Chen	</td>
+<td align=right></td>
+<td align=right></td>
+<td align=right></td>
 <td align=right>Andrew</td>
+<td align=right></td>
 </tr>
 <tr height=20 style='height:15.0pt'>
-<td align=right>Jeremy 	</td>			
+<td align=right>Jeremy 	</td>	
+<td align=right></td>
+<td align=right></td>
+<td align=right></td>		
 <td align=right>Andrew</td>
+<td align=right></td>
 </tr>
 <tr height=20 style='height:15.0pt'>
-<td align=right>Iannis Drakos	</td>			
+<td align=right>Iannis Drakos	</td>	
+<td align=right></td>
+<td align=right></td>
+<td align=right></td>		
 <td align=right>Christian</td>	
+<td align=right></td>
 </tr>
 <tr height=20 style='height:15.0pt'>
-<td align=right>Maxim	</td>			
+<td align=right>Maxim	</td>	
+<td align=right></td>
+<td align=right></td>
+<td align=right></td>		
 <td align=right>Andrew</td>
+<td align=right></td>
 </tr>
 <tr height=20 style='height:15.0pt'>
-<td align=right>Sean Khozin	</td>			
+<td align=right>Sean Khozin	</td>	
+<td align=right></td>
+<td align=right></td>
+<td align=right></td>		
 <td align=right>Christian (to include Andrew)</td>
+<td align=right></td>
 </tr>
 <tr height=20 style='height:15.0pt'>
-<td align=right>Chris Chute	</td>			
+<td align=right>Chris Chute	</td>	
+<td align=right></td>
+<td align=right></td>
+<td align=right></td>		
 <td align=right>Andrew</td>
+<td align=right></td>
 </tr>
 
 
