@@ -70,7 +70,7 @@
 </td>
   <td align=right>
 </td>
-  <td align=right>Wait until our vocab is finished tweaking and tested against use cases
+  <td align=right>Wait until our vocab is finished tweaking and tested against use cases; Columbia NAACCR-to-OMOP ETLs
 </td>
  </tr>
 <tr height=20 style='height:15.0pt'>
