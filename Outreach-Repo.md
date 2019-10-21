@@ -255,17 +255,4 @@ Ray Chen	</td>
 <td align=right></td>
 </tr>
 
-
-
-
-
-
-
-
-
-
-
-
-
- <![endif]>
 </table>
