@@ -13,10 +13,12 @@
 <td width=191 style='width:143pt'>Details</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
-  <td height=20 style='height:15.0pt'>Birth Measures</td>
-  <td>Low Birth Wt. (&lt;2500 g)</td>
-  <td align=right>7.9</td>
-  <td align=right>5</td>
+  <td height=20 style='height:15.0pt'>JCO CCI Special Edition</td>
+  <td>Data – Cancer classification system</td>
+  <td align=right>Peter Yu</td>
+  <td align=right>Peter.Yu@hhchealth.org</td>
+  <td align=right> Christian (and Dima?) will get back to them</td>
+  <td align=right>In this special edition, the journal will highlight how medical informatics will transform legacy cancer classification schemas so they retain relevance and support clinical outcomes evaluation.  Harmonizing and integrating data representation structures is a foundational necessity. </td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 style='height:15.0pt'>Birth Measures</td>
