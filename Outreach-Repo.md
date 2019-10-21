@@ -26,50 +26,50 @@
 <tr >
   <td>EU opportunity to run extended Oncology CDM (Tumor registry)</td>
   <td>Data - Tumor registry</td>
-  <td align=right>Michael Gurley</td>
-  <td align=right></td>
-  <td align=right>Michael Gurley</td>
-  <td align=right>Bring in all of CAPRICORN’s data?</td>
+  <td>Michael Gurley</td>
+  <td></td>
+  <td>Michael Gurley</td>
+  <td>Bring in all of CAPRICORN’s data?</td>
  </tr>
 <tr >
   <td >Korean to run extended Oncology</td>
   <td>Use Case/Data - Tumor registry</td>
-  <td align=right>Chang</td>
-  <td align=right>sehee.chang@evidnet.co.kr
+  <td>Chang</td>
+  <td>sehee.chang@evidnet.co.kr
 </td>
-  <td align=right>Andrew</td>
-  <td align=right></td>
+  <td>Andrew</td>
+  <td></td>
  </tr>
 <tr>
   <td>Ajou University data </td>
   <td>Use Case/Data – Tumor registry</td>
-  <td align=right>Chan</td>
-  <td align=right>applegna@gmail.com
+  <td>Chan</td>
+  <td>applegna@gmail.com
 </td>
-  <td align=right>Andrew</td>
-  <td align=right></td>
+  <td>Andrew</td>
+  <td></td>
  </tr>
 <tr>
   <td>Providence</td>
   <td>Use Case/Data – Tumor registry</td>
-  <td align=right>Paul</td>
-  <td align=right>paul.tittel@providence.org
+  <td>Paul</td>
+  <td>paul.tittel@providence.org
 </td>
-  <td align=right>Christian
+  <td>Christian
 </td>
-  <td align=right></td>
+  <td></td>
  </tr>
 <tr>
   <td>NAACCR
 </td>
   <td>Data – Cancer classification system
 </td>
-  <td align=right></td>
-  <td align=right>
+  <td></td>
+  <td>
 </td>
-  <td align=right>
+  <td>
 </td>
-  <td align=right>Wait until our vocab is finished tweaking and tested against use cases; Columbia NAACCR-to-OMOP ETLs
+  <td>Wait until our vocab is finished tweaking and tested against use cases; Columbia NAACCR-to-OMOP ETLs
 </td>
  </tr>
 <tr>
@@ -77,12 +77,12 @@
 </td>
   <td>Data – Cancer classification system
 </td>
-  <td align=right></td>
-  <td align=right>
+  <td></td>
+  <td>
 </td>
-  <td align=right>
+  <td>
 </td>
-  <td align=right>Wait until our vocab is finished tweaking and tested against use cases
+  <td>Wait until our vocab is finished tweaking and tested against use cases
 </td>
  </tr>
 
@@ -91,12 +91,12 @@
 </td>
   <td>Data – Cancer classification system
 </td>
-  <td align=right>Scott</td>
-  <td align=right>wcampbel@unmc.edu
+  <td>Scott</td>
+  <td>wcampbel@unmc.edu
 </td>
-  <td align=right>
+  <td>
 </td>
-  <td align=right>Wait until our vocab is finished tweaking and tested against use cases
+  <td>Wait until our vocab is finished tweaking and tested against use cases
 </td>
  </tr>
 <tr>
@@ -104,12 +104,12 @@
 </td>
   <td>Data – Cancer classification system
 </td>
-  <td align=right></td>
-  <td align=right>
+  <td></td>
+  <td>
 </td>
-  <td align=right>
+  <td>
 </td>
-  <td align=right>Wait until our vocab is finished tweaking and tested against use cases
+  <td>Wait until our vocab is finished tweaking and tested against use cases
 </td>
  </tr>
 <tr>
@@ -117,12 +117,12 @@
 </td>
   <td>Data – Cancer classification system
 </td>
-  <td align=right></td>
-  <td align=right>
+  <td></td>
+  <td>
 </td>
-  <td align=right>
+  <td>
 </td>
-  <td align=right>Wait until our vocab is finished tweaking and tested against use cases
+  <td>Wait until our vocab is finished tweaking and tested against use cases
 </td>
  </tr>
 <tr >
@@ -130,130 +130,130 @@
 </td>
   <td>Data – Cancer classification system
 </td>
-  <td align=right>Chris Chute
+  <td>Chris Chute
 </td>
-  <td align=right>Christopher Chute <chute@jhu.edu>
+  <td>Christopher Chute <chute@jhu.edu>
 </td>
-  <td align=right>Andrew	
+  <td>Andrew	
 </td>
-  <td align=right>Andrew has invited participation from CD2H group to attend subgroup calls or invite the Oncology WG to do a presentation to the CD2H group.
+  <td>Andrew has invited participation from CD2H group to attend subgroup calls or invite the Oncology WG to do a presentation to the CD2H group.
 
 </td>
  </tr>
 
 <tr></td>
-<td align=right>Mount Sinai	</td>
-<td align=right>Data	</td>
-<td align=right>Joseph	</td>
-<td align=right>joseph.finkelstein@mssm.edu</td>	
-<td align=right>Christian</td>
-<td align=right></td>
+<td>Mount Sinai	</td>
+<td>Data	</td>
+<td>Joseph	</td>
+<td>joseph.finkelstein@mssm.edu</td>	
+<td>Christian</td>
+<td></td>
 </tr>
 <tr>
-<td align=right>Montefiore	</td>
-<td align=right>Data	</td>
-<td align=right>Parsa	</td>
-<td align=right>Parsa.mirhaji@einstein.yu.edu	</td>
-<td align=right>Christian</td>
-<td align=right></td>
+<td>Montefiore	</td>
+<td>Data	</td>
+<td>Parsa	</td>
+<td>Parsa.mirhaji@einstein.yu.edu	</td>
+<td>Christian</td>
+<td></td>
 </tr>
 <tr>
-<td align=right>PIONEER	</td>
-<td align=right>Use cases and data	</td>
-<td align=right>Tom	</td>
-<td align=right>thomas.abbott@astellas.com	</td>
-<td align=right>Christian</td>
-<td align=right></td>
+<td>PIONEER	</td>
+<td>Use cases and data	</td>
+<td>Tom	</td>
+<td>thomas.abbott@astellas.com	</td>
+<td>Christian</td>
+<td></td>
 </tr>
 <tr>
-<td align=right>HARMONY	</td>
-<td align=right>Use cases and data	</td>
-<td align=right>Santiago	</td>
-<td align=right>harmonyoffice@ibsal.es	</td>
-<td align=right>Christian</td>
-<td align=right></td>
+<td>HARMONY	</td>
+<td>Use cases and data	</td>
+<td>Santiago	</td>
+<td>harmonyoffice@ibsal.es	</td>
+<td>Christian</td>
+<td></td>
 </tr>
 <tr>
-<td align=right>MCOD	</td>
-<td align=right>Data – Cancer classification system</td>
-<td align=right></td>
-<td align=right></td>
-<td align=right></td>
-<td align=right></td>
+<td>MCOD	</td>
+<td>Data – Cancer classification system</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 
 </tr>	
 <tr>		
-<td align=right>Columbia	</td>
-<td align=right>Data		</td>
-<td align=right></td>
-<td align=right></td>
-<td align=right></td>
-<td align=right></td>
+<td>Columbia	</td>
+<td>Data		</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
 </tr>
 <tr>	
-<td align=right>Ideker Lab UC San Diego	Methods	</td>
-<td align=right>Dexter	</td>
-<td align=right>dexterpratt.bio@gmail.com	</td>
-<td align=right>Christian</td>
-<td align=right></td>
-<td align=right></td>
+<td>Ideker Lab UC San Diego	Methods	</td>
+<td>Dexter	</td>
+<td>dexterpratt.bio@gmail.com	</td>
+<td>Christian</td>
+<td></td>
+<td></td>
 </tr>
 <tr>
-<td align=right>Vibhor Gupta	</td>
-<td align=right>Methods	</td>
-<td align=right>Vibhor	
-<td align=right>vgupta@pangaeadata.ai	</td>
-<td align=right>Christian</td>
-<td align=right></td>
+<td>Vibhor Gupta	</td>
+<td>Methods	</td>
+<td>Vibhor	
+<td>vgupta@pangaeadata.ai	</td>
+<td>Christian</td>
+<td></td>
 </tr>
 <tr>
-<td align=right>
+<td>
 Ray Chen	</td>
-<td align=right></td>
-<td align=right></td>
-<td align=right></td>
-<td align=right>Andrew</td>
-<td align=right></td>
+<td></td>
+<td></td>
+<td></td>
+<td>Andrew</td>
+<td></td>
 </tr>
 <tr>
-<td align=right>Jeremy 	</td>	
-<td align=right></td>
-<td align=right></td>
-<td align=right></td>		
-<td align=right>Andrew</td>
-<td align=right></td>
+<td>Jeremy 	</td>	
+<td></td>
+<td></td>
+<td></td>		
+<td>Andrew</td>
+<td></td>
 </tr>
 <tr>
-<td align=right>Iannis Drakos	</td>	
-<td align=right></td>
-<td align=right></td>
-<td align=right></td>		
-<td align=right>Christian</td>	
-<td align=right></td>
+<td>Iannis Drakos	</td>	
+<td></td>
+<td></td>
+<td></td>		
+<td>Christian</td>	
+<td></td>
 </tr>
 <tr>
-<td align=right>Maxim	</td>	
-<td align=right></td>
-<td align=right></td>
-<td align=right></td>		
-<td align=right>Andrew</td>
-<td align=right></td>
+<td>Maxim	</td>	
+<td></td>
+<td></td>
+<td></td>		
+<td>Andrew</td>
+<td></td>
 </tr>
 <tr>
-<td align=right>Sean Khozin	</td>	
-<td align=right></td>
-<td align=right></td>
-<td align=right></td>		
-<td align=right>Christian (to include Andrew)</td>
-<td align=right></td>
+<td>Sean Khozin	</td>	
+<td></td>
+<td></td>
+<td></td>		
+<td>Christian (to include Andrew)</td>
+<td></td>
 </tr>
 <tr>
-<td align=right>Chris Chute	</td>	
-<td align=right></td>
-<td align=right></td>
-<td align=right></td>		
-<td align=right>Andrew</td>
-<td align=right></td>
+<td>Chris Chute	</td>	
+<td></td>
+<td></td>
+<td></td>		
+<td>Andrew</td>
+<td></td>
 </tr>
 
 </table>
