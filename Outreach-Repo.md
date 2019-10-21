@@ -10,7 +10,7 @@
   <td width=141 style='width:106pt'>Name</td>
   <td width=191 style='width:143pt'>Email</td>
 <td width=191 style='width:143pt'>Action</td>
-<td width=191 style='width:143pt'>Details</td>
+<td width=300 style='width:143pt'>Details</td>
  </tr>
  <tr height=20 style='height:15.0pt'>
   <td height=20 style='height:15.0pt'>JCO CCI Special Edition</td>
