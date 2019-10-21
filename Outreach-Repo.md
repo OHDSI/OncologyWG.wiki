@@ -1,12 +1,12 @@
 <table border=0 cellpadding=0 cellspacing=0 width=672 style='border-collapse:
  collapse;table-layout:fixed;width:504pt'>
  <tr>
-  <td height=20 width=108 style='height:15.0pt;width:81pt'>Outreach Opportunity</td>
-  <td width=232 style='width:174pt'>Use Case/Data</td>
-  <td width=141 style='width:106pt'>Name</td>
-  <td width=191 style='width:143pt'>Email</td>
-<td width=191 style='width:143pt'>Action</td>
-<td width=191 style='width:143pt'>Issue</td>
+  <td>Outreach Opportunity</td>
+  <td>Use Case/Data</td>
+  <td>Name</td>
+  <td>Email</td>
+<td>Action</td>
+<td>Issue</td>
  </tr>
  <tr >
   <td height=20 style='height:15.0pt'>JCO CCI Special Edition</td>
