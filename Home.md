@@ -18,3 +18,7 @@
 # CDM/Vocabulary Subgroup
 
 * [CDM/Vocabulary Subgroup Meeting Notes](https://github.com/OHDSI/OncologyWG/wiki/CDM-Vocabulary-Subgroup-Meeting)
+
+# Genomic Subgroup
+
+* [Genomic Subgroup Meeting Notes](https://github.com/OHDSI/OncologyWG/wiki/CDM-Vocabulary-Subgroup-Meeting)
