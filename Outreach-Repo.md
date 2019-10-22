@@ -248,9 +248,9 @@ Ray Chen	</td>
 <td></td>
 </tr>
 <tr>
-<td>Chris Chute	</td>	
+<td>Hopkins</td>	
 <td></td>
-<td></td>
+<td>Chris Chute</td>
 <td></td>		
 <td>Andrew</td>
 <td></td>
