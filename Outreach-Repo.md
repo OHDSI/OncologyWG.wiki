@@ -93,7 +93,7 @@
   <td>Wait until our vocab is finished tweaking and tested against use cases
 </td>
  </tr>
-c<tr >
+<tr >
   <td >CD2H
 </td>
   <td>Data holders
@@ -232,7 +232,7 @@ Ray Chen	</td>
   <td>Michael Gurley</td>
   <td>Bring in all of CAPRICORN’s data?</td>
  </tr>
-<tr >
+<tr>
   <td >Korean to run extended Oncology</td>
   <td>Data holders</td>
   <td>Chang</td>
