@@ -20,92 +20,33 @@
   <td>Data Holders</td>
   <td >Andy Kanter</td>
   <td ></td>
-  <td >Christian (and Dima?) will get back to them</td>
+  <td >Christian & Rimma</td>
   <td >Harmonizing and integrating data representation structures is a foundational necessity. </td>
  </tr>
-<tr >
-  <td>EU opportunity to run extended Oncology CDM (Tumor registry)</td>
-  <td>Data holders</td>
-  <td>Michael Gurley</td>
+<tr>
+  <td>NAACCR</td>
+  <td>Standards developers</td>
   <td></td>
-  <td>Michael Gurley</td>
-  <td>Bring in all of CAPRICORN’s data?</td>
- </tr>
-<tr >
-  <td >Korean to run extended Oncology</td>
-  <td>Data holders</td>
-  <td>Chang</td>
-  <td>sehee.chang@evidnet.co.kr
-</td>
+  <td></td>
   <td>Andrew</td>
-  <td></td>
+  <td>utreach is high prioritys</td>
  </tr>
 <tr>
-  <td>Ajou University data </td>
-  <td>Data holders</td>
-  <td>Chan</td>
-  <td>applegna@gmail.com
-</td>
-  <td>Andrew</td>
+  <td>CAP</td>
+  <td>Standards developers</td>
   <td></td>
- </tr>
-<tr>
-  <td>Providence</td>
-  <td>Data holders</td>
-  <td>Paul</td>
-  <td>paul.tittel@providence.org
-</td>
-  <td>Christian
-</td>
   <td></td>
- </tr>
-<tr>
-  <td>Providence</td>
-  <td>Use cases/Studies</td>
-  <td>Paul</td>
-  <td>paul.tittel@providence.org
-</td>
-  <td>Christian
-</td>
-  <td></td>
- </tr>
-<tr>
-  <td>NAACCR
-</td>
-  <td>Standards developers
-</td>
-  <td></td>
-  <td>
-</td>
-  <td>
-</td>
-  <td>Wait until our vocab is finished tweaking and tested against use cases; Columbia NAACCR-to-OMOP ETLs
-</td>
- </tr>
-<tr>
-  <td>CAP
-</td>
-  <td>Standards developers
-</td>
-  <td></td>
-  <td>
-</td>
-  <td>
-</td>
-  <td>Wait until our vocab is finished tweaking and tested against use cases
-</td>
+  <td>Rimma and Christian</td>
+  <td>Identified as high priority</td>
  </tr>
 
 <tr>
-  <td>SEER
-</td>
-  <td>Standards developers
-</td>
+  <td>SEER</td>
+  <td>Standards developers</td>
   <td></td>
   <td></td>
   <td>Andrew</td>
-  <td>Wait until our vocab is finished tweaking and tested against use cases
-</td>
+  <td>Identified as high priority</td>
  </tr>
 
 <tr>
@@ -128,10 +69,17 @@
 </td>
   <td>
 </td>
-  <td>Wait until our vocab is finished tweaking and tested against use cases
-</td>
+  <td>Identified as high priority; Complete evaluation and proposal before outreach</td>
  </tr>
+<tr>
+<td>MCOD	</td>
+<td>Standards developers</td>
+<td></td>
+<td></td>
+<td>Rimma & Christian</td>
+<td></td>
 
+</tr>	
 <tr>
   <td>ICD-O
 </td>
@@ -201,15 +149,7 @@ c<tr >
 <td>Christian</td>
 <td></td>
 </tr>
-<tr>
-<td>MCOD	</td>
-<td>Standards developers</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 
-</tr>	
 <tr>		
 <td>Columbia	</td>
 <td>Data holders</td>
@@ -284,5 +224,52 @@ Ray Chen	</td>
 <td>Andrew</td>
 <td></td>
 </tr>
+<tr >
+  <td>EU opportunity to run extended Oncology CDM (Tumor registry)</td>
+  <td>Data holders</td>
+  <td>Michael Gurley</td>
+  <td></td>
+  <td>Michael Gurley</td>
+  <td>Bring in all of CAPRICORN’s data?</td>
+ </tr>
+<tr >
+  <td >Korean to run extended Oncology</td>
+  <td>Data holders</td>
+  <td>Chang</td>
+  <td>sehee.chang@evidnet.co.kr
+</td>
+  <td>Andrew</td>
+  <td></td>
+ </tr>
+<tr>
+  <td>Ajou University data </td>
+  <td>Data holders</td>
+  <td>Chan</td>
+  <td>applegna@gmail.com
+</td>
+  <td>Andrew</td>
+  <td></td>
+ </tr>
+<tr>
+  <td>Providence</td>
+  <td>Data holders</td>
+  <td>Paul</td>
+  <td>paul.tittel@providence.org
+</td>
+  <td>Christian
+</td>
+  <td></td>
+ </tr>
+<tr>
+  <td>Providence</td>
+  <td>Use cases/Studies</td>
+  <td>Paul</td>
+  <td>paul.tittel@providence.org
+</td>
+  <td>Christian
+</td>
+  <td></td>
+ </tr>
+
 
 </table>
