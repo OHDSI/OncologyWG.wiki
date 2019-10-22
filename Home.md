@@ -5,7 +5,7 @@
 
 # Leadership Subgroup
 
-* [Leadership Subgroup Meeting Notes](https://github.com/OHDSI/OncologyWG/wiki/Leadership-Subgroup-Meeting-(10-22-2019))
+* [Leadership Subgroup Meeting Notes](https://github.com/OHDSI/OncologyWG/wiki/Leadership-Subgroup-Meeting-Notes)
 
 # Outreach/Research Subgroup
 
