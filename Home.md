@@ -3,6 +3,9 @@
 * [ETL Instructions for Mapping ICDO to SNOMED](https://github.com/OHDSI/OncologyWG/wiki/ETL-Instructions-for-Mapping-ICDO-to-SNOMED)
 * [ETL Instructions for Mapping NAACCR Treatment Data into the OMOP CDM](https://github.com/OHDSI/OncologyWG/wiki/ETL-Instructions-for-Mapping-NAACCR-Treatment-Data-into-the-OMOP-CDM)
 
+# Leadership Subgroup
+
+* [Leadership Subgroup Meeting Notes](https://github.com/OHDSI/OncologyWG/wiki/Meeting-Notes)
 
 # Outreach/Research Subgroup
 
