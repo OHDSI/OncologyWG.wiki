@@ -97,6 +97,28 @@
  </tr>
 
 <tr>
+  <td>SEER
+</td>
+  <td>Standards developers
+</td>
+  <td></td>
+  <td></td>
+  <td>Andrew</td>
+  <td>Wait until our vocab is finished tweaking and tested against use cases
+</td>
+ </tr>
+
+<tr>
+  <td>NIH
+</td>
+  <td>Data Holder</td>
+  <td></td>
+  <td></td>
+  <td>Andrew</td>
+  <td>Need to reach out to them to understand the SEER-NAACCR relationship and what work is already done to standardize</td>
+ </tr>
+
+<tr>
   <td>Nebraska Lexicon
 </td>
   <td>Standards developers
@@ -109,6 +131,7 @@
   <td>Wait until our vocab is finished tweaking and tested against use cases
 </td>
  </tr>
+
 <tr>
   <td>ICD-O
 </td>
@@ -122,20 +145,7 @@
   <td>Wait until our vocab is finished tweaking and tested against use cases
 </td>
  </tr>
-<tr>
-  <td>SEER
-</td>
-  <td>Data holders
-</td>
-  <td></td>
-  <td>
-</td>
-  <td>
-</td>
-  <td>Wait until our vocab is finished tweaking and tested against use cases
-</td>
- </tr>
-<tr >
+c<tr >
   <td >CD2H
 </td>
   <td>Data holders
