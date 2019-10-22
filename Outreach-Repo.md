@@ -1,7 +1,7 @@
 <table>
  <tr>
   <td>Outreach Opportunity</td>
-  <td>Use Case/Data</td>
+  <td>Type of Contribution</td>
   <td>Name</td>
   <td>Email</td>
 <td>Action</td>
@@ -9,7 +9,7 @@
  </tr>
  <tr >
   <td>JCO CCI Special Edition</td>
-  <td>Data – Cancer classification system</td>
+  <td>Standards developers</td>
   <td>Peter Yu</td>
   <td>Peter.Yu@hhchealth.org</td>
   <td>Christian (and Dima?) will get back to them</td>
@@ -17,7 +17,7 @@
  </tr>
  <tr >
   <td >IMO</td>
-  <td>Data – Cancer classification system</td>
+  <td>Data Holders</td>
   <td >Andy Kanter</td>
   <td ></td>
   <td >Christian (and Dima?) will get back to them</td>
@@ -25,7 +25,7 @@
  </tr>
 <tr >
   <td>EU opportunity to run extended Oncology CDM (Tumor registry)</td>
-  <td>Data - Tumor registry</td>
+  <td>Data holders</td>
   <td>Michael Gurley</td>
   <td></td>
   <td>Michael Gurley</td>
@@ -33,7 +33,7 @@
  </tr>
 <tr >
   <td >Korean to run extended Oncology</td>
-  <td>Use Case/Data - Tumor registry</td>
+  <td>Data holders</td>
   <td>Chang</td>
   <td>sehee.chang@evidnet.co.kr
 </td>
@@ -42,7 +42,7 @@
  </tr>
 <tr>
   <td>Ajou University data </td>
-  <td>Use Case/Data – Tumor registry</td>
+  <td>Data holders</td>
   <td>Chan</td>
   <td>applegna@gmail.com
 </td>
@@ -51,7 +51,17 @@
  </tr>
 <tr>
   <td>Providence</td>
-  <td>Use Case/Data – Tumor registry</td>
+  <td>Data holders</td>
+  <td>Paul</td>
+  <td>paul.tittel@providence.org
+</td>
+  <td>Christian
+</td>
+  <td></td>
+ </tr>
+<tr>
+  <td>Providence</td>
+  <td>Use cases/Studies</td>
   <td>Paul</td>
   <td>paul.tittel@providence.org
 </td>
@@ -62,7 +72,7 @@
 <tr>
   <td>NAACCR
 </td>
-  <td>Data – Cancer classification system
+  <td>Standards developers
 </td>
   <td></td>
   <td>
@@ -75,7 +85,7 @@
 <tr>
   <td>CAP
 </td>
-  <td>Data – Cancer classification system
+  <td>Standards developers
 </td>
   <td></td>
   <td>
@@ -89,7 +99,7 @@
 <tr>
   <td>Nebraska Lexicon
 </td>
-  <td>Data – Cancer classification system
+  <td>Standards developers
 </td>
   <td>Scott</td>
   <td>wcampbel@unmc.edu
@@ -102,7 +112,7 @@
 <tr>
   <td>ICD-O
 </td>
-  <td>Data – Cancer classification system
+  <td>Standards developers
 </td>
   <td></td>
   <td>
@@ -115,7 +125,7 @@
 <tr>
   <td>SEER
 </td>
-  <td>Data – Cancer classification system
+  <td>Data holders
 </td>
   <td></td>
   <td>
@@ -128,7 +138,7 @@
 <tr >
   <td >CD2H
 </td>
-  <td>Data – Cancer classification system
+  <td>Data holders
 </td>
   <td>Chris Chute
 </td>
@@ -143,7 +153,7 @@
 
 <tr></td>
 <td>Mount Sinai	</td>
-<td>Data	</td>
+<td>Data holders</td>
 <td>Joseph	</td>
 <td>joseph.finkelstein@mssm.edu</td>	
 <td>Christian</td>
@@ -151,7 +161,7 @@
 </tr>
 <tr>
 <td>Montefiore	</td>
-<td>Data	</td>
+<td>Data holders</td>
 <td>Parsa	</td>
 <td>Parsa.mirhaji@einstein.yu.edu	</td>
 <td>Christian</td>
@@ -159,7 +169,7 @@
 </tr>
 <tr>
 <td>PIONEER	</td>
-<td>Use cases and data	</td>
+<td>Data holders</td>
 <td>Tom	</td>
 <td>thomas.abbott@astellas.com	</td>
 <td>Christian</td>
@@ -167,7 +177,15 @@
 </tr>
 <tr>
 <td>HARMONY	</td>
-<td>Use cases and data	</td>
+<td>Data holders</td>
+<td>Santiago	</td>
+<td>harmonyoffice@ibsal.es	</td>
+<td>Christian</td>
+<td></td>
+</tr>
+<tr>
+<td>HARMONY	</td>
+<td>Use cases/Studies</td>
 <td>Santiago	</td>
 <td>harmonyoffice@ibsal.es	</td>
 <td>Christian</td>
@@ -175,7 +193,7 @@
 </tr>
 <tr>
 <td>MCOD	</td>
-<td>Data – Cancer classification system</td>
+<td>Standards developers</td>
 <td></td>
 <td></td>
 <td></td>
@@ -184,7 +202,7 @@
 </tr>	
 <tr>		
 <td>Columbia	</td>
-<td>Data		</td>
+<td>Data holders</td>
 <td></td>
 <td></td>
 <td></td>
@@ -192,11 +210,12 @@
 </tr>
 <tr>	
 <td>Ideker Lab UC San Diego	Methods	</td>
+<td>Data Holder</td>
 <td>Dexter	</td>
 <td>dexterpratt.bio@gmail.com	</td>
 <td>Christian</td>
 <td></td>
-<td></td>
+
 </tr>
 <tr>
 <td>Vibhor Gupta	</td>
@@ -209,7 +228,7 @@
 <tr>
 <td>
 Ray Chen	</td>
-<td></td>
+<td>Data holders</td>
 <td></td>
 <td></td>
 <td>Andrew</td>
@@ -217,7 +236,7 @@ Ray Chen	</td>
 </tr>
 <tr>
 <td>Jeremy 	</td>	
-<td></td>
+<td>Data holders</td>
 <td></td>
 <td></td>		
 <td>Andrew</td>
