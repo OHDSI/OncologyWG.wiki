@@ -15,7 +15,7 @@
 
 # Development Subgroup
 
-* [Outreach/Research Subgroup Meeting Notes](https://github.com/OHDSI/OncologyWG/wiki/Development-Subgroup-Meeting-Notes)
+* [Development Subgroup Meeting Notes](https://github.com/OHDSI/OncologyWG/wiki/Development-Subgroup-Meeting-Notes)
 
 
 # CDM/Vocabulary Subgroup
