@@ -3,7 +3,7 @@
 Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; yili.zhang@northwestern.edu; nicolas.niklas@iqvia.com; Yang, Qi <Qi.Yang@us.imshealth.com>; Reich, Christian <CReich@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org
 
 Key Points: 
-1. Team discussed the milestone 'Running an Oncology Drug Regimen Extraction Challenge'. Anastasios walked the team through the Oncology Regimen Algorithm Packet that he has created. The packets can be found in the link [OncoRegimenFinder Packets](https://github.com/OHDSI/OncologyWG/tree/master/OncoRegimenFinderV3)https://github.com/OHDSI/OncologyWG/tree/master/OncoRegimenFinderV3
+1. Team discussed the milestone 'Running an Oncology Drug Regimen Extraction Challenge'. Anastasios walked the team through the Oncology Regimen Algorithm Packet that he has created. The packets can be found in the link [OncoRegimenFinder Packets ](https://github.com/OHDSI/OncologyWG/tree/master/OncoRegimenFinderV3)https://github.com/OHDSI/OncologyWG/tree/master/OncoRegimenFinderV3
 2. The regimen algorithm is needed if we want to ETL EHR data into Episode tables then we need to algorithmically derive regimen so it's important to have a well defined structure.
 3. The current algorithm is using the Hemonc.org temporal characteristics like schedule, dosing through a separate structure outside of the OMOP vocabulary. 
 4. There is documentation on how to run the scripts. Anastasios will document steps to test the algorithm. 
