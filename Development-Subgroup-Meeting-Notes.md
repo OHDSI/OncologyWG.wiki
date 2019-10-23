@@ -12,7 +12,7 @@ Key Points:
 7. There is a task to incorporate temporal aspects of hemo.org vocabulary to OMOP vocabulary, this needs to be done so competing algorithms could potentially use it.
 8. Chan offered up his strategist to help with the validation process by running the algorithm on their data. Plan is to run it on colon cancer regimen. Phase 1 is identifying the ingredients correctly. Phase 2 (Anastasios project) will produce # of the cycles.
 9. Chan, Michael (Northwestern data), Robert (TUFTS), Columbia are potential data partners that could run existing algorithm against their data.
-10. For the vocabulary effort, Rimma will need the disambiguate scripts (Ambiguous schemas and variables that disambiguate) for validation on a subset of the tables. After the validation on a small set of tables, the remainder tables will be populated. Dima will need the links to the scripts. There is [issue # 113](https://github.com/OHDSI/OncologyWG/issues/113) that's associate with this topic. Michael's SQL is referenced in the task. Robert will add his script to the task
+10. For the vocabulary effort, Rimma will need the disambiguate scripts (Ambiguous schemas and variables that disambiguate) for validation on a subset of the tables. After the validation on a small set of tables, the remainder tables will be populated. Dima will need the links to the scripts. There is [issue # 113](https://github.com/OHDSI/OncologyWG/issues/113) https://github.com/OHDSI/OncologyWG/issues/113 that's associate with this topic. Michael's SQL is referenced in the task. Robert will add his script to the task
 
 
 
