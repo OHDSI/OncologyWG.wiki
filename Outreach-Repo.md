@@ -225,6 +225,19 @@ Ray Chen	</td>
 <td></td>
 </tr>
 <tr >
+
+<tr>
+<td>Emory</td>	
+<td>Use Case/Research Study</td>
+<td>Daniel Smith</td>
+<td>daniel.g.smith@emory.edu</td>		
+<td></td>
+<td>Renjian Jiang from Emory is also contributing to the use case</td>
+</tr>
+<tr >
+
+
+
   <td>EU opportunity to run extended Oncology CDM (Tumor registry)</td>
   <td>Data holders</td>
   <td>Michael Gurley</td>
