@@ -4,11 +4,11 @@ Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@t
 
 Key Points: 
 1. Closed issues:
-[Issue 94](https://github.com/OHDSI/OncologyWG/issues/94)
-[Issue 87](https://github.com/OHDSI/OncologyWG/issues/87)
-[Issue 85](https://github.com/OHDSI/OncologyWG/issues/85)
-[Issue 79](https://github.com/OHDSI/OncologyWG/issues/79)
-[Issue 78](https://github.com/OHDSI/OncologyWG/issues/78)
+[Issue # 94](https://github.com/OHDSI/OncologyWG/issues/94)
+[Issue # 87](https://github.com/OHDSI/OncologyWG/issues/87)
+[Issue # 85](https://github.com/OHDSI/OncologyWG/issues/85)
+[Issue # 79](https://github.com/OHDSI/OncologyWG/issues/79)
+[Issue # 78](https://github.com/OHDSI/OncologyWG/issues/78)
 2. Prioritized tasks related to Milestone #1 'Rerun symposium plots with expanded participation'.
 3. #11 is being put on-hold as this is low priority. This task is a pre-requisite to a development task to remove hard coded values.
 4. #49 is being put on-hold as this is low priority (Pending the ATC solution). This task is a pre-requisite to a development task to remove hard coded values.
