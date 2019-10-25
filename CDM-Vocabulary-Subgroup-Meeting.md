@@ -9,7 +9,12 @@ Key Points:
 [Issue # 85](https://github.com/OHDSI/OncologyWG/issues/85)
 [Issue # 79](https://github.com/OHDSI/OncologyWG/issues/79)
 [Issue # 78](https://github.com/OHDSI/OncologyWG/issues/78)
-2. Prioritized tasks related to Milestone #1 'Rerun symposium plots with expanded participation'.
+2. [Issue # 113](https://github.com/OHDSI/OncologyWG/issues/113)
+Table for handling ambiguous ICDO site/histology combinations present in multiple schemas is done. Robert will send it to Dima.
+Dima will test it using the vocabulary to identify if there are other schemas that are missed by Roberts code.
+Assign a task to Rimma and Dima to investigate how this can be incorporated into the vocabulary instead of stand-alone tables.
+
+Prioritized tasks related to Milestone #1 'Rerun symposium plots with expanded participation'.
 3. #11 is being put on-hold as this is low priority. This task is a pre-requisite to a development task to remove hard coded values.
 4. #49 is being put on-hold as this is low priority (Pending the ATC solution). This task is a pre-requisite to a development task to remove hard coded values.
 5. #78, #79, #82, #85, #87, #94 these tasks are prioritized higher and will be tackled next by Dima. Dima and Christian will work off-line on additional resources needed to accomplish these tasks.
