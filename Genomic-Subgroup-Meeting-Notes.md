@@ -1,3 +1,5 @@
+****Meeting Notes : 10/18/2019
+
 Attendees: Meera Patel <PatelM9@mskcc.org>; Seng Chan You <applegna@gmail.com>; Shaadi Mehr <mehrs@themmrf.org>; Asieh Golozar <asieh.golozar@gmail.com>; rmiller1@tuftsmedicalcenter.org; awilliams15@tuftsmedicalcenter.org; Michael J Gurley <m-gurley@northwestern.edu>; rwpark99@gmail.com; lucid90sj@gmail.com; Denys denys.kaduk@odysseusinc.com
 
 
