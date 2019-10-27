@@ -1,3 +1,19 @@
+**Meeting Notes : 10/25/2019
+
+Attendees: Meera Patel <PatelM9@mskcc.org>; Seng Chan You <applegna@gmail.com>; awilliams15@tuftsmedicalcenter.org; Michael J Gurley <m-gurley@northwestern.edu>; Christian Reich <reich@ohdsi.org>
+
+Key Points: 
+
+1. The team decided to start with the 2 tasks in parallel in order to establish the scope of the next phase of the Genomic extension efforts (a) [Issue 172](https://github.com/OHDSI/OncologyWG/issues/172) (b) [Issue 174](https://github.com/OHDSI/OncologyWG/issues/174)
+2. For issue 172 -> we have a use case from Meera's organization as well as Shaddi's organization. Issue 171 will be used to capture additional use cases from the OHDSI community.
+3. The use cases will help us determine what type of studies are of interest to the research community, what we need to focus our attention on and what kind of data we will need to execute the research study. 
+4. As a starting point a basic use case we could start with is writing a query for sites that have genomic data, give us the frequency of cancer types for which genomic tests are ordered. 
+5. Meera also suggested a typical use case from MSKCC, for breast cancer capture the genomic markers that are routinely taken.
+6. For issue 174 - > the goal is to do a descriptive analysis of the data we have so far (Northwestern, MSKCC etc) and the additional data we will obtain from the OHDSI community in order to determine what kind of data (survey the data) we have to run the studies. 
+7. A repo is being created to capture some of the key data description attributes like Data/Population characterization, registry, site name, EHR, Trial etc have been identified as fields of interest. The repo will be published on the OHDSI website along with a link to Chan's paper to provide information to the participants interested in lending their data or use cases to the Genomic project.
+8. Issue 171 will be published out to the OHDSI community to gather additional use cases besides the ones mentioned in #4 and #5 above.
+ 
+
 **Meeting Notes : 10/18/2019
 
 Attendees: Meera Patel <PatelM9@mskcc.org>; Seng Chan You <applegna@gmail.com>; Shaadi Mehr <mehrs@themmrf.org>; Asieh Golozar <asieh.golozar@gmail.com>; rmiller1@tuftsmedicalcenter.org; awilliams15@tuftsmedicalcenter.org; Michael J Gurley <m-gurley@northwestern.edu>; rwpark99@gmail.com; lucid90sj@gmail.com; Denys denys.kaduk@odysseusinc.com
