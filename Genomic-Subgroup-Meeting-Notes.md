@@ -11,7 +11,7 @@ Key Points:
 5. Meera also suggested a typical use case from MSKCC, for breast cancer capture the genomic markers that are routinely taken.
 6. For issue 174 - > the goal is to do a descriptive analysis of the data we have so far (Northwestern, MSKCC etc) and the additional data we will obtain from the OHDSI community in order to determine what kind of data (survey the data) we have to run the studies. 
 7. A repo is being created to capture some of the key data description attributes like Data/Population characterization, registry, site name, EHR, Trial etc have been identified as fields of interest. The repo will be published on the OHDSI website along with a link to Chan's paper to provide information to the participants interested in lending their data or use cases to the Genomic project.
-8. Issue 171 will be published out to the OHDSI community to gather additional use cases besides the ones mentioned in #4 and #5 above.
+8. [Issue 171](https://github.com/OHDSI/OncologyWG/issues/171) will be published out to the OHDSI community to gather additional use cases besides the ones mentioned in #4 and #5 above.
  
 
 **Meeting Notes : 10/18/2019
