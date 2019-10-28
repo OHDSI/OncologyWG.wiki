@@ -2,16 +2,14 @@
 
 Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; yili.zhang@northwestern.edu; nicolas.niklas@iqvia.com; Yang, Qi <Qi.Yang@us.imshealth.com>; Reich, Christian <CReich@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org
 
-Key Points: 
-1. Team discussed the milestone 'Running an Oncology Drug Regimen Extraction Challenge'. Anastasios walked the team through the Oncology Regimen Algorithm Packet that he has created. The packets can be found in the link [OncoRegimenFinder Packets ](https://github.com/OHDSI/OncologyWG/tree/master/OncoRegimenFinderV3)https://github.com/OHDSI/OncologyWG/tree/master/OncoRegimenFinderV3
-2. The regimen algorithm is needed if we want to ETL EHR data into Episode tables then we need to algorithmically derive regimen so it's important to have a well defined structure.
-3. The current algorithm is using the Hemonc.org temporal characteristics like schedule, dosing through a separate structure outside of the OMOP vocabulary. 
-4. There is documentation on how to run the scripts. Anastasios will document steps to test the algorithm. 
-5. MSKCC is in the process of converting Medications data to OMOP (timeframe is 2 months), they should be able to run the algorithm and validate it against their data.
-6. Jeremy can be utilized to establish validation process/strategy. Our validation process would help informing him where the gaps are. So not only validating how well it works, also validate where it fails. Essentially, identifying the limitations for further improvement. 
-7. There is a task to incorporate temporal aspects of hemo.org vocabulary to OMOP vocabulary, this needs to be done so competing algorithms could potentially use it.
-8. Chan offered up his strategist to help with the validation process by running the algorithm on their data. Plan is to run it on colon cancer regimen. Phase 1 is identifying the ingredients correctly. Phase 2 (Anastasios project) will produce # of the cycles.
-9. Chan, Michael (Northwestern data), Robert (TUFTS), Columbia are potential data partners that could run existing algorithm against their data.
-10. For the vocabulary effort, Rimma will need the disambiguate scripts (Ambiguous schemas and variables that disambiguate) for validation on a subset of the tables. After the validation on a small set of tables, the remainder tables will be populated. Dima will need the links to the scripts. There is [issue # 113](https://github.com/OHDSI/OncologyWG/issues/113) https://github.com/OHDSI/OncologyWG/issues/113 that's associate with this topic. Michael's SQL is referenced in the task. Robert will add his script to the task
+1) Outreach/Research - Andrew to reach out to SEER to understand the NAACCR-SEER relationship and how we can leverage them to map NAACCR to the standard vocabulary (Andrew to work with Eric Durman)
 
+2) Outreach - Andrew to reach out to NAACCR in the next month and find out if they have any mapping plans and figure out if there is a possibility to piggy back on it.
 
+3) CDM/Vocabulary - Evaluation of Nebraska Lexicon to identify gaps, propose a solution that will work for them (Possibly Michael).
+
+4) Outreach/Research - Reach out to CAP and Campbells (Nebraska Lexicon), share our proposal with them (based on our evaluation in #3) to expedite their mapping efforts and formalize our relationships. (Rimma and Christian will drive this effort)
+
+5) Outreach/Research - Rimma will do an evaluation of the MCOD model, look at their clinical and genomic data mode, identify what's useful for us. At the same time, we have to make friends with them, propose to execute their model with our use cases with retrospective data, developer a crosswalk for interoperability. (Rimma and Christian possibly to work with MCOD?)
+
+6) Outreach/Research - Rimma will arrange a meeting with IMO (include Christian; 2nd week of November) to discuss our proposal with them and recruit them to do vocabulary mapping work for us.
