@@ -13,7 +13,7 @@ Key Points:
 Table for handling ambiguous ICDO site/histology combinations present in multiple schemas is done. Robert will send it to Dima and also point him to the code on the git. Robert and Dima's testing will determine if there are other schemas that are missed by the code. Dima can test against
 3. [Issue # 177](https://github.com/OHDSI/OncologyWG/issues/177) has been assigned to Rimma and Dima to investigate how ambiguous ICDO site/histology combinations can be incorporated into the vocabulary instead of stand-alone tables.
 4. [Issue # 151](https://github.com/OHDSI/OncologyWG/issues/151) is in progress. Dima will check if this is done.
-5. [Issue # 105](https://github.com/OHDSI/OncologyWG/issues/105) decision was made to close this task and make a backlog item for the subtask/second questions that was reported.
+5. [Issue # 105](https://github.com/OHDSI/OncologyWG/issues/105) decision was made to close this task and make a backlog item for the subtask/second questions that was reported. For the backlog item, it was decided to make it non-standard in the Observation domain and without values
 6. [Issue # 81](https://github.com/OHDSI/OncologyWG/issues/81) decision was made to make these non standard in the observation table.
 7. [Issue # 71](https://github.com/OHDSI/OncologyWG/issues/71) decision has not yet been made on this. Few considerations include (1) letting Dima complete this task or (2) go through a proper modeling exercise. Rimma and Christian to talk offline.
 
