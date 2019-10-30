@@ -1,3 +1,9 @@
+**Meeting Notes - 10/31/2019**
+
+Attendees: Rimma Belenkaya <rimma.belenkaya@gmail.com>; Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Yang, Qi <Qi.Yang@us.imshealth.com>; Reich, Christian <CReich@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;ddymshyts@odysseusinc.com; Roshanthi.Weerasinghe@providence.org
+
+Key Points: 
+
 **Meeting Notes - 10/24/2019**
 
 Attendees: Rimma Belenkaya <rimma.belenkaya@gmail.com>; Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Yang, Qi <Qi.Yang@us.imshealth.com>; Reich, Christian <CReich@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;ddymshyts@odysseusinc.com; Roshanthi.Weerasinghe@providence.org
