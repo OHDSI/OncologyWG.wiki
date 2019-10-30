@@ -4,19 +4,18 @@ Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@t
 
 Key Points:
 1. Need to share Oncology WG progress and next steps with new participants to the group to bring them up to speed on the Oncology WG affairs and help them identify how they can contribute
-2. Issue 113 -> Released the vocabulary without the duplicates; Available on Athena. Dima is writing up an email with example and changes; There are 13 schemas that should be ambiguous. These are covered by tables that Robert created. There are 42 schemas that should not be ambiguous; Next steps are for others to check them on their data.
-3. Issue 175 -> In order to move forward, there is a need for more people to run the algorithm on their data.
+2. [Issue 113](https://github.com/OHDSI/OncologyWG/issues/113) -> Released the vocabulary without the duplicates; Available on Athena. Dima is writing up an email with example and changes; There are 13 schemas that should be ambiguous. These are covered by tables that Robert created. There are 42 schemas that should not be ambiguous; Next steps are for others to check them on their data.
+3. [Issue 175](https://github.com/OHDSI/OncologyWG/issues/175) -> In order to move forward, there is a need for more people to run the algorithm on their data.
 Next coding change to calculating cycles; Need an understanding on what the signatures mean so they can be broken out into regimens and schedule of drugs and what prior work has been done on this; Jeremy may have done some work on this so Anastasios will email Jeremy, Dima and Andrew to setup a breakout session to discuss this as a starting point.
-4. Issue 115 (Higher priority in the Oncology regimen algorithm space) -> Anastasios and Chan are working on helping Chan run the algorithm with Chan's data. Anastasios is writing up a document that will help them run the algorithm as well as develop their own algorithm.
-5. Issue 164 -> this issue (challenge) is going to be on-hold until we have had other institutions run the Oncology regimen algorithm (Issue # 115) and have created validation strategy (Issue # 116). The goal with this issue is to evaluate the performance of the various algorithms.
-6. Issue 183 -> Need Anastasios to frame up a message to broadcast to the community to solicit participants to run the algorithm. 
-7. Issue 116 -> Need a break-out session to discuss this validation strategy/gold standard. Jeremy should be included in the discussion. From a timeframe perspective, the discussion can happen around the 2nd week of November.
-8. Issue 73 -> In-progress; Ready to add the changes to a branch which will then follow the review process.
-9. Issue 167 -> not started
-10. Issue 114 -> Meera is working on this
-11. Issue 167 -> Not started since priority was shifted to work on the ambiguous codes.
-12. Issue 122 -> Michael has a unit testing framework ready to be shared with the subgroup in the next meeting. Looking for this to be a work in progress and invite individuals to add to this unit testing framework. Looking for volunteers to write the unit tests.
-13. Issue 168 -> Michael, Robert and Anastasios will take a look at filling the values for some of the parameters/categories that Andrew has helped identify to access readiness of ETL, Algorithm with regard to variables such as documentation, unit testing etc. Audience of this information are individuals that are thinking of using the ETL, algorithm against their data and research studies so they can gain an understanding of what they can expect and are up against.
+4. [Issue 115](https://github.com/OHDSI/OncologyWG/issues/115) (Higher priority in the Oncology regimen algorithm space) -> Anastasios and Chan are working on helping Chan run the algorithm with Chan's data. Anastasios is writing up a document that will help them run the algorithm as well as develop their own algorithm.
+5. [Issue 164](https://github.com/OHDSI/OncologyWG/issues/164) -> this issue (challenge) is going to be on-hold until we have had other institutions run the Oncology regimen algorithm (Issue # 115) and have created validation strategy (Issue # 116). The goal with this issue is to evaluate the performance of the various algorithms.
+6. [Issue 183](https://github.com/OHDSI/OncologyWG/issues/183) -> Need Anastasios to frame up a message to broadcast to the community to solicit participants to run the algorithm. 
+7. [Issue 116](https://github.com/OHDSI/OncologyWG/issues/116) -> Need a break-out session to discuss this validation strategy/gold standard. Jeremy should be included in the discussion. From a timeframe perspective, the discussion can happen around the 2nd week of November.
+8. [Issue 73](https://github.com/OHDSI/OncologyWG/issues/73) -> In-progress; Ready to add the changes to a branch which will then follow the review process.
+9. [Issue 167](https://github.com/OHDSI/OncologyWG/issues/167) -> Not started since priority was shifted to work on the ambiguous codes.
+10. [Issue 114](https://github.com/OHDSI/OncologyWG/issues/114) -> Meera is working on this
+11. [Issue 122](https://github.com/OHDSI/OncologyWG/issues/122) -> Michael has a unit testing framework ready to be shared with the subgroup in the next meeting. Looking for this to be a work in progress and invite individuals to add to this unit testing framework. Looking for volunteers to write the unit tests.
+12. [Issue 168](https://github.com/OHDSI/OncologyWG/issues/168) -> Michael, Robert and Anastasios will take a look at filling the values for some of the parameters/categories that Andrew has helped identify to access readiness of ETL, Algorithm with regard to variables such as documentation, unit testing etc. Audience of this information are individuals that are thinking of using the ETL, algorithm against their data and research studies so they can gain an understanding of what they can expect and are up against.
 
 **Meeting Date: 10/23/2019**
 
