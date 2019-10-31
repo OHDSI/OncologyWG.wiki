@@ -1,8 +1,21 @@
 **Meeting Notes - 10/31/2019**
 
-Attendees: Rimma Belenkaya <rimma.belenkaya@gmail.com>; Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Yang, Qi <Qi.Yang@us.imshealth.com>; Reich, Christian <CReich@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;ddymshyts@odysseusinc.com; Roshanthi.Weerasinghe@providence.org
+Attendees: Rimma Belenkaya <rimma.belenkaya@gmail.com>; Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Yang, Qi <Qi.Yang@us.imshealth.com>; Reich, Christian <CReich@us.imshealth.com>; ddymshyts@odysseusinc.com;
 
 Key Points: 
+1. Closed issues:
+[Issue # 151](https://github.com/OHDSI/OncologyWG/issues/151)
+[Issue # 105](https://github.com/OHDSI/OncologyWG/issues/105)
+[Issue # 81](https://github.com/OHDSI/OncologyWG/issues/81)
+2. [Issue # 113](https://github.com/OHDSI/OncologyWG/issues/113) -> Dima's testing of the query revealed that we end up with several Value concepts for same ICDO-naaccr_item-code combination because ICDO codes drive to different schemes. To avoid this Dima will take all ICDO to Schemes from CS algorithm and take ICDO codes missing from CS algorithm from EOD. This was there wont be anymore ambiguous code besides the 13. Next steps will be to (1) Replace and release a new version of the vocabulary with duplicate issues resolved (2) Change the NAACCR ETL code to incorporate the table (Robert) (3) Have one NAACCR ETL code base and run it through SQLRender to be able to generate the different dialects. 
+3. [Issue # 176](https://github.com/OHDSI/OncologyWG/issues/176) -> As Dima is working through the Issue 113, he's discovering missing ICDO to schema relationship. He plans to use this issue to add additional codes.
+4. [Issue # 71](https://github.com/OHDSI/OncologyWG/issues/71) -> Team agreed that this task (one relationship) will be completed by Dima. We are essentially adding relationships that should have been there but not explicitly expressed. The fact that it simplifies ETL and understanding of the data is the goal of this effort. This is where we will draw the line and any other work related to the relationships will be handled by the modeling team. Rima is working on a poster on what we have done so far and will work on a paper to introduce the community so we can engage them and receive input on how to approach this. 
+5. Dima identified that there are some known issue with relationship names (e.g 'has answer LOINC' is used for NAACCR codes) are used out of context. We should use relationships in context. Adding this issue to a parking-lot modeling issues list.
+6. Following the completion of [Issue # 71](https://github.com/OHDSI/OncologyWG/issues/71), Development subgroup will work on [Issue # 186](https://github.com/OHDSI/OncologyWG/issues/186) to implement the use of this new relationship in the ETL
+7. [Issue # 67](https://github.com/OHDSI/OncologyWG/issues/67) -> This will be fixed and will be released with the factored ICDO changes.
+8. [Issue # 179](https://github.com/OHDSI/OncologyWG/issues/179) -> Rimma and Dima will meet to discuss the next steps for this.
+9. [Issue # 110](https://github.com/OHDSI/OncologyWG/issues/110) -> Conversion of NAACCR vital status variable into the proper place. Rimma will work on this as a modeling task. There were some discussions around whether we want to use NAACCR data (Death, survival date etc) to enhance our OMOP (observation end period etc). The group was leaning towards doing that as a secondary ETL if this enhancement was needed to obtain this additional information. 
+
 
 **Meeting Notes - 10/24/2019**
 
