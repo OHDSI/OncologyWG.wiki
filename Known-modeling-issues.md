@@ -1,0 +1,1 @@
+1) Dima identified that there are some known issue with relationship names (e.g 'has answer LOINC' is used for NAACCR codes) are used out of context. We should use relationships in context. Adding this issue to a parking-lot modeling issues list.
