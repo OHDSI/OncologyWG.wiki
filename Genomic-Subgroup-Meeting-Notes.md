@@ -11,7 +11,7 @@ Key Points:
 Actionable Steps for next meeting:   
 * Meera to prepare a brief overview of mCode and how it compares to our G-CDM model 
 * Chan to share the TCGA data, but this may need to be tabled for subsequent meetings if the group doesn't get approval to share it by next week.  
-* Use cases: Shaadi will share MMRF use cases once she receives approval, Meera will be sharing Breast Cancer use cases once she gets a greater understanding and what type of data is available at her institution.
+* Use cases: Shaadi will share MMRF use cases once she receives approval, Meera will be sharing Breast Cancer use cases once she gets a greater understanding and what type of data is available at her institution and the level of granularity that is possible based on this data . 
 * Update Data Source wiki accordingly   
   
 **Meeting Notes : 10/25/2019
