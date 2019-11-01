@@ -1,17 +1,17 @@
-2019-11-01
-
-Attendees: Meera Patel, Shaadi Mehr, Andrew Williams, Seojeong Shin, Christian Reich, Michael Gurley, Seng Chan You 
-
-Key Points:
--Shaadi shared the Compass open-source Multiple Myeloma dataset (https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000748.v1.p1) as an example of the type of genomics data that is available for use case development
--Shaadi will be sharing Multiple Myeloma use cases once it is approved by her organization's leadership
--Chan will reach out to TCGA to get approval to share the TCGA data for the group to explore in its use to standardize each institution's vocabularies. Michael mentioned that since most institutions use the same subset of vendors (Archer, Guardant, Tempus, Foundation Medicine, etc...) that there will be significant overlap in the format and other conventions that each of our institutional data can be found in.
-
-Actionable Steps for next meeting:
--Meera to prepare a brief overview of mCode and how it compares to our G-CDM model
--Chan to share the TCGA data, but this may need to be tabled for subsequent meetings if the group doesn't get approval to share it by next week.
--Use cases: Shaadi will share MMRF use cases once she receives approval, Meera will be sharing Breast Cancer use cases once she gets a greater understanding and what type of data is available at her institution. 
-
+2019-11-01  
+  
+Attendees: Meera Patel, Shaadi Mehr, Andrew Williams, Seojeong Shin, Christian Reich, Michael Gurley, Seng Chan You  
+  
+Key Points:  
+-Shaadi shared the Compass open-source Multiple Myeloma dataset (https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000748.v1.p1) as an example of the type of genomics data that is available for use case development  
+-Shaadi will be sharing Multiple Myeloma use cases once it is approved by her organization's leadership 
+-Chan will reach out to TCGA to get approval to share the TCGA data for the group to explore in its use to standardize each institution's vocabularies. Michael mentioned that since most institutions use the same subset of vendors (Archer, Guardant, Tempus, Foundation Medicine, etc...) that there will be significant overlap in the format and other conventions that each of our institutional data can be found in.  
+  
+Actionable Steps for next meeting:   
+-Meera to prepare a brief overview of mCode and how it compares to our G-CDM model 
+-Chan to share the TCGA data, but this may need to be tabled for subsequent meetings if the group doesn't get approval to share it by next week.  
+-Use cases: Shaadi will share MMRF use cases once she receives approval, Meera will be sharing Breast Cancer use cases once she gets a greater understanding and what type of data is available at her institution.   
+  
 **Meeting Notes : 10/25/2019
 
 Attendees: Meera Patel <PatelM9@mskcc.org>; Seng Chan You <applegna@gmail.com>; awilliams15@tuftsmedicalcenter.org; Michael J Gurley <m-gurley@northwestern.edu>; Christian Reich <reich@ohdsi.org>
