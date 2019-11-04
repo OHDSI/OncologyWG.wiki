@@ -14,29 +14,32 @@
   <td>NAACCR</td>
   <td>RDW</td>
   <td></td>
+<td></td>
+<td></td>
  <td>Jeremy Warner</td>
   <td>jeremy.warner@vumc.org</td>
-<td></td>
-<td></td>
+
  </tr>
  <tr>
   <td>MSKCC</td>
   <td></td>
   <td></td>
   <td></td>
+<td></td>
+<td></td>
  <td>Meera Patel</td>
   <td>PatelM9@mskcc.org</td>
-<td></td>
-<td></td>
+
  </tr>
  <tr>
   <td>Northwestern</td>
   <td></td>
   <td></td>
   <td></td>
+<td></td>
+<td></td>
  <td>Michael J Gurley </td>
   <td>m-gurley@northwestern.edu</td>
-<td></td>
-<td></td>
+
  </tr>
 <table>
