@@ -1,6 +1,6 @@
 ****Meeting Date: 11/6/2019****
 
-Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; yili.zhang@northwestern.edu; nicolas.niklas@iqvia.com; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;Vibhor Gupta <vgupta@pangaeadata.ai>; Askash Desai aadesai@uchc.edu; Jiang, Renjian <renjian.jiang@emory.edu>; PatelM9@mskcc.org
+Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; yili.zhang@northwestern.edu; nicolas.niklas@iqvia.com; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;David Sonnet (dsonnet@us.imshealth.com);PatelM9@mskcc.org;Rimma Belenkaya <rimma.belenkaya@gmail.com>;bethusas@mskcc.org
 
 
 Key points:
