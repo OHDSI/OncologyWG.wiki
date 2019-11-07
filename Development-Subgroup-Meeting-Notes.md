@@ -1,3 +1,31 @@
+****Meeting Date: 11/6/2019****
+
+Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; yili.zhang@northwestern.edu; nicolas.niklas@iqvia.com; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;Vibhor Gupta <vgupta@pangaeadata.ai>; Askash Desai aadesai@uchc.edu; Jiang, Renjian <renjian.jiang@emory.edu>; PatelM9@mskcc.org
+
+
+Key points:
+
+1) [Issue # 166](https://github.com/OHDSI/OncologyWG/issues/166) -> Robert is cleaning up the code on the main branch based on agreement between him and Michael and will separate out another branch for additional improvements. The logic to add the ambiguous schema is already out on the main version.
+2) [Issue # 115](https://github.com/OHDSI/OncologyWG/issues/115) -> Chan is planning to run his data through the algorithm. He should have an update for us next week. 
+3) [Issue # 183](https://github.com/OHDSI/OncologyWG/issues/183) -> Forum post has been submitted to solicit other participants in the community.
+4) [Issue # 116](https://github.com/OHDSI/OncologyWG/issues/116) -> Meeting will be scheduled with Jeremy for the week of 11/11 to discuss what he has accomplished so far and how we can contribute to fill the gaps.
+5) [Issue # 114](https://github.com/OHDSI/OncologyWG/issues/114) -> Meera and Chan are working on this. Checking with them on what is the definition of complete.
+6) [Issue # 114](https://github.com/OHDSI/OncologyWG/issues/167) -> Not started yet due to other high priority tasks.
+7) [Issue # 122](https://github.com/OHDSI/OncologyWG/issues/122) -> Complete. Current version can be considered as released and can be used.
+Next step is to go through the NAACCR ETL and help develop the NAACCR ETL SQL. [Issue # 73](https://github.com/OHDSI/OncologyWG/issues/73) will be used to implement a test.
+8) [Issue # 186](https://github.com/OHDSI/OncologyWG/issues/186) -> waiting for a vocabulary task [Issue # 71](https://github.com/OHDSI/OncologyWG/issues/71) to be completed.
+9) New [Issue # 198](https://github.com/OHDSI/OncologyWG/issues/198) has been created to make improvements to the ETL SQL and write unit tests. Anyone that wants to improve the ETL will create a branch which will be reviewed and merged with the final version. Shilpa to work with Michael on the acceptance criteria for this task as well as reach out to individuals Andrew provided as having contributed to unit tests in the past.
+10) [Issue # 166](https://github.com/OHDSI/OncologyWG/issues/166) -> Robert is cleaning up the code on the main branch based on agreement between him and Michael and will separate out another branch for additional improvements. The logic to add the ambiguous schema is already out on the main version.
+11) New [Issue # 199](https://github.com/OHDSI/OncologyWG/issues/199) assigned to Dave -> The goal is to make the code as database flavor independent as possible and come up with a strategy for translating NAACCR ETL SQL to different dialects. Main ETL will be in SQL server and then translate to other flavor. 
+12) Michael confirmed that the metric script can be shared only with metric customers. 
+13) [Issue # 152](https://github.com/OHDSI/OncologyWG/issues/152) assigned to Dave -> Starting point can be very high level steps, location of code and documentation, input format etc. 
+14) [Issue # 158](https://github.com/OHDSI/OncologyWG/issues/158) -> Rimma's team might be able to contribute to this task soon as they are building quality checks for breast cancer data although not specific to OMOP format. Left this in the to-do column for other volunteers to contribute to this effort.
+
+
+
+
+
+
 ****Meeting Date: 10/30/2019****
 
 Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; yili.zhang@northwestern.edu; nicolas.niklas@iqvia.com; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;Vibhor Gupta <vgupta@pangaeadata.ai>; Askash Desai aadesai@uchc.edu; Jiang, Renjian <renjian.jiang@emory.edu>; PatelM9@mskcc.org
