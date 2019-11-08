@@ -1,3 +1,23 @@
+**Meeting Notes - 11/7/2019**
+
+Attendees: Rimma Belenkaya <rimma.belenkaya@gmail.com>; Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Yang, Qi <Qi.Yang@us.imshealth.com>; ddymshyts@odysseusinc.com;Smith, Daniel G. <daniel.g.smith@emory.edu>;Jiang, Renjian <renjian.jiang@emory.edu>;
+
+1. Closed issues:
+[Issue # 113](https://github.com/OHDSI/OncologyWG/issues/113)
+2. All ICDO related issues will be completed on Monday
+[Issue # 67](https://github.com/OHDSI/OncologyWG/issues/67) - will have a development task. Michael and Robert will discuss what the Development decision will be based on the changes to vocabulary so the ETL can work with the changes. 
+[Issue # 146](https://github.com/OHDSI/OncologyWG/issues/146)
+[Issue # 176](https://github.com/OHDSI/OncologyWG/issues/176)
+3. New task [Issue # 200](https://github.com/OHDSI/OncologyWG/issues/200) has been added for Rimma and Dima to document the ICDO concept decisions and processing of the vital stats.
+4. [Issue # 71](https://github.com/OHDSI/OncologyWG/issues/71) will be completed by Monday.
+5. [Issue # 193](https://github.com/OHDSI/OncologyWG/issues/193) is in-progress
+6. [Issue # 197](https://github.com/OHDSI/OncologyWG/issues/197) -> Andrea from Mitre is one of the contributors of the mCode development. Rimma suggested he be invited to the next Subgroup meeting to share an overview of the mCODE model. Rimma will outline questions for him specifically for domains like outcomes, genomics, choice of their vocabulary etc.
+7. [Issue # 110](https://github.com/OHDSI/OncologyWG/issues/110) -> This discussion was complete and it can be closed. No vocabulary task is needed. A Development [Issue # 111](https://github.com/OHDSI/OncologyWG/issues/111) is open to handle the ETL changes. A separate script will be created to handle this change.
+8. [Issue # 179](https://github.com/OHDSI/OncologyWG/issues/179) -> continue to follow-up on this task as it's needed to develop the national standards.
+
+
+
+
 **Meeting Notes - 10/31/2019**
 
 Attendees: Rimma Belenkaya <rimma.belenkaya@gmail.com>; Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Yang, Qi <Qi.Yang@us.imshealth.com>; Reich, Christian <CReich@us.imshealth.com>; ddymshyts@odysseusinc.com;
