@@ -1,3 +1,8 @@
+| Outreach Opportunity| Type of Contribution|Contact|Action|Issue|
+| --- | --- | -- | -- | -- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
 <table>
  <tr>
   <td>Outreach Opportunity</td>
