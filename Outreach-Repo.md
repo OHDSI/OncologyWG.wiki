@@ -1,17 +1,12 @@
 | Outreach Opportunity| Type of Contribution|Contact|Action|Issue|
 | --- | --- | -- | -- | -- |
 | JCO CCI Special Edition | Standards developers |Peter Yu, Peter.Yu@hhchealth.org|Christian (and Dima?) will get back to them|Harmonizing and integrating data representation structures is a foundational necessity. |
-| IMO | Data Holders |Andy Kanter|Christian & Rimma|Harmonizing and integrating data representation structures is a foundational necessity. |
+| IMO | Data Holders |Andy Kanter|Christian & Rimma|Harmonizing and integrating data representation structures is a foundation necessity. |
+| NAACCR| Standards developers ||Andrew|Outreach is high priority|
+
 
 <table>
 
-<tr>
-  <td>NAACCR</td>
-  <td>Standards developers</td>
-  <td></td>
-  <td>Andrew</td>
-  <td>utreach is high prioritys</td>
- </tr>
 <tr>
   <td>CAP</td>
   <td>Standards developers</td>
