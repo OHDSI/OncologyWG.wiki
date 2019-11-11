@@ -3,17 +3,8 @@
 | JCO CCI Special Edition | Standards developers |Peter Yu, Peter.Yu@hhchealth.org|Christian (and Dima?) will get back to them|Harmonizing and integrating data representation structures is a foundational necessity. |
 | IMO | Data Holders |Andy Kanter|Christian & Rimma|Harmonizing and integrating data representation structures is a foundation necessity. |
 | NAACCR| Standards developers ||Andrew|Outreach is high priority|
+|CAP|Standards developers||Rimma and Christian|Identified as high priority|
 
-
-<table>
-
-<tr>
-  <td>CAP</td>
-  <td>Standards developers</td>
-  <td></td>
-  <td>Rimma and Christian</td>
-  <td>Identified as high priority</td>
- </tr>
 
 <tr>
   <td>SEER</td>
