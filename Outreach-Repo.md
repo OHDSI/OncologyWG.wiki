@@ -1,16 +1,10 @@
 | Outreach Opportunity| Type of Contribution|Contact|Action|Issue|
 | --- | --- | -- | -- | -- |
 | JCO CCI Special Edition | Standards developers |Peter Yu, Peter.Yu@hhchealth.org|Christian (and Dima?) will get back to them|Harmonizing and integrating data representation structures is a foundational necessity. |
-| git diff | Show file differences that haven't been staged |
+| IMO | Data Holders |Andy Kanter|Christian & Rimma|Harmonizing and integrating data representation structures is a foundational necessity. |
 
 <table>
 
-  <td >IMO</td>
-  <td>Data Holders</td>
-  <td >Andy Kanter</td>
-  <td >Christian & Rimma</td>
-  <td >Harmonizing and integrating data representation structures is a foundational necessity. </td>
- </tr>
 <tr>
   <td>NAACCR</td>
   <td>Standards developers</td>
