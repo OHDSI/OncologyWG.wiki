@@ -1,24 +1,10 @@
 | Outreach Opportunity| Type of Contribution|Contact|Action|Issue|
 | --- | --- | -- | -- | -- |
-| git status | List all new or modified files |
+| JCO CCI Special Edition | Standards developers |Peter Yu, Peter.Yu@hhchealth.org|Christian (and Dima?) will get back to them|Harmonizing and integrating data representation structures is a foundational necessity. |
 | git diff | Show file differences that haven't been staged |
 
 <table>
- <tr>
-  <td>Outreach Opportunity</td>
-  <td>Type of Contribution</td>
-  <td>Contact/td>
-<td>Action</td>
-<td>Issue</td>
- </tr>
- <tr >
-  <td>JCO CCI Special Edition</td>
-  <td>Standards developers</td>
-  <td>Peter Yu, Peter.Yu@hhchealth.org</td>
-  <td>Christian (and Dima?) will get back to them</td>
-  <td>Harmonizing and integrating data representation structures is a foundational necessity. </td>
- </tr>
- <tr >
+
   <td >IMO</td>
   <td>Data Holders</td>
   <td >Andy Kanter</td>
