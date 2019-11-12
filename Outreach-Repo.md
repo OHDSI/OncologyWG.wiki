@@ -24,44 +24,9 @@
 |Sean Khozin||||Christian (to include Andrew)||
 |Hopkins||Chris Chute||Andrew|
 |Emory|Use Case/Research Study|Daniel Smith|daniel.g.smith@emory.edu||Renjian Jiang from Emory is also contributing to the use case|
-  <td>EU opportunity to run extended Oncology CDM (Tumor registry)</td>
-  <td>Data holders</td>
-  <td>Michael Gurley</td>
-  <td>Michael Gurley</td>
-  <td>Bring in all of CAPRICORN’s data?</td>
- </tr>
-<tr>
-  <td >Korean to run extended Oncology</td>
-  <td>Data holders</td>
-  <td>Sehee Chang, sehee.chang@evidnet.co.kr
-</td>
-  <td>Andrew</td>
-  <td></td>
- </tr>
-<tr>
-  <td>Ajou University data </td>
-  <td>Data holders</td>
-  <td>Seng Chan You, applegna@gmail.com
-</td>
-  <td>Andrew</td>
-  <td></td>
- </tr>
-<tr>
-  <td>Providence</td>
-  <td>Data holders</td>
-  <td>Paul Tittel, paul.tittel@providence.org
-</td>
-  <td>Christian
-</td>
-  <td></td>
- </tr>
-<tr>
-  <td>Providence</td>
-  <td>Use cases/Studies</td>
-  <td>Paul Tittel, paul.tittel@providence.org
-</td>
-  <td>Christian
-</td>
-  <td></td>
- </tr>
-</table>
+|EU opportunity to run extended Oncology CDM (Tumor registry)|Data holders|Michael Gurley|Michael Gurley|Bring in all of CAPRICORN’s data?|
+|Korean to run extended Oncology|Data holders|Sehee Chang, sehee.chang@evidnet.co.kr|Andrew||
+|Ajou University data|Data holders|Seng Chan You, applegna@gmail.com|Andrew|
+|Providence|Data holders|Paul Tittel, paul.tittel@providence.org|Christian||
+|Providence|Use cases/Studies|Paul Tittel, paul.tittel@providence.org|Christian|
+
