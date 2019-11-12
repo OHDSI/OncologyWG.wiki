@@ -7,7 +7,7 @@
 |SEER|Standards developers||Andrew|Identified as high priority|
 |NIH|Data Holder||Andrew|Need to reach out to them to understand the SEER-NAACCR relationship and what work is already done to standardize|
 |Nebraska Lexicon|Standards developers|Scott Campbell, wcampbel@unmc.edu||Identified as high priority; Complete evaluation and proposal before outreach|
-|MCOD|Standards developers||Rimma & Christian||
+|mCode|Standards developers||Rimma & Christian||
 |ICD-O|Standards developers||||Wait until our vocab is finished tweaking and tested against use cases|
 |CD2H|Data holders|Chris Chute, Christopher Chute <chute@jhu.edu>|Andrew|Andrew has invited participation from CD2H group to attend subgroup calls or invite the Oncology WG to do a presentation to the CD2H group.|
 |Mount Sinai|Data holders|Joseph Finkelstein, joseph.finkelstein@mssm.edu|Christian||
