@@ -19,7 +19,7 @@
 |Vibhor Gupta|Methods|Vibhor Gupta, vgupta@pangaeadata.ai|Christian|His organization has built the algorithm to determine phenotypes from medical notes of EHRs that can detect progression/recurrence/metastasis based on the same input (of medical notes). Christian suggested we hear him out and decide where he fits.|
 |Ray Chen|Data holders||Andrew||
 |Jeremy|Data holders||Andrew||
-|Iannis Drakos|||||Christian||
+|Center for Surgical Science||Ioannis Drakos iod@regionsjaelland.dk|||Christian||
 |Maxim||||Andrew||
 |Sean Khozin||||Christian (to include Andrew)||
 |Hopkins||Chris Chute||Andrew||
