@@ -4,151 +4,23 @@
 | IMO | Data Holders |Andy Kanter|Christian & Rimma|Harmonizing and integrating data representation structures is a foundation necessity. |
 | NAACCR| Standards developers ||Andrew|Outreach is high priority|
 |CAP|Standards developers||Rimma and Christian|Identified as high priority|
-
-
-<tr>
-  <td>SEER</td>
-  <td>Standards developers</td>
-  <td></td>
-  <td>Andrew</td>
-  <td>Identified as high priority</td>
- </tr>
-
-<tr>
-  <td>NIH
-</td>
-  <td>Data Holder</td>
-  <td></td>
-  <td>Andrew</td>
-  <td>Need to reach out to them to understand the SEER-NAACCR relationship and what work is already done to standardize</td>
- </tr>
-
-<tr>
-  <td>Nebraska Lexicon
-</td>
-  <td>Standards developers
-</td>
-  <td>Scott Campbell, wcampbel@unmc.edu
-</td>
-  <td>
-</td>
-  <td>Identified as high priority; Complete evaluation and proposal before outreach</td>
- </tr>
-<tr>
-<td>MCOD	</td>
-<td>Standards developers</td>
-<td></td>
-<td>Rimma & Christian</td>
-<td></td>
-</tr>	
-<tr>
-  <td>ICD-O
-</td>
-  <td>Standards developers
-</td>
-  <td>
-</td>
-  <td>
-</td>
-  <td>Wait until our vocab is finished tweaking and tested against use cases
-</td>
- </tr>
-<tr >
-  <td >CD2H
-</td>
-  <td>Data holders
-</td>
-  <td>Chris Chute, Christopher Chute <chute@jhu.edu>
-</td>
-  <td>Andrew	
-</td>
-  <td>Andrew has invited participation from CD2H group to attend subgroup calls or invite the Oncology WG to do a presentation to the CD2H group.
-</td>
- </tr>
-<tr></td>
-<td>Mount Sinai	</td>
-<td>Data holders</td>
-<td>Joseph Finkelstein, joseph.finkelstein@mssm.edu</td>	
-<td>Christian</td>
-<td></td>
-</tr>
-<tr>
-<td>Montefiore	</td>
-<td>Data holders</td>
-<td>Parsa Mirhaji, Parsa.mirhaji@einstein.yu.edu</td>
-<td>Christian</td>
-<td></td>
-</tr>
-<tr>
-<td>PIONEER	</td>
-<td>Data holders</td>
-<td>Tom	Abbott, thomas.abbott@astellas.com	</td>
-<td>Christian</td>
-<td></td>
-</tr>
-<tr>
-<td>HARMONY	</td>
-<td>Data holders</td>
-<td>Santiago Moralejo, harmonyoffice@ibsal.es	</td>
-<td>Christian</td>
-<td></td>
-</tr>
-<tr>		
-<td>Columbia	</td>
-<td>Data holders</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>	
-<td>Ideker Lab UC San Diego	Methods	</td>
-<td>Data Holder</td>
-<td>Dexter Pratt, dexterpratt.bio@gmail.com</td>
-<td>Christian</td>
-<td></td>
-</tr>
-<tr>
-<td>Vibhor Gupta	</td>
-<td>Methods	</td>
-<td>Vibhor Gupta, vgupta@pangaeadata.ai</td>
-<td>Christian</td>
-<td></td>
-</tr>
-<tr>
-<td>
-Ray Chen	</td>
-<td>Data holders</td>
-<td></td>
-<td></td>
-<td>Andrew</td>
-<td></td>
-</tr>
-<tr>
-<td>Jeremy 	</td>	
-<td>Data holders</td>
-<td></td>
-<td></td>		
-<td>Andrew</td>
-<td></td>
-</tr>
-<tr>
-<td>Iannis Drakos	</td>	
-<td></td>
-<td></td>
-<td></td>		
-<td>Christian</td>	
-<td></td>
-</tr>
-<tr>
-<td>Maxim	</td>	
-<td></td>
-<td></td>
-<td></td>		
-<td>Andrew</td>
-<td></td>
-</tr>
-<tr>
+|SEER|Standards developers||Andrew|Identified as high priority|
+|NIH|Data Holder||Andrew|Need to reach out to them to understand the SEER-NAACCR relationship and what work is already done to standardize|
+|Nebraska Lexicon|Standards developers|Scott Campbell, wcampbel@unmc.edu||Identified as high priority; Complete evaluation and proposal before outreach|
+|MCOD|Standards developers||Rimma & Christian||
+|ICD-O|Standards developers||||Wait until our vocab is finished tweaking and tested against use cases|
+|CD2H|Data holders|Chris Chute, Christopher Chute <chute@jhu.edu>|Andrew|Andrew has invited participation from CD2H group to attend subgroup calls or invite the Oncology WG to do a presentation to the CD2H group.|
+|Mount Sinai|Data holders|Joseph Finkelstein, joseph.finkelstein@mssm.edu|Christian||
+|Montefiore|Data holders|Parsa Mirhaji, Parsa.mirhaji@einstein.yu.edu|Christian||
+|PIONEER|Data holders|Tom	Abbott, thomas.abbott@astellas.com|Christian||
+|HARMON|Data holders|Santiago Moralejo, harmonyoffice@ibsal.es|Christian||
+|Columbia|Data holders||||
+|Ideker Lab UC San Diego	Methods|Data Holder|Dexter Pratt, dexterpratt.bio@gmail.com|Christian||
+|Vibhor Gupta|Methods|Vibhor Gupta, vgupta@pangaeadata.ai|Christian||
+|Ray Chen|Data holders||Andrew||
+|Jeremy|Data holders||Andrew||
+|Iannis Drakos|||||Christian|
+|Maxim||||Andrew|
 <td>Sean Khozin	</td>	
 <td></td>
 <td></td>
