@@ -13,7 +13,7 @@
 |Mount Sinai|Data holders|Joseph Finkelstein, joseph.finkelstein@mssm.edu|Christian||
 |Montefiore|Data holders|Parsa Mirhaji, Parsa.mirhaji@einstein.yu.edu|Christian||
 |PIONEER|Data holders|Tom	Abbott, thomas.abbott@astellas.com|Christian||
-|HARMON|Data holders|Santiago Moralejo, harmonyoffice@ibsal.es|Christian||
+|HARMONY|Data holders|Santiago Moralejo, harmonyoffice@ibsal.es|Christian||
 |Columbia|Data holders||||
 |Ideker Lab UC San Diego	Methods|Data Holder|Dexter Pratt, dexterpratt.bio@gmail.com|Christian||
 |Vibhor Gupta|Methods|Vibhor Gupta, vgupta@pangaeadata.ai|Christian|His organization has built the algorithm to determine phenotypes from medical notes of EHRs that can detect progression/recurrence/metastasis based on the same input (of medical notes). Christian suggested we hear him out and decide where he fits.|
