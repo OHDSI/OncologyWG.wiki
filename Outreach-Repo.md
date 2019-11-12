@@ -23,7 +23,7 @@
 |Hyve||Maxim Moinat|Andrew||
 |FDA||Sean Khozin|Christian (to include Andrew)||
 |Hopkins||Chris Chute|Andrew||
-|Emory|Use Case/Research Study|Daniel Smith daniel.g.smith@emory.edu||Shilpa|Renjian Jiang from Emory is also contributing to the use case|
+|Emory|Use Case/Research Study|Daniel Smith daniel.g.smith@emory.edu|Shilpa||Renjian Jiang from Emory is also contributing to the use case|
 |EU opportunity to run extended Oncology CDM (Tumor registry)|Data holders|Michael Gurley|Michael Gurley|Bring in all of CAPRICORN’s data?|
 |Korean to run extended Oncology|Data holders|Sehee Chang, sehee.chang@evidnet.co.kr|Andrew||
 |Ajou University data|Data holders|Seng Chan You, applegna@gmail.com|Andrew||
