@@ -2,7 +2,7 @@
 | -- | -- | -- | -- | -- |
 | JCO CCI Special Edition | Standards developers |Peter Yu, Peter.Yu@hhchealth.org|Christian (and Dima?) will get back to them|Harmonizing and integrating data representation structures is a foundational necessity. |
 | IMO | Data Holders |Andy Kanter|Christian & Rimma|Harmonizing and integrating data representation structures is a foundation necessity. |
-| NAACCR| Standards developers ||Andrew|Outreach is high priority|
+|NAACCR|Standards developers ||Andrew|Outreach is high priority|
 |CAP|Standards developers||Rimma and Christian|Identified as high priority|
 |SEER|Standards developers||Andrew|Identified as high priority|
 |NIH|Data Holder||Andrew|Need to reach out to them to understand the SEER-NAACCR relationship and what work is already done to standardize|
@@ -28,5 +28,5 @@
 |Korean to run extended Oncology|Data holders|Sehee Chang, sehee.chang@evidnet.co.kr|Andrew||
 |Ajou University data|Data holders|Seng Chan You, applegna@gmail.com|Andrew||
 |Providence|Data holders|Paul Tittel, paul.tittel@providence.org|Christian||
-|Providence|Use cases/Studies|Paul Tittel, paul.tittel@providence.org|Christian||
+|NIH|Use cases/Studies|Elad Sharon, sharone@mail.nih.gov|Christian||
 
