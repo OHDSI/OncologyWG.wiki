@@ -21,31 +21,9 @@
 |Jeremy|Data holders||Andrew||
 |Iannis Drakos|||||Christian|
 |Maxim||||Andrew|
-<td>Sean Khozin	</td>	
-<td></td>
-<td></td>
-<td></td>		
-<td>Christian (to include Andrew)</td>
-<td></td>
-</tr>
-<tr>
-<td>Hopkins</td>	
-<td></td>
-<td>Chris Chute</td>
-<td></td>		
-<td>Andrew</td>
-<td></td>
-</tr>
-<tr >
-<tr>
-<td>Emory</td>	
-<td>Use Case/Research Study</td>
-<td>Daniel Smith</td>
-<td>daniel.g.smith@emory.edu</td>		
-<td></td>
-<td>Renjian Jiang from Emory is also contributing to the use case</td>
-</tr>
-<tr >
+|Sean Khozin||||Christian (to include Andrew)||
+|Hopkins||Chris Chute||Andrew|
+|Emory|Use Case/Research Study|Daniel Smith|daniel.g.smith@emory.edu||Renjian Jiang from Emory is also contributing to the use case|
   <td>EU opportunity to run extended Oncology CDM (Tumor registry)</td>
   <td>Data holders</td>
   <td>Michael Gurley</td>
