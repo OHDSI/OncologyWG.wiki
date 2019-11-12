@@ -20,8 +20,8 @@
 |Ray Chen|Data holders||Andrew||
 |Jeremy|Data holders||Andrew||
 |Center for Surgical Science|Data Holder|Ioannis Drakos iod@regionsjaelland.dk|Christian|They plan on mapping their full datasets from national oncology registers using the OMOP oncology module.|
-|Maxim||||Andrew||
-|Sean Khozin||||Christian (to include Andrew)||
+|Maxim|||Andrew||
+|Sean Khozin|||Christian (to include Andrew)||
 |Hopkins||Chris Chute||Andrew||
 |Emory|Use Case/Research Study|Daniel Smith daniel.g.smith@emory.edu|||Renjian Jiang from Emory is also contributing to the use case|
 |EU opportunity to run extended Oncology CDM (Tumor registry)|Data holders|Michael Gurley|Michael Gurley|Bring in all of CAPRICORN’s data?|
