@@ -1,3 +1,27 @@
+****Meeting Date: 11/13/2019****
+
+Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; yili.zhang@northwestern.edu; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;David Sonnet (dsonnet@us.imshealth.com); bethusas@mskcc.org
+
+
+Key points:
+
+1)	[Issue # 73](https://github.com/OHDSI/OncologyWG/issues/73) -> Qi is looking into comments by Christian and Jeremy. He plans to discuss it further with Michael to come up with next steps.  
+2) [Issue # 166](https://github.com/OHDSI/OncologyWG/issues/166) -> Robert is cleaning up the code on the main branch based on agreement between him and Michael and will separate out another branch for additional improvements. The logic to add the ambiguous schema is already out on the main version.
+3) [Issue # 115](https://github.com/OHDSI/OncologyWG/issues/115) -> Chan is working on enhancing the rug regimen algorithm and is planning to run his data through the algorithm. Michael has received request from individuals in the community to build the algorithm. Anastasios will be setting up a working session with Chan and others to work on the algorithm.
+4) [Issue # 116](https://github.com/OHDSI/OncologyWG/issues/116) -> Meeting will Jeremy has been moved to 11/22 due to scheduling issues.
+5) [Issue # 114](https://github.com/OHDSI/OncologyWG/issues/114) -> No current update on this issue.
+6) [Issue # 186](https://github.com/OHDSI/OncologyWG/issues/186) -> This issue needs assignment. Dima plans to have vocabulary task [Issue # 71](https://github.com/OHDSI/OncologyWG/issues/71) completed this week.
+7) [Issue # 198](https://github.com/OHDSI/OncologyWG/issues/198) Maxim and Claire have been invited to present their approach to unit testing in the 11/20 Development call. The idea is look at their approach and best practices.
+8) [Issue # 199](https://github.com/OHDSI/OncologyWG/issues/199) Dave is making good progress with this and should have something for the team to review soon.
+9) [Issue # 152](https://github.com/OHDSI/OncologyWG/issues/152) assigned to Dave -> no new update since last call. 
+10) Created issue [Issue # 205](https://github.com/OHDSI/OncologyWG/issues/205) as a development activity following the vocabulary change [Issue # 67](https://github.com/OHDSI/OncologyWG/issues/67) to create ICD0 concept for ‘unknown histology’.
+11) Below are issues in the to-do list that that are waiting on assignment:
+- [Issue # 111](https://github.com/OHDSI/OncologyWG/issues/111) -> Michael has a plan for the Development strategy. Waiting on resource assignment.
+- [Issue # 167](https://github.com/OHDSI/OncologyWG/issues/167) -> Moving this back to to-do as there is nobody assigned to work on this issue. Looking for volunteers to work on this issue.
+- [Issue # 158](https://github.com/OHDSI/OncologyWG/issues/158) -> Rimma's team might be able to contribute to this task soon as they are building quality checks for breast cancer data although not specific to OMOP format. Left this in the to-do column for other volunteers to contribute to this effort.
+
+
+
 ****Meeting Date: 11/6/2019****
 
 Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; yili.zhang@northwestern.edu; nicolas.niklas@iqvia.com; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;David Sonnet (dsonnet@us.imshealth.com);PatelM9@mskcc.org;Rimma Belenkaya <rimma.belenkaya@gmail.com>;bethusas@mskcc.org
