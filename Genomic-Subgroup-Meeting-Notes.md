@@ -1,4 +1,12 @@
-2019-11-01  
+
+**Meeting Notes : 11/15/2019
+  
+Attendees: Meera Patel, Seojeong Shin, Michael Gurley, Seng Chan You 
+
+https://www.youtube.com/watch?v=oU8gvqHGXRc
+
+
+**Meeting Notes : 11/01/2019
   
 Attendees: Meera Patel, Shaadi Mehr, Andrew Williams, Seojeong Shin, Christian Reich, Michael Gurley, Seng Chan You  
   
