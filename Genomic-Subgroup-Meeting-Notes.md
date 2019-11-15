@@ -4,6 +4,7 @@
 Attendees: Meera Patel, Seojeong Shin, Michael Gurley, Seng Chan You, Asieh Golozar <asieh.golozar@gmail.com>, watsona1@mskcc.org, Gaentzsch, Ricarda <rgaentzsch@uk.imshealth.com>
 
 https://www.youtube.com/watch?v=oU8gvqHGXRc
+https://github.com/biocommons/hgvs
 
 
 **Meeting Notes : 11/01/2019
