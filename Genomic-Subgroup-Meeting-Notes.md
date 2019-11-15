@@ -6,6 +6,9 @@ Attendees: Meera Patel, Seojeong Shin, Michael Gurley, Seng Chan You, Asieh Golo
 https://www.youtube.com/watch?v=oU8gvqHGXRc
 https://github.com/biocommons/hgvs
 http://www.sequenceontology.org/browser/obob.cgi
+http://www.sequenceontology.org/browser/obob.cgi
+http://varnomen.hgvs.org/
+
 
 
 
