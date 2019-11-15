@@ -1,7 +1,7 @@
 
 **Meeting Notes : 11/15/2019
   
-Attendees: Meera Patel, Seojeong Shin, Michael Gurley, Seng Chan You 
+Attendees: Meera Patel, Seojeong Shin, Michael Gurley, Seng Chan You, Asieh Golozar <asieh.golozar@gmail.com>, watsona1@mskcc.org, Gaentzsch, Ricarda <rgaentzsch@uk.imshealth.com>
 
 https://www.youtube.com/watch?v=oU8gvqHGXRc
 
