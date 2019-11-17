@@ -2,12 +2,25 @@
 
 Attendees: Rimma Belenkaya <rimma.belenkaya@gmail.com>; Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Yang, Qi <Qi.Yang@us.imshealth.com>; ddymshyts@odysseusinc.com;Smith, Daniel G. <daniel.g.smith@emory.edu>;Jiang, Renjian <renjian.jiang@emory.edu>;
 
-1. Dima is working on completing all ICDO related issues (below):
+1. Closed issues
+[Issue # 110](https://github.com/OHDSI/OncologyWG/issues/110) -> This discussion has been closed
+2. Dima is working on completing issues below:
 [Issue # 67](https://github.com/OHDSI/OncologyWG/issues/67) - will have a development task. Michael and Robert will discuss what the Development decision will be based on the changes to vocabulary so the ETL can work with the changes. 
 [Issue # 146](https://github.com/OHDSI/OncologyWG/issues/146)
 [Issue # 176](https://github.com/OHDSI/OncologyWG/issues/176)
-2. Shilpa to schedule a kick-off call the week of 11/17 for the CAP and NAACCR standardization projects that is being led by Olga Ganina. Issues that belong to the creation of standard vocabulary along with outreach effort will fall under the project. Michael has sent the limited mapping between CAP and NAACCR that CAP provided.
-3. AJCC is not covered under the above. 
+[Issue # 71](https://github.com/OHDSI/OncologyWG/issues/71) 
+3. Issues in-progress
+[Issue # 193](https://github.com/OHDSI/OncologyWG/issues/193) is in-progress
+[Issue # 179](https://github.com/OHDSI/OncologyWG/issues/179) -> continue to follow-up on this task as it's needed to develop the national standards.
+[Issue # 197](https://github.com/OHDSI/OncologyWG/issues/197) -> May from mCODE will join our Genomic meeting on 11/22 to present the Genomics part of the model. Rimma will reach out to Mark Cramer about the clinical model.
+3. Shilpa to schedule a kick-off call the week of 11/17 for the CAP and NAACCR standardization projects that is being led by Olga Ganina. Issues that belong to the creation of standard vocabulary along with outreach effort will fall under the project. Michael has provided the limited mapping between CAP and NAACCR that CAP provided.
+4. AJCC is not covered under the above project. In the assessment of the criticality of AJCC staging system in the completion of the milestone, Michael pointed out that there are a lot of missing codes. As we continue to pursue AJCC, perhaps there is an option to just obtain the codes from them and hold off on the descriptions. Obtaining the descriptions might also mean a significant amount of vocabulary maintenance work which we are not sure we are willing to take on at this point.
+Michael is going to calculate all the values that are missing, distribute them to everyone to query their data to get a sense of how much data will be non-usable. Will discuss this further in the Outreach call on 11/19 with Christian.  
+6. [Issue # 200](https://github.com/OHDSI/OncologyWG/issues/200) All documentation related tasks are critical and need to be published for users. In terms of our ETL preparedness, Robert has pushed a version to address ambiguities as well as improve performance. There are other specific tasks (date) that need to be fixed, write unit tests etc. It was decided that once the ETL is finalized, documentation can be started.
+Teams recommendation of utilizing documentation experts from the OHDSI community is currently being evaluated. Christian does not think that Mui and Meghan have knowledge in the area or the availability to help with documentation. Will reach out to Claire to see if she can help as she has experience with the CDM documentation to make it into a presentable and public facing format. Rimma will help with the content.
+9. For the completion of the milestone ‘running symposium plots with expanded participation’, we need to decide what completion of the milestone is. Whether the CAP/NAACR standardization work needs to be completed before this milestone can be considered complete. 
+10. For the NAACCR de-duplication effort the recommendation is to focus on starting with a use case, identify what variables need to be de-duplicated for the user case to run. Next step is to review the use cases in the Vocabulary Subgroup meeting.
+
 
 
 
