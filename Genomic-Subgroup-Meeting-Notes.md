@@ -15,11 +15,17 @@ Attendees: Meera Patel, Seojeong Shin, Michael Gurley, Seng Chan You, Asieh Golo
 4) Based on the above, the goal is to figure out the representation of BCRA, ER/HER/PR statuses in the new Genomic model. This would require joining the Genomic data with Oncology model to tie it to the clinical aspects of the decision making.
 
 5) Cohort further to get the molecular signatures:
-gene - Represent gene names instead of codes. 
-locus - Challenges with standardizing this information. We need to know what the ranges mean.
+(a) gene - Represent gene names instead of codes. 
+(b) locus - Challenges with standardizing this information. We need to know what the ranges mean.
 nucleotide
-AA - Chan has the rules for this signature in their model. This was not created for OHDSI but for another organization. (http://varnomen.hgvs.org/, https://github.com/biocommons/hgvs) 
-fold_change
+(c) AA - Chan has the rules for this signature in their model. This was not created for OHDSI but for another organization. (http://varnomen.hgvs.org/, https://github.com/biocommons/hgvs) 
+(d) Nucleotide and Aberration_Type - Chan has figured out how to standardize this in the model. The sequence ontology system was used to generate the hierarchy (http://www.sequenceontology.org/browser/obob.cgi). Need to investigate Aberration_Type since it differs among institutions. This is a known challenge. 
+(d) fold_change - This represents the exponential changes in QPCR when representing quantities between baselines. This may not be of value for our use case.
+
+Meera will place the spreadsheet with the molecular signatures on the Git.
+
+6) Need vocabulary team to evaluate the above rules for standardization.
+
 1. First require ensuring that these values are standard vocabulary so requires assessing coverage
 2. assessing what is important to include as part of the molecular signature
 3. Assessing how this fits into the model
@@ -52,7 +58,7 @@ Useful link
 https://www.youtube.com/watch?v=oU8gvqHGXRc
 
 http://www.sequenceontology.org/browser/obob.cgi
-http://www.sequenceontology.org/browser/obob.cgi
+
 
 
 
