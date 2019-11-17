@@ -3,11 +3,56 @@
   
 Attendees: Meera Patel, Seojeong Shin, Michael Gurley, Seng Chan You, Asieh Golozar <asieh.golozar@gmail.com>, watsona1@mskcc.org, Gaentzsch, Ricarda <rgaentzsch@uk.imshealth.com>
 
+1) With the ultimate goal being to standardize genomic data to enhance clinical decision-making in cancer, Meera presented a use case from her organization to walk through the challenges, vocabulary standardization areas and next steps.
+
+2) Standardizing genomic data requires getting the molecular signature of the somatic variance of the solid tumor.
+
+3) Tumor cohorting as it exists at MSKCC:
+(a) Germline mutations (BRCA) > Need to distinguishing between germline mutations and somatic mutations. Chan confirmed that his model does include this status.
+(b) Receptor status of the tumor: ER/HER/PR status guides treatment selection because the drugs bind to these receptors to take effect. Chan will verify if the model can represent the receptor status on the variant level.
+(c) Metastasis versus primary versus local versus distal recurrence so far (Descriptive statistics of actionable mutations. These are included since clinical manifestation to know for the use case) > This is represented by the Oncology model. 
+
+4) Based on the above, the goal is to figure out the representation of BCRA, ER/HER/PR statuses in the new Genomic model. This would require joining the Genomic data with Oncology model to tie it to the clinical aspects of the decision making.
+
+5) Cohort further to get the molecular signatures:
+gene - Represent gene names instead of codes. 
+locus - Challenges with standardizing this information. We need to know what the ranges mean.
+nucleotide
+AA - Chan has the rules for this signature in their model. This was not created for OHDSI but for another organization. (http://varnomen.hgvs.org/, https://github.com/biocommons/hgvs) 
+fold_change
+1. First require ensuring that these values are standard vocabulary so requires assessing coverage
+2. assessing what is important to include as part of the molecular signature
+3. Assessing how this fits into the model
+
+Other factors to consider:
+MSI
+Tumor mutational burden
+
+outcomes:
+Focus on validated outcomes
+
+treatment response and performance (ie adverse effects)
+-surgical
+-neoadjuvant
+-adjuvant
+Risk for recurrence
+Progression
+
+foundational work for even greater granularity
+pharmacogenomics
+immunogenomics
+
+
+
+-Assessing coverage with TCGA vocabulary
+-representation of ER
+
+
+Useful link
 https://www.youtube.com/watch?v=oU8gvqHGXRc
-https://github.com/biocommons/hgvs
+
 http://www.sequenceontology.org/browser/obob.cgi
 http://www.sequenceontology.org/browser/obob.cgi
-http://varnomen.hgvs.org/
 
 
 
