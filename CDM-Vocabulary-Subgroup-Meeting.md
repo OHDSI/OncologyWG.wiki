@@ -1,3 +1,17 @@
+**Meeting Notes - 11/14/2019**
+
+Attendees: Rimma Belenkaya <rimma.belenkaya@gmail.com>; Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Yang, Qi <Qi.Yang@us.imshealth.com>; ddymshyts@odysseusinc.com;Smith, Daniel G. <daniel.g.smith@emory.edu>;Jiang, Renjian <renjian.jiang@emory.edu>;
+
+1. Dima is working on completing all ICDO related issues (below):
+[Issue # 67](https://github.com/OHDSI/OncologyWG/issues/67) - will have a development task. Michael and Robert will discuss what the Development decision will be based on the changes to vocabulary so the ETL can work with the changes. 
+[Issue # 146](https://github.com/OHDSI/OncologyWG/issues/146)
+[Issue # 176](https://github.com/OHDSI/OncologyWG/issues/176)
+2. Shilpa to schedule a kick-off call the week of 11/17 for the CAP and NAACCR standardization projects that is being led by Olga Ganina. Issues that belong to the creation of standard vocabulary along with outreach effort will fall under the project. Michael has sent the limited mapping between CAP and NAACCR that CAP provided.
+3. AJCC is not covered under the above. 
+
+
+
+
 **Meeting Notes - 11/7/2019**
 
 Attendees: Rimma Belenkaya <rimma.belenkaya@gmail.com>; Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Yang, Qi <Qi.Yang@us.imshealth.com>; ddymshyts@odysseusinc.com;Smith, Daniel G. <daniel.g.smith@emory.edu>;Jiang, Renjian <renjian.jiang@emory.edu>;
