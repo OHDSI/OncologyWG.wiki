@@ -3,32 +3,35 @@
   
 Attendees: Meera Patel, Seojeong Shin, Michael Gurley, Seng Chan You, Asieh Golozar <asieh.golozar@gmail.com>, watsona1@mskcc.org, Gaentzsch, Ricarda <rgaentzsch@uk.imshealth.com>
 
-1) With the ultimate goal being to standardize genomic data to enhance clinical decision-making in cancer, Meera presented a use case from her organization to walk through the challenges, vocabulary standardization areas and next steps.
+Breast Cancer Use Case Kick-Off
+The ultimate goal is to standardize genomic data to enhance clinical decision-making in cancer.
+This requires getting the molecular signature of the somatic variance of the solid tumor.
+•	What genomic data elements comprise the molecular signature of a tumor?
+•	How can this molecular signature be represented in the CDM/G-CDM?
+Example Issues the Genomics WG was formed to tackle:
+1. Distinguishing between germline mutations and somatic mutations is one of the challenges in oncology genomics
+2. Tumor receptor status (ie HER2/ER/PR) has historically been reported as either negative or positive for each using immunohistochemistry, but now they are being reported with granularity at the variant level. How do we store and represent this information now that it isn't boolean? How can we make use of this granularity in clinical decision-making?
 
-2) Standardizing genomic data requires getting the molecular signature of the somatic variance of the solid tumor.
+Components of "Molecular Signature" available for the breast cancer use case were reviewed today:
+•	Gene
+o	Our standardization task: creating naming/labeling conventions
+•	Locus
+o	Our standardization task: some loci are reported in exon ranges and it is not clear what it means. Ricarda and Adam suggested that this is due to splicing. Further investigation is required to aid standardization.
+•	Nucleotide
+o	Upon review today, it was concluded that this data is reported using a standard.
+•	AA change
+o	Loosely follows HGVS rules and one of the challenges is creating a set of rules that must be followed in parsing this data as part of a standard. Challenges in this need to be further investigated and demonstrated.
+•	Fold change: 
+o	Unclear what this variable means. 
+•	Aberrations
+o	Our standardization task: identify or develop standards for the ways aberrations are grouped and named
 
-3) Tumor cohorting as it exists at MSKCC:
-(a) Germline mutations (BRCA) > Need to distinguishing between germline mutations and somatic mutations. Chan confirmed that his model does include this status.
-(b) Receptor status of the tumor: ER/HER/PR status guides treatment selection because the drugs bind to these receptors to take effect. Chan will verify if the model can represent the receptor status on the variant level.
-(c) Metastasis versus primary versus local versus distal recurrence so far (Descriptive statistics of actionable mutations. These are included since clinical manifestation to know for the use case) > This is represented by the Oncology model. 
-
-4) Based on the above, the goal is to figure out the representation of BCRA, ER/HER/PR statuses in the new Genomic model. This would require joining the Genomic data with Oncology model to tie it to the clinical aspects of the decision making.
-
-5) Cohort further to get the molecular signatures (Meera will place the spreadsheet with the molecular signatures on the Git):
-(a) gene - Represent gene names instead of codes. 
-(b) locus - Challenges with standardizing this information. We need to know what the ranges mean.
-(c) AA - Chan has the rules for this signature in their model. This was not created for OHDSI but for another organization. (http://varnomen.hgvs.org/, https://github.com/biocommons/hgvs) 
-(d) Nucleotide and Aberration_Type - Chan has figured out how to standardize this in the model. The sequence ontology system was used to generate the hierarchy (http://www.sequenceontology.org/browser/obob.cgi). Need to investigate Aberration_Type since it differs among institutions. This is a known challenge. 
-(e) fold_change - This represents the exponential changes in QPCR when representing quantities between baselines. This may not be of value for our use case.
-
-6) Need vocabulary team to evaluate the above rules for standardization.
-
-7) Next steps
-1. Figure out how to standardize the concepts and assess how this fits into the model
-2. Convert TCGA breast cancer data into G-CDM and send it to others for their review. This will help us assess coverage with TCGA vocabulary and representation of ER/HER/PR.
-3. Assessing what is important to include as part of the molecular signature
-
-
+Action Items
+•	For the next meeting, we will be assessing the coverage of the data elements we looked at to this in the TCGA vocabulary
+•	followup on the locus exon range and what it could mean and how we can represent that in the data
+•	followup on the challenges in parsing the AA change information into something clinically meaningful
+•	Figure out what "fold change" represents and if there is clinical value in including it as part of the data analysis
+•	Followup on genomic aberration nomenclature
 **Meeting Notes : 11/01/2019
   
 Attendees: Meera Patel, Shaadi Mehr, Andrew Williams, Seojeong Shin, Christian Reich, Michael Gurley, Seng Chan You  
