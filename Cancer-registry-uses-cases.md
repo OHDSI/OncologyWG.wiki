@@ -26,6 +26,7 @@
                 (1) Speed of drug administrations and the risk of allergic reaction/rejection
                 (2) Reducing time of administration
                 (3) Comparative effectiveness of adhering to the administration rules vs deviations
+                (4) Metastatic hormone–sensitive prostate cancer and non-metastatic castration-resistant prostate cancer (Bayer - Christian provided research study)
 
 # 5.	Disease progression
 ##         Next:
