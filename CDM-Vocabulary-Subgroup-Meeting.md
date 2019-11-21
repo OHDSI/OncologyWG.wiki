@@ -2,6 +2,11 @@ https://github.com/OHDSI/CommonDataModel/tree/Dev
 https://github.com/OHDSI/OncologyWG/tree/master/ddl/Sql%20Server
 https://github.com/ohdsi/DDLgeneratr
 
+Leadership meeting agenda items:
+1. Designating resource that will be working on populating documentation
+2. Scoping for a resource specializing in content development
+
+
 
 
 
