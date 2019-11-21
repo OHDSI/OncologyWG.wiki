@@ -1,5 +1,7 @@
 https://github.com/OHDSI/CommonDataModel/tree/Dev
 https://github.com/OHDSI/OncologyWG/tree/master/ddl/Sql%20Server
+https://github.com/ohdsi/DDLgeneratr
+
 
 
 
