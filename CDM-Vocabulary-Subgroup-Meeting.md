@@ -1,4 +1,6 @@
 https://github.com/OHDSI/CommonDataModel/tree/Dev
+https://github.com/OHDSI/OncologyWG/tree/master/ddl/Sql%20Server
+
 
 
 **Meeting Notes - 11/14/2019**
