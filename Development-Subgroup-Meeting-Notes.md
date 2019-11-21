@@ -12,7 +12,9 @@ Key points:
 4) [Issue #133](https://github.com/OHDSI/OncologyWG/issues/133) -> In the process of setting up a meeting with folks that are interested in building an algorithm. Anastasios to walk through what has been done and how they can collaborate to create a robust way of identifying Oncology Regimen.
 5) [Issue #115](https://github.com/OHDSI/OncologyWG/issues/199) -> working on Oracle, tested Postgres, issue loading with one of the vocabulary files.
 6) [Issue #152](https://github.com/OHDSI/OncologyWG/issues/152) -> Idea is to start with a very high level process documentation that for example includes the location of the ddl, ETL code to help participants that are looking to ETL their data.
-7) 
+7) [Issue #116](https://github.com/OHDSI/OncologyWG/issues/116) -> Meeting scheduled with Jeremy for 11/22 to discuss (1) Validation strategy for the regimen algorithm (2) Expansion of the temporal properties for HemOnc.org into the vocabulary.
+7) [Issue #114](https://github.com/OHDSI/OncologyWG/issues/114) -> Reached out to Meera for a status.
+
 
 
 
