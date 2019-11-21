@@ -1,4 +1,15 @@
-****Meeting Date: 11/13/2019****
+****Meeting Date: 11/20/2019****
+
+Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;David Sonnet (dsonnet@us.imshealth.com); Asieh Golozar <asieh.golozar@gmail.com>;Maxim Moinat <maxim@thehyve.nl>;Blacketer, Clair [JRDUS] <mblacke@its.jnj.com>;Gijs Geleijnse <G.Geleijnse@iknl.nl>
+
+Key points:
+
+****Meeting Date: 11/20/2019****
+
+1) Maxim shared the unit testing framework that is built using Rabbit in a Hat. The Development team decided to look at this framework while continuing to work in parallel on writing our test scripts using the framework created by Michael. Eventually, we will converge with the overall framework.
+2)
+
+
 
 Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; yili.zhang@northwestern.edu; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;David Sonnet (dsonnet@us.imshealth.com); bethusas@mskcc.org
 
