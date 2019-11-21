@@ -1,3 +1,6 @@
+https://github.com/OHDSI/CommonDataModel/tree/Dev
+
+
 **Meeting Notes - 11/14/2019**
 
 Attendees: Rimma Belenkaya <rimma.belenkaya@gmail.com>; Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Yang, Qi <Qi.Yang@us.imshealth.com>; ddymshyts@odysseusinc.com;Smith, Daniel G. <daniel.g.smith@emory.edu>;Jiang, Renjian <renjian.jiang@emory.edu>;
