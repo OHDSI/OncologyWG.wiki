@@ -10,7 +10,9 @@ Key points:
 2) [Issue #73](https://github.com/OHDSI/OncologyWG/issues/73) -> This issues needs to be discussed and finalized with the modeling team on the CDM/Vocabulary call. Christian thinks that the records 'treatment did not happen' should not be loaded into the CDM.
 3) [Issue #166](https://github.com/OHDSI/OncologyWG/issues/166) -> This needs to be merged with the main branch. The revised ETL is working on postgres with a sample dataset. Duplicate Measurement IDs are being inserted. Michael to work with Robert to look into this issue. Once this is done we can have other groups try it out.
 4) [Issue #133](https://github.com/OHDSI/OncologyWG/issues/133) -> In the process of setting up a meeting with folks that are interested in building an algorithm. Anastasios to walk through what has been done and how they can collaborate to create a robust way of identifying Oncology Regimen.
-5) 
+5) [Issue #115](https://github.com/OHDSI/OncologyWG/issues/199) -> working on Oracle, tested Postgres, issue loading with one of the vocabulary files.
+6) [Issue #152](https://github.com/OHDSI/OncologyWG/issues/152) -> Idea is to start with a very high level process documentation that for example includes the location of the ddl, ETL code to help participants that are looking to ETL their data.
+7) 
 
 
 
