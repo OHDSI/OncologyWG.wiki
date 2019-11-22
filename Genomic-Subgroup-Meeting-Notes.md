@@ -1,3 +1,10 @@
+**Meeting Notes : 11/22/2019
+
+
+https://github.com/biocommons/hgvs
+https://github.com/OHDSI/OncologyWG/issues/202
+
+
 
 **Meeting Notes : 11/15/2019
   
