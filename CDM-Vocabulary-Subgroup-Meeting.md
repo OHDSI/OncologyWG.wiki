@@ -10,18 +10,11 @@ The information in the above link needs to be reviewed so participants can follo
 2. The Oncology WG needs to document the overall OMOP Oncology Module with all ingredients in vocabulary and linkages to the vocabulary. There is documentation started but needs to be refined. 
 3. The link below is documentation that was used for the book of OHDSI. The plan is to add the Oncology CDM information under 'CDM Versions' in the below wiki link:
 https://github.com/OHDSI/CommonDataModel/wiki
-4. RMarkdown (Render site function) files used to generate actual documentation. The idea is to make one changes that feeds the DQ Dashboard, DDL (https://github.com/ohdsi/DDLgeneratr), book of OHDSI and actual documentation. Next step is to setup a meeting with Claire so she can walk us through the process/mechanism to make the documentation updates using RMarkdown, Yamoo etc.
-5.
-
-https://github.com/OHDSI/OncologyWG/tree/master/ddl/Sql%20Server
-
-
-Leadership meeting agenda items:
-1. Designating resource that will be working on populating documentation
-2. Scoping for a resource specializing in content development
-
-
-
+4. RMarkdown (Render site function) files used to generate actual documentation. The idea is to make one changes that feeds the DQ Dashboard, DDL (https://github.com/ohdsi/DDLgeneratr), book of OHDSI and actual documentation. 
+Next step are to 
+(a) setup a meeting with Claire so she can walk us through the process/mechanism to make the documentation updates using RMarkdown, Yamoo etc.
+(b) Discuss resource allocation in the Leadership meeting on 11/26. (a) Designating resource that will be working on populating documentation (b) Scoping for a resource specializing in content development
+5. Ruth Etzioni presented the CISNET Prostate Cancer work. The Oncology WG will discuss Ruth's work and collaboration in the Leadership meeting. The idea is that in the future year, this could be one of the rapid response projects that receives funding from Ruth's organization. 
 
 
 **Meeting Notes - 11/14/2019**
