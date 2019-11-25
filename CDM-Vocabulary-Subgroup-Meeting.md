@@ -1,6 +1,20 @@
-https://github.com/OHDSI/CommonDataModel/tree/Dev
+**Meeting Notes - 11/21/2019**
+
+Dmytry Dymshyts <ddymshyts@odysseusinc.com>; Rimma Belenkaya <rimma.belenkaya@gmail.com>; Christian Reich <reich@cybercom.net>; Williams, Andrew E <awilliams15@tuftsmedicalcenter.org>; Michael J Gurley <m-gurley@northwestern.edu>; rmiller1@tuftsmedicalcenter.org; Reich, Christian <CReich@us.imshealth.com>; G.Geleijnse@iknl.nl; Roshanthi.Weerasinghe@providence.org; Smith, Daniel G. <daniel.g.smith@emory.edu>; Jiang, Renjian <renjian.jiang@emory.edu>; aadesai@uchc.edu; Blacketer, Clair [JRDUS] <mblacke@ITS.JNJ.com>; Etzioni, Ruth B <retzioni@fredhutch.org>
+
+Key Points:
+
+1. Claire walked us through their document approaches to make the documentation user friendly and professional looking. Claire has placed the DDLs, Episode, Episode Event table and updates to Modifier fields in the branch below (SQL Server version):
+https://github.com/OHDSI/CommonDataModel/tree/Dev 
+The information in the above link needs to be reviewed so participants can follow it.
+2. The Oncology WG needs to document the overall OMOP Oncology Module with all ingredients in vocabulary and linkages to the vocabulary. There is documentation started but needs to be refined. 
+3. The link below is documentation that was used for the book of OHDSI. The plan is to add the Oncology CDM information under 'CDM Versions' in the below wiki link:
+https://github.com/OHDSI/CommonDataModel/wiki
+4. RMarkdown (Render site function) files used to generate actual documentation. The idea is to make one changes that feeds the DQ Dashboard, DDL (https://github.com/ohdsi/DDLgeneratr), book of OHDSI and actual documentation. Next step is to setup a meeting with Claire so she can walk us through the process/mechanism to make the documentation updates using RMarkdown, Yamoo etc.
+5.
+
 https://github.com/OHDSI/OncologyWG/tree/master/ddl/Sql%20Server
-https://github.com/ohdsi/DDLgeneratr
+
 
 Leadership meeting agenda items:
 1. Designating resource that will be working on populating documentation
