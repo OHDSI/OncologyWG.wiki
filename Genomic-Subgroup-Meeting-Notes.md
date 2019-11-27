@@ -1,8 +1,14 @@
 **Meeting Notes : 11/22/2019
 
-
+Key Points:
+1) The idea behind the working session was to figure out a way to parse the AA change code using the HGVS rules as guidelines.
+2) Shaadi offered to take a look at the raw file with the AA change codes against the HGVS rules
+3) The group discovered that the HGVS rules can be consistently applied in spite of the interpretation. If we adopted the nomenclature as the variant vocabulary, we need to make sure everyone in the community is adhering to the same.
+4) Various HGVS parsers are available and we could converge on one parser that consistently applies to the rules that we can use as a recommendation.
+5) The idea is to have a generic parser that can parse foundation medicine results from one place to another. 
+6) https://github.com/biocommons/hgvs parser can be explored for our purposes.
+3) Useful links shared to aid with parsing AA change patters using the HGVS rules:
 https://github.com/biocommons/hgvs
-https://github.com/OHDSI/OncologyWG/issues/202
 https://drive.google.com/drive/folders/1TyJ4vWXAPbFt6gLudQDfzbU3HtvSw2Qt
 https://drive.google.com/file/d/1bv7Z6gaMLrlU3aKf30AIhVn-XCaRYhvq/view?usp=sharing
 https://hgvs.readthedocs.io/en/stable/
