@@ -1,19 +1,25 @@
 **Meeting Notes : 11/22/2019
 
+Next Steps:
+1) Meera will investigate the possibility of converting data into HGVS rules to see what comes out of it.
+2) Python package that Chan shared is a good starting point to explore for the parsing to see what the output looks like
+3) Shaadi offered to take a look at the raw file with the AA change codes against the HGVS rules
+4) Chan is working on converting breast cancer TCGA data that he will review with this team some time in the future.
+5) Once we have figured out what the output from parsing the variant data looks like then we can see how it maps to standard if at all it maps to a standard.
+6) We will need guidance from Christian and others in the modelling group on whether using the HGVS nomenclature can be used instead of a vocabulary and if that will be an issue. 
+
 Key Points:
 1) The idea behind the working session was to figure out a way to parse the AA change code using the HGVS rules as guidelines.
-2) Shaadi offered to take a look at the raw file with the AA change codes against the HGVS rules
-3) The group discovered that the HGVS rules can be consistently applied in spite of the interpretation. If we adopted the nomenclature as the variant vocabulary, we need to make sure everyone in the community is adhering to the same.
-4) Various HGVS parsers are available and we could converge on one parser that consistently applies to the rules that we can use as a recommendation.
-5) The idea is to have a generic parser that can parse foundation medicine results from one place to another. 
-6) https://github.com/biocommons/hgvs parser can be explored for our purposes.
-3) Useful links shared to aid with parsing AA change patters using the HGVS rules:
+2) The group discovered that the HGVS rules can be consistently applied in spite of the interpretation. If we adopted the nomenclature as the variant vocabulary, we need to make sure everyone in the community is adhering to the same.
+3) Various HGVS parsers are available and we could converge on one parser that consistently applies to the rules that we can use as a recommendation.
+4) The idea is to have a generic parser that can parse foundation medicine results from one place to another. 
+5) https://github.com/biocommons/hgvs parser can be explored for our purposes.
+6) Chan and his team wrote their own code to parse the TCGA data manually.
+7) Useful links shared to aid with parsing AA change patters using the HGVS rules:
 https://github.com/biocommons/hgvs
 https://drive.google.com/drive/folders/1TyJ4vWXAPbFt6gLudQDfzbU3HtvSw2Qt
 https://drive.google.com/file/d/1bv7Z6gaMLrlU3aKf30AIhVn-XCaRYhvq/view?usp=sharing
 https://hgvs.readthedocs.io/en/stable/
-
-
 
 
 
