@@ -4,6 +4,9 @@ Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@t
 
 Key Points:
 1) [Issue #166](https://github.com/OHDSI/OncologyWG/issues/166) is complete and can be closed. Will reach out to Rimma and others for testing the changes. This code also includes re-factored code. The plan is also to create a data quality check to make sure this change is validated. A new label 'Readiness candidate' has been created for such changes.
+2) [Issue #115](https://github.com/OHDSI/OncologyWG/issues/115) Chan is working with Anastasios to run the algorithm packets on his data. Chan plans to share his results with the Development Subgroup in the next couple weeks.
+3) [Issue #73](https://github.com/OHDSI/OncologyWG/issues/73) Pending decision from the modeling team. Will bring it up on the Vocabulary call.
+4) 
 10)[Issue #186](https://github.com/OHDSI/OncologyWG/issues/186) has been moved to in-progress as it's pre-requisite ICDO3.2 is in the production vocabulary. 
 
 ****Meeting Date: 11/20/2019****
