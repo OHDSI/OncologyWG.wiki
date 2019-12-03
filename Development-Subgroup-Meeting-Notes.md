@@ -1,3 +1,11 @@
+****Meeting Date: 11/27/2019****
+
+Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;Asieh Golozar <asieh.golozar@gmail.com>;
+
+Key Points:
+1) [Issue #166](https://github.com/OHDSI/OncologyWG/issues/166) is complete and can be closed. Will reach out to Rimma and others for testing the changes. This code also includes re-factored code. The plan is also to create a data quality check to make sure this change is validated. A new label 'Readiness candidate' has been created for such changes.
+10)[Issue #186](https://github.com/OHDSI/OncologyWG/issues/186) has been moved to in-progress as it's pre-requisite ICDO3.2 is in the production vocabulary. 
+
 ****Meeting Date: 11/20/2019****
 
 Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;David Sonnet (dsonnet@us.imshealth.com); Asieh Golozar <asieh.golozar@gmail.com>;Maxim Moinat <maxim@thehyve.nl>;Blacketer, Clair [JRDUS] <mblacke@its.jnj.com>;Gijs Geleijnse <G.Geleijnse@iknl.nl>
