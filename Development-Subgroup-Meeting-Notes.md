@@ -6,8 +6,13 @@ Key Points:
 1) [Issue #166](https://github.com/OHDSI/OncologyWG/issues/166) is complete and can be closed. Will reach out to Rimma and others for testing the changes. This code also includes re-factored code. The plan is also to create a data quality check to make sure this change is validated. A new label 'Readiness candidate' has been created for such changes.
 2) [Issue #115](https://github.com/OHDSI/OncologyWG/issues/115) Chan is working with Anastasios to run the algorithm packets on his data. Chan plans to share his results with the Development Subgroup in the next couple weeks.
 3) [Issue #73](https://github.com/OHDSI/OncologyWG/issues/73) Pending decision from the modeling team. Will bring it up on the Vocabulary call.
-4) 
-10)[Issue #186](https://github.com/OHDSI/OncologyWG/issues/186) has been moved to in-progress as it's pre-requisite ICDO3.2 is in the production vocabulary. 
+4) [Issue #152](https://github.com/OHDSI/OncologyWG/issues/152) No new updates. Immediate plan is to take Claire's suggestion and integrate it with the larger documentation effort.
+5) [Issue #114](https://github.com/OHDSI/OncologyWG/issues/114) Michael has uploaded the SQL to query the database. Next step is for Meera to integrate it with the packet, test the performance. Once this is ready Northwestern, Tufts, Columbia are candidates to test the package. Meera plans to prioritize it and possibly have this completed in the next few weeks.
+6) [Issue #199](https://github.com/OHDSI/OncologyWG/issues/199) Dave has completed conversion to RedShift and Oracle. Plan it to meet with Dave, take Robert's latest version, run it through the SQLRender, try it out with the RedShift and Oracle instance and see if it works. Robert will add 2 versions to the Git and if there are any issues he can comment and those specifically.
+7) [Issue #198](https://github.com/OHDSI/OncologyWG/issues/198) Dave has started working on this and will pick this back up once work on 199 is complete. Michael will work with Lisa to aid with the work that the Odysseus team is doing for the standardization project.
+8) [Issue #116](https://github.com/OHDSI/OncologyWG/issues/116) Waiting to schedule the meeting with Jeremy. In the meantime, Yili Zhang from Northwestern has a cohort of 395 breast cancer patient, manually chart extracting the drug regimens. She will run Anastasions's script and compare it to results from her manual extraction.
+9) [Issue #205](https://github.com/OHDSI/OncologyWG/issues/205) can be worked on next pending decision on [Issue #193](https://github.com/OHDSI/OncologyWG/issues/193)
+10)[Issue #186](https://github.com/OHDSI/OncologyWG/issues/186) has been assigned to Robert. Everything has a start date now, only procedures will have end date. 
 
 ****Meeting Date: 11/20/2019****
 
