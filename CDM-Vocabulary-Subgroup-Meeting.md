@@ -12,6 +12,11 @@ Key Points:
 2) In-progress issues:
 [Issue # 176](https://github.com/OHDSI/OncologyWG/issues/176) Since a decision is made on 193, Dima will release this change.
 [Issue # 125](https://github.com/OHDSI/OncologyWG/issues/125) sub tasks need to be added based on the Odysseus project. Dima and Rimma plan to discuss with the Vocabulary Subgroup next week some issues that have been identified with NAACCR de-duplication effort.
+3) Relationship 'procedure end' does not exist in the procedure table (radiation, high-level treatment entities in NAACCR), we have it in episode. The question is whether we should add this relationship so that when therapies are ingested in the episodes so they can have end date. Dima and Robert confirmed that this relationship is present already for radiation. Added to backlog [Issue # 217](https://github.com/OHDSI/OncologyWG/issues/217) in case we have other discoveries in the future.
+4) [Issue # 197](https://github.com/OHDSI/OncologyWG/issues/197) Besides Genomic we are interested in their choice of the vocabulary. We may plug into those vocabularies when we map NAACCR to the standard in our choice of the standard. Need to reach out to Andre.
+5)  [Issue # 179](https://github.com/OHDSI/OncologyWG/issues/179) IMO is reviewing Nebraska Lexicon when he starts looking at breast cancer. Rimma will send Andy the Data Dictionary for NAACCR breast cancer.
+6) [Issue # 207](https://github.com/OHDSI/OncologyWG/issues/207) this is in progress. This change does not affect ETL.
+7) [Issue # 73](https://github.com/OHDSI/OncologyWG/issues/73) Treatment 'did not happen'. Rimma mentioned that stopped treatment reason is of huge interest to investigators. They need to be delineated very clearly.  There is a need to document whatever is not a part of measurement domain will not be a part of the ETL into the observation table. Christian suggested we put the value as is in Observation (00, 82, 85, 86, 87, 88, 99 etc for RX HOSP-CHEMO). The source code is the NAACCR value code and observation concept is the NAACCR value. The name of the variable is not necessary. Short term solution is we only put in Measurement table. In the long term (part of NAACCR dedup) completely take out these variables.  
 
 
 
