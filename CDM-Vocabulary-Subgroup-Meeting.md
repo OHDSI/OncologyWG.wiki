@@ -1,3 +1,25 @@
+**Meeting Notes - 12/5/2019**
+
+Dmytry Dymshyts <ddymshyts@odysseusinc.com>; Rimma Belenkaya <rimma.belenkaya@gmail.com>; Christian Reich <reich@cybercom.net>; Williams, Andrew E <awilliams15@tuftsmedicalcenter.org>; rmiller1@tuftsmedicalcenter.org; Reich, Christian <CReich@us.imshealth.com>; G.Geleijnse@iknl.nl; Roshanthi.Weerasinghe@providence.org; Smith, Daniel G. <daniel.g.smith@emory.edu>;Rasmus Peuliche Vogelsang <rvo@regionsjaelland.dk>;mgog@regionsjaelland.dk
+
+Key Points:
+
+1) Closed issues:
+[Issue # 71](https://github.com/OHDSI/OncologyWG/issues/71)
+[Issue # 67](https://github.com/OHDSI/OncologyWG/issues/67)
+[Issue # 146](https://github.com/OHDSI/OncologyWG/issues/146)
+[Issue # 193](https://github.com/OHDSI/OncologyWG/issues/193) Dima will close this after adding comments. Decision was made to not define schema for NULL histology concepts based on the counts and populate only non-specific schema.
+2) In-progress issues:
+[Issue # 176](https://github.com/OHDSI/OncologyWG/issues/176) Since a decision is made on 193, Dima will release this change.
+[Issue # 125](https://github.com/OHDSI/OncologyWG/issues/125) sub tasks need to be added based on the Odysseus project. Dima and Rimma plan to discuss with the Vocabulary Subgroup next week some issues that have been identified with NAACCR de-duplication effort.
+
+
+
+
+
+
+
+
 **Meeting Notes - 11/21/2019**
 
 Dmytry Dymshyts <ddymshyts@odysseusinc.com>; Rimma Belenkaya <rimma.belenkaya@gmail.com>; Christian Reich <reich@cybercom.net>; Williams, Andrew E <awilliams15@tuftsmedicalcenter.org>; Michael J Gurley <m-gurley@northwestern.edu>; rmiller1@tuftsmedicalcenter.org; Reich, Christian <CReich@us.imshealth.com>; G.Geleijnse@iknl.nl; Roshanthi.Weerasinghe@providence.org; Smith, Daniel G. <daniel.g.smith@emory.edu>; Jiang, Renjian <renjian.jiang@emory.edu>; aadesai@uchc.edu; Blacketer, Clair [JRDUS] <mblacke@ITS.JNJ.com>; Etzioni, Ruth B <retzioni@fredhutch.org>
