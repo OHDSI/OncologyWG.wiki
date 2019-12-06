@@ -1,3 +1,8 @@
+****Meeting Date: 12/4/2019****
+
+Attendees: Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;Asieh Golozar <asieh.golozar@gmail.com>;
+
+
 ****Meeting Date: 11/27/2019****
 
 Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;Asieh Golozar <asieh.golozar@gmail.com>;
