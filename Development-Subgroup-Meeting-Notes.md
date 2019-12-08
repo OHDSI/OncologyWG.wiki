@@ -3,16 +3,22 @@
 Attendees: Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;Asieh Golozar <asieh.golozar@gmail.com>;
 
 Completed and closes Issues:
-1) [Issue #205](https://github.com/OHDSI/OncologyWG/issues/205)
+1) [Issue #205](https://github.com/OHDSI/OncologyWG/issues/205) This was discussed in the vocabulary call and based on investigation of the data the decision was made to not make any code changes. See notes from the vocabulary call related to this topic. 
 2) [Issue #186](https://github.com/OHDSI/OncologyWG/issues/186)
 
 In-progress issues:
-3) [Issue #133](https://github.com/OHDSI/OncologyWG/issues/133) Chan has executed the algorithm and has some primilinary results. Chan is waiting for Anastasios to make updates to the algorithm based on the feedback he provided. Once he has the updated algorithm, he will re-run before sharing results hopefully in the 12/18 meeting. Yili from Northwestern and Asieh from Regenron are planning to run the algorithm on their data as well. Plan to setup another algorithm walk-thru meeting with Mohammad and Alex who were both interested in contributing to the algorithm.
+3) [Issue #133](https://github.com/OHDSI/OncologyWG/issues/133) Chan has executed the algorithm and has some preliminary results. Chan is waiting for Anastasios to make updates to the algorithm based on the feedback he provided. Once he has the updated algorithm, he will re-run before sharing results hopefully in the 12/18 meeting. Yili from Northwestern and Asieh from Regenron are planning to run the algorithm on their data as well. Plan to setup another algorithm walk-thru meeting with Mohammad and Alex who were both interested in contributing to the algorithm.
 4) [Issue #73](https://github.com/OHDSI/OncologyWG/issues/73) discussion added to the agenda for the vocabulary meeting on 12/5
-5) [Issue #152](https://github.com/OHDSI/OncologyWG/issues/152) Documentation meeting scheuled for Thur 12/5
+5) [Issue #152](https://github.com/OHDSI/OncologyWG/issues/152) Documentation meeting scheduled for Thur 12/5
 6) [Issue #114](https://github.com/OHDSI/OncologyWG/issues/114) Need an update from Chan and Meera on the status of this issue.
-7) [Issue #199](https://github.com/OHDSI/OncologyWG/issues/199) Robert and Michael have converted the code
-8) 
+7) [Issue #199](https://github.com/OHDSI/OncologyWG/issues/199) Robert and Michael have converted the ETL to SQLServer so SQLRender can be used to automatically generate ETL for each diff dialects. Tested it on 3-4 databases. Waiting on Dave to test it on Oracle and Redshift. Idea is to have a single script so any updates are to only one script. Meeting on Friday to finalize this. Daniel's data is in Oracle so this can be tested there as well. Daniel's team is meeting later on 12/4 to discuss next steps of the Oncology ETL project.
+8) [Issue #198](https://github.com/OHDSI/OncologyWG/issues/198) No new updates. Elizabeth from the Odysseus team is in touch with Michael about the unit test scripts as they would like to use it for the mapping work the team is doing for MSKCC.
+9) [Issue #116](https://github.com/OHDSI/OncologyWG/issues/116) Meeting with Jeremy has been scheduled for Friday 12/13.
+10) Robert will create new issues to address the issues that Ray has identified with the diff between the R Script and the spec.
+11) Robert will create a new issue to make sure the DDL, ETL and anywhere else the concept ids are referenced to change from BIGINT to INT.
+12) [Issue #111](https://github.com/OHDSI/OncologyWG/issues/111) This issue is related to the gap between what the ETL produces and what is needed to make the plots. Need to discuss if this falls under the first milestone which is most likely as running the symposium is a part of the milestone.
+
+
 
 ****Meeting Date: 11/27/2019****
 
