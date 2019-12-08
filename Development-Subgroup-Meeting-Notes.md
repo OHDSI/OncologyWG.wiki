@@ -2,6 +2,17 @@
 
 Attendees: Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;Asieh Golozar <asieh.golozar@gmail.com>;
 
+Completed and closes Issues:
+1) [Issue #205](https://github.com/OHDSI/OncologyWG/issues/205)
+2) [Issue #186](https://github.com/OHDSI/OncologyWG/issues/186)
+
+In-progress issues:
+3) [Issue #133](https://github.com/OHDSI/OncologyWG/issues/133) Chan has executed the algorithm and has some primilinary results. Chan is waiting for Anastasios to make updates to the algorithm based on the feedback he provided. Once he has the updated algorithm, he will re-run before sharing results hopefully in the 12/18 meeting. Yili from Northwestern and Asieh from Regenron are planning to run the algorithm on their data as well. Plan to setup another algorithm walk-thru meeting with Mohammad and Alex who were both interested in contributing to the algorithm.
+4) [Issue #73](https://github.com/OHDSI/OncologyWG/issues/73) discussion added to the agenda for the vocabulary meeting on 12/5
+5) [Issue #152](https://github.com/OHDSI/OncologyWG/issues/152) Documentation meeting scheuled for Thur 12/5
+6) [Issue #114](https://github.com/OHDSI/OncologyWG/issues/114) Need an update from Chan and Meera on the status of this issue.
+7) [Issue #199](https://github.com/OHDSI/OncologyWG/issues/199) Robert and Michael have converted the code
+8) 
 
 ****Meeting Date: 11/27/2019****
 
