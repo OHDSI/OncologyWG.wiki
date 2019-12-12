@@ -1,5 +1,7 @@
 *** Meeting Date: 12/11/2019 ***
+
 Attendees: Robert Miller rmiller1@tuftsmedicalcenter.org; Anastasios Siapos anastasios.siapos@iqvia.com; Yang, Qi Qi.Yang@us.imshealth.com; awilliams15@tuftsmedicalcenter.org;Asieh Golozar asieh.golozar@gmail.com;
+
 Completed and closes Issues:
 1.	Issue #213 BIGINT is appropriate for clinical primary keys like person_id, visit_occurence_id, procedure_occurrence_id. The issue was that BIGINTs were also applied to the '_concept_id' fields. Michael has corrected and closed the issue. Same with Issue #215.
 2.	Issue #212 This issue is to make sure the NAACCR parser format of naaccr_data_points table is the same as what exists in the etl folder
