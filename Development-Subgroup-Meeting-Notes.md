@@ -1,3 +1,19 @@
+*** Meeting Date: 12/11/2019 ***
+Attendees: Robert Miller rmiller1@tuftsmedicalcenter.org; Anastasios Siapos anastasios.siapos@iqvia.com; Yang, Qi Qi.Yang@us.imshealth.com; awilliams15@tuftsmedicalcenter.org;Asieh Golozar asieh.golozar@gmail.com;
+Completed and closes Issues:
+1.	Issue #213 BIGINT is appropriate for clinical primary keys like person_id, visit_occurence_id, procedure_occurrence_id. The issue was that BIGINTs were also applied to the '_concept_id' fields. Michael has corrected and closed the issue. Same with Issue #215.
+2.	Issue #212 This issue is to make sure the NAACCR parser format of naaccr_data_points table is the same as what exists in the etl folder
+3.	Issue #209 This issue was resolved on the R parser side based on feedback from Columbia.
+4.	Issue #211 Fix reference to 'naaccr_data_points' to 'naaccr_data_points_tmp'
+5.	Issue #210 Remove hardcode filtering of naaccr_data_points_tmp based on naaccr_data_points_tmp.naaccr_item_value < 10
+6.	
+In-progress issues: 
+1) Issue #73 The decision is to insert the treatment 'did not happen' concepts into the Observation table, e.g., Concept_id  717027 (Concept_code 1390@00) which stands for "None, chemotherapy was not part of the planned first course of therapy.",  we need to put a date into the observation_date field which is a required field. However, since these are "did not happen" treatment, most likely the NAACCR source data do not provide date for these values. So we need to come up with a logic to fill in a date value. I’ve discussed the issue with Michael, and he recommended to use the date of diagnosis. 
+2) Issue #198 Michael has written unit tests for Condition, Episodes, Diagnosis Modifiers for schema dependent and non-schema dependent. Unit tests for variable dependent are in process.
+3) Dima brought up the issue where variable is site non-specific but values are site specific> Michael and Robert verified that current ETL code is doing the mapping. 
+4) Issue #133 Chan has updated version of SQL query. Chan did not have the most updated vocabulary so he’s was unable to use HemOnc relationships and this has been fixed as well. Same with Asieh who also needs the HemOnc relationships. Anastasios will be fixing that for her as well. This is the last step in the execution of the algorithm. Both Chan and Asieh should be able to share the results with us at some point. Also as a next step, Anastasios will create a repo for the drug regimen algorithm.
+
+
 ****Meeting Date: 12/4/2019****
 
 Attendees: Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; Yang, Qi <Qi.Yang@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org;Asieh Golozar <asieh.golozar@gmail.com>;
