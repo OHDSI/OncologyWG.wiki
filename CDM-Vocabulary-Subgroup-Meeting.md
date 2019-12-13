@@ -1,3 +1,28 @@
+** Meeting Notes - 12/12/2019 **
+
+Dmytry Dymshyts ddymshyts@odysseusinc.com; Rimma Belenkaya rimma.belenkaya@gmail.com; Christian Reich reich@cybercom.net; Williams, Andrew E awilliams15@tuftsmedicalcenter.org; rmiller1@tuftsmedicalcenter.org; Reich, Christian CReich@us.imshealth.com; G.Geleijnse@iknl.nl; Roshanthi.Weerasinghe@providence.org; Smith, Daniel G. daniel.g.smith@emory.edu;Rasmus Peuliche Vogelsang rvo@regionsjaelland.dk;mgog@regionsjaelland.dk
+
+
+Issues discussed: 
+1)	[Issue # 73](https://github.com/OHDSI/OncologyWG/issues/73) The group arrived at the decision to insert the treatment 'did not happen' concepts into the Observation table. If no date is present in the NAACCR data, then diagnosis date will be mapped to the observation_date field. Adam from MSK is going to check if their NAACCR data has any dates related to treatment ‘did not happen’. 
+
+2)	[Issue # 221](https://github.com/OHDSI/OncologyWG/issues/221) Discuss approach to handle duplicate concepts with the Campbell Brother. Schedule a meeting with the Campbell Brother after Christmas.
+
+3)	[Issue # 224](https://github.com/OHDSI/OncologyWG/issues/224) For this group the task is to come up with the approach for the 2 issues that we currently know exists (Below)
+
+(a) For duplicate entries between diff schemas when they mean the same (same semantic concept) but repeat for each diagnostic schema, the question is, should we pick and choose 1 and map all others to this one and make it non standards OR create a new concept make it standard and add all the existing concepts to this standard. 
+
+(b) For entries where there are similar but diff degree of granularity. In preparation for mapping to standards, we need to identify which is more granular and less granular and put them in a hierarchy accordingly.
+
+For (a) above (example questions is ‘which organ did the tumor metastasis’), the recommendation is to create a new one instead of arbitrarily using one of the existing one. Reason for this is as we know we are ultimately going to replace this by either SNOMED or LOINC based on consensus building with Campbell Brothers and possibly others. So, this is like a place holder for the future consented standard concept. This approach will also mean no change to the ETL. We will create a new one which will be easy to replace. Assign vocabulary_id to ‘NAACCR extension’ and concept_code to ‘OMOP_surrogate’ (OMOP followed by some random number). 
+
+There is a follow-up to discuss with Parsa. We don’t have vocabulary for relationship, we need to discuss this with Parsa.
+
+For (b) above (example question is ‘did the tumor metastasis’), do we want to do anything to connect the 2 observations (‘which organ did the tumor metastasis’ and ‘did the tumor metastasis’). Rimma has sent the list of pairs to Dima. Plan is to take a look at these offline and understand the scope of the problem. Follow-up in the next Vocabulary call as this might affect the ETL.
+
+
+
+
 **Meeting Notes - 12/5/2019**
 
 Dmytry Dymshyts <ddymshyts@odysseusinc.com>; Rimma Belenkaya <rimma.belenkaya@gmail.com>; Christian Reich <reich@cybercom.net>; Williams, Andrew E <awilliams15@tuftsmedicalcenter.org>; rmiller1@tuftsmedicalcenter.org; Reich, Christian <CReich@us.imshealth.com>; G.Geleijnse@iknl.nl; Roshanthi.Weerasinghe@providence.org; Smith, Daniel G. <daniel.g.smith@emory.edu>;Rasmus Peuliche Vogelsang <rvo@regionsjaelland.dk>;mgog@regionsjaelland.dk
