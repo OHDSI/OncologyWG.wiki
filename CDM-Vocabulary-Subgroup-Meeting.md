@@ -1,8 +1,5 @@
 ** Meeting Notes - 12/12/2019 **
 
-Dmytry Dymshyts ddymshyts@odysseusinc.com; Rimma Belenkaya rimma.belenkaya@gmail.com; Christian Reich reich@cybercom.net; Williams, Andrew E awilliams15@tuftsmedicalcenter.org; rmiller1@tuftsmedicalcenter.org; Reich, Christian CReich@us.imshealth.com; G.Geleijnse@iknl.nl; Roshanthi.Weerasinghe@providence.org; Smith, Daniel G. daniel.g.smith@emory.edu;Rasmus Peuliche Vogelsang rvo@regionsjaelland.dk;mgog@regionsjaelland.dk
-
-
 Issues discussed: 
 1)	[Issue # 73](https://github.com/OHDSI/OncologyWG/issues/73) The group arrived at the decision to insert the treatment 'did not happen' concepts into the Observation table. If no date is present in the NAACCR data, then diagnosis date will be mapped to the observation_date field. Adam from MSK is going to check if their NAACCR data has any dates related to treatment ‘did not happen’. 
 
