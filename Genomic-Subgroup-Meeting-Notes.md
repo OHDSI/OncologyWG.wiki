@@ -1,3 +1,8 @@
+** Meeting with Cong : 12/18/2019
+
+What is the purpose for genomic CDM, Genomics is already very standardized compared to clinical? Putting it in relational database might be challenging. Relational database is not designed for sequence query and sequence alignment. VCF files are used as they are better designed to index genome and query more efficiently. If you want to see patients with a variance in gnome position/chromosome 121023 and query all the patients in the database, relational database does not work. If we want to use Genomic CDM then we could limit to certain variants. This kind of information might be the scope for which we could use Genomic CDM. Otherwise, too much information will need to be stored in the CDM and we will make the query very difficult.
+
+
 **Meeting Notes : 11/22/2019
 
 Next Steps:
