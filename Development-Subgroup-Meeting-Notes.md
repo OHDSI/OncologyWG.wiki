@@ -1,3 +1,25 @@
+*** Meeting Date: 12/18/2019 ***
+
+In-progress issues: 
+1) Update on Columbia - Michael and Robert are making changes and will have the final code to Ray after unit tests are completed as new issues have been discovered during unit testing. Michael will ask Ray to hold-off on debugging any further until we fix the issues discovered in unit testing. 
+
+2) [Issue #116](https://github.com/OHDSI/OncologyWG/issues/116) Next steps discussed where to chart abstraction from notes and discreet data to compare it to the output of the algorithm. A couple institutions signed up and will attempt to do this compare. Group will check back in end of Jan to see where we are with the chart abstraction compare. The validation will be only on the first version of Anastasios’s algorithm without going into cycle of scheduling and dosing. Additional information from HemOnc.org will require further vocabulary work for scheduling and dosing. Jeremy has shared the latest version of HemOnc.org. Henry and Anastasios are analyzing the data to decide about how to potentially implement it in the OMOP CDM. This will be included in the 2nd version of the algorithm.
+
+3) [Issue #73](https://github.com/OHDSI/OncologyWG/issues/73) Almost done. Next step is to put it into Github.  
+
+4) [Issue #133](https://github.com/OHDSI/OncologyWG/issues/133) This task will be used to record any bug fixes based on feedback from partners that are running the algorithm. Chan and Asieh are both executing the algorithm and should be able to share their results soon.
+
+5) [Issue #198](https://github.com/OHDSI/OncologyWG/issues/198) Michael has added additional unit tests for other tables. Issue with schema dependent codes has been fixed and pushed to a branch. Other issues have come up with refactoring numeric variables and being able to support non standard staging variables. Next step is to fix this as well as continue to finish other tables. 
+For MSK’s ELT to the Oncology extension, the Odysseus/MSK team identified 30 additional variables. Shanta will share with Michael so he can manually insert the mappings to the regular script. Anyone else having metric data will have them. 
+6) [Issue #199](https://github.com/OHDSI/OncologyWG/issues/199) The generic SQL is translating to Oracle, RedShift and SQL. Issue can be closed. Once the code is used, issues that arise can be recorded as bug fixes.
+7) [Issue #152](https://github.com/OHDSI/OncologyWG/issues/152) Documentation framework and roadmap developed by Robert. It is currently out for review to the Leadership team.
+
+8) [Issue #114](https://github.com/OHDSI/OncologyWG/issues/114) Need an update from Chan and Meera on the status of this issue. Meera is going to integrate SQL with OHDSI database connector package to test out the package. 
+9) [Issue #111](https://github.com/OHDSI/OncologyWG/issues/111) Assigning to Qi. There is a need to figure out how we want to move forward with some of the stuff that’s dependent on how the CDM is structured for example Vital Stats being one of them. The code at the end of the ETL script is what updates the observation period, that’s the part that needs to be looked at. We want to figure out whether we want to put that into a new script, that handles situations where there is other data besides NAACCR data and also situations where there is only NAACCR data.
+10) [Issue #220](https://github.com/OHDSI/OncologyWG/issues/220) - Missing link between ICDO and schema. There are some NAACCR items that should be precoordinated with the schema but they are not. 
+
+
+
 *** Meeting Date: 12/11/2019 ***
 
 Attendees: Robert Miller rmiller1@tuftsmedicalcenter.org; Anastasios Siapos anastasios.siapos@iqvia.com; Yang, Qi Qi.Yang@us.imshealth.com; awilliams15@tuftsmedicalcenter.org; Dave.Sonnett@us.imshealth.com
