@@ -1,3 +1,29 @@
+** Meeting Notes - 12/26/2019 **
+
+Issues discussed:
+1.	Issue # 220 – Need technical documentation on the issue and approach to resolve the issue. 
+Direction 1 - Christian’s suggestion - Create every ICO combination and pre-coordinate with viable values. 
+Direction 2 - Instead of #1 do what was done in the previous version where combination was related to both schemas then it should end up with same variable. 
+Dima to try out both the above solutions to evaluate the results and approach.
+2.	ICDO and NAACR documentation for ingestion. Data quality queries for ICDO to confirm the approach taken has been followed throughout. Rimma will help with creating the queries. They have been completed for topography and next step is to work on histology. Rimma has sent Dima the ICDO issues for Dima to evaluate. NAACR data quality checks will come after the NAACCR ingestion.
+Some examples of data quality checking include checking all relationships that are supposed to be at each pre-coordination should have topography and histology. Making sure there are no topography that do not have any pre-coordinated terms. Checking mappings between topography and SNOMED understanding how many have been mapped.
+For NAACCR, data quality checks would be a connection of schema to the appropriate ICDO code. Connection between schemas and variables. Validating that vocabularies are internally consistent. 
+Besides documentation for ingestion of NAACCR we also need the code that ingests NAACCR and it should be made publicly available.
+Related to data quality checks, Michael emailed a list of staging variables that are missing from the ingestion of NAACCR because the values were not available in the source that we pulled the NAACCR from. Every variable that is of type ‘categorical list’ should have relationship ‘has answer’. Dima will take a look at this and come up with a solution.
+Dima and Christian will evaluate the duplicates/overlaps between CAP and NAACR for breast cancer and bladder cancer. This task is on the calendar for week or 12/30.
+
+3.	Issue # 224 – For the issue related to building hierarchies in NAACCR we do not know what to do with this use cases until these are clarified with NAACCR. We need to find out clearly what variables are replacement variables in terms of conversion from collaborative staging to current staging. Also variables that are a part of the collaborative stage where they might be redundant so we may not need it. 
+4.	 Issue # 221 – Nothing new to report with this issue. Odyssues team is working on this as part of the project with MSK.
+5.	Issue # 222 – These are duplications we artificially created. This task needs to be reviewed before the call with NAACCR to ensure any questions coming out of this can be addressed with NAACCR.
+6.	 Issue # 176 – Complete
+7.	CAP is publishing a new version in Feb. They have mappings from ICDO sites to SNOMED codes. This might be useful to look at and compare it to what we have done. Part of the evaluation version checklist we got from CAP with their mapping release. 
+8.	Issue # 234 - Still leading 0s in a lot of NAACCR values. It would be better to do a comprehensive evaluation, download NAACCR DD again from SEER API in an automated fashion, compare it to see if we are missing any (Treat it as a string and not a number). The risk of not doing this is that we will end up with missing data.
+
+
+
+
+
+
 ** Meeting Notes - 12/20/2019 **
 
 Issues discussed:
