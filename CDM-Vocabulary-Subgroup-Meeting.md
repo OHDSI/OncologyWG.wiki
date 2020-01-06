@@ -1,3 +1,11 @@
+** Meeting Notes - 1/2/2020 **
+
+Issues discussed:
+1.	[Issue # 220](https://github.com/OHDSI/OncologyWG/issues/220) – Further assessment of this issue at NU and Tufts reveled minimal impacts. The plan is for MSK to run the query against their OMOP data to further assess the impact. If the impact remains low then any modeling changes can be delayed for a while.
+
+
+
+
 ** Meeting Notes - 12/26/2019 **
 
 Issues discussed:
