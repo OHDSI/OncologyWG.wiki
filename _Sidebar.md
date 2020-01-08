@@ -3,7 +3,7 @@
 -  [Roadmap](Home#Roadmap)
 ### [CDM Extension](CDM-Extension)
 -  [Data Model](CDM-Extension#data-model)
-   -  [Episode]()
+   -  [Episode](Episode)
    -  [Episode_Event]()
    -  ...
 -  [Vocabularies]()
