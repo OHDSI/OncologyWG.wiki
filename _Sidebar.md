@@ -2,7 +2,7 @@
 -  [Subgroups & Meeting Schedule](Home#subgroups--meeting-schedule)
 -  [Roadmap](Home#Roadmap)
 ### [CDM Extension](CDM-Extension)
--  [Data Model]()
+-  [Data Model](CDM-Extension#data-model)
    -  [Episode]()
    -  [Episode_Event]()
    -  ...
