@@ -1,7 +1,11 @@
 ## CDM Extension 
 // Background, rationale, approach
-*  [Data Model]()
-    * [Episode]()
-    * [Episode_Event]()
-    * ...
-*  [Vocabularies]()
+### Data Model
+// TODO: intro
+#### Tables
+* [Episode]()
+* [Episode_Event]()
+* ...
+
+### Vocabularies
+// TODO 
