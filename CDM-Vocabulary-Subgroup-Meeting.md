@@ -1,5 +1,26 @@
 ** Meeting Notes - 1/2/2020 **
 
+Completed issues:
+1.	[Issue # 139](https://github.com/OHDSI/OncologyWG/issues/139) – This is complete.
+
+2.	[Issue # 217](https://github.com/OHDSI/OncologyWG/issues/217) – This is complete. For now, all the relationships that we are aware of are in. If we discover more, we’ll create a new task.
+
+
+Issues discussed:
+1.	[Issue # 220](https://github.com/OHDSI/OncologyWG/issues/220) – Further assessment of this issue to evaluate how much data gets skipped at NU and Tufts reveled minimal impacts. The plan is for MSK to run the query against their OMOP data to further assess the impact. If the impact remains low then any modeling changes can be delayed for a while.
+2.	[Issue # 240]( https://github.com/OHDSI/OncologyWG/issues/240) – Eduard has completed documentation for the mapping of ICDO to SNOMED and shared with others members for their review. Once reviewed the changes can be released. 
+3.	[Issue # 234](https://github.com/OHDSI/OncologyWG/issues/234) – Dima is also working on resource allocation for this task. These are duplications we artificially created. This task needs to be reviewed before the call with NAACCR to ensure any questions coming out of this can be addressed with NAACCR.
+4.	 [Issue # 200](https://github.com/OHDSI/OncologyWG/issues/200) – This was a modeling effort so need to assign it to Rimma or someone from the Development team.
+5.	[Issue # 40](https://github.com/OHDSI/OncologyWG/issues/40) – A proposal for the support of numeric vocabulary concepts need to be submitted/presented in the CDM/Vocabulary team for OMOP as this is bigger than just Oncology. Christian has recommended we put this in the backlog as the CDM/Vocabulary group is focusing on V6.
+6.	[Issue # 118](https://github.com/OHDSI/OncologyWG/issues/118) – Need to provide documentation with description of the tables (column names, datatypes) based on Claire’s requirements. Once these are provided to Claire in the csv format this task will be completed.
+7.	[Issue # 11](https://github.com/OHDSI/OncologyWG/issues/11) – Christian has completed the consolidation of the type concepts and is ready to release it. Dima can start working on consolidating the ‘Registry’ type concept.
+8.	[Issue # 49](https://github.com/OHDSI/OncologyWG/issues/49) – Recommendation is to make change in ‘Drug’ domain definition. The idea behind this is that broad categories like chemotherapy, immunotherapy their concepts should have domain ‘drug’. We need approval from broader community that the ‘drug’ domain should have categories and not just purely drug information. Reaching out to Christian and Rimma to see if this is something, they can bring up with the OMOP Modeling team.
+
+
+
+
+** Meeting Notes - 1/2/2020 **
+
 Issues discussed:
 1.	[Issue # 220](https://github.com/OHDSI/OncologyWG/issues/220) – Further assessment of this issue at NU and Tufts reveled minimal impacts. The plan is for MSK to run the query against their OMOP data to further assess the impact. If the impact remains low then any modeling changes can be delayed for a while.
 
