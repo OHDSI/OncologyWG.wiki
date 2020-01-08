@@ -33,7 +33,7 @@ In some cases when the source data are incomplete, apply the following approach.
    Use mappings from this file https://seer.cancer.gov/tools/conversion/ICD03toICD9CM-ICD10-ICD10CM.xls (last 3   tabs of this file) to obtain topography if you have ICD-10 code for this diagnosis. Note, if you have long ICD-10CM code, you need to cut it off to have only 5 symbols (including dot): C50.211 -> C50.2. In case when a patient has several cancer diagnoses, use ICD-10 from the date closest to the ICD-O histology date.
 3. Either Topography or Histology is unretrievable
    Use string value 'NULL' (spelled out) instead of the code. For instance, neoplasm of endometrium without specified morphology will have code 'NULL-C54.1', and neuronevus without specified site can be coded as '8725/0-NULL'.
-REFERENCES
+# REFERENCES
 Information about ICDO3 vocabulary is here: http://www.iacr.com.fr/index.php?option=com_content&view=category&layout=blog&id=100&Itemid=577
 
 Information about our approach to mapping is here: 
