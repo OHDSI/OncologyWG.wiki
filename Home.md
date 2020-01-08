@@ -2,13 +2,12 @@
 
 ## Oncology WG
 
-// TODO: WG introductory statement with purpose, goals 
+// TODO: WG introductory statement with purpose, goals, problem space
 
 (Placeholder) 
 MISSION: Extend OMOP CDM/Vocabulary and OHDSI analytic platform to support observational cancer research.
 
 ###   Subgroups & Meeting Schedule
-// intro?
 
 
 subgroup|schedule|links|main contact
