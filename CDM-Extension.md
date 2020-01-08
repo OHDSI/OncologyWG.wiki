@@ -1,4 +1,4 @@
-## CDM Extension 
+
 // Background, rationale, approach
 ### Data Model
 // TODO: intro
