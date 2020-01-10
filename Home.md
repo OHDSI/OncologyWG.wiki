@@ -35,10 +35,8 @@ subgroup|schedule|links|main contact
 #### [ETL](ETL)
 *  [General ETL Guidelines]()
 *  [NAACCR ETL]()
-    * [Walkthrough]()
     * [Fixed-width conversion]()
     * [SQL ETL]()
-        * [NAACCR_data_points]()
 * ... 
 
 #### [Anaylsis]()
