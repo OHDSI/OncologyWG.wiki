@@ -10,8 +10,7 @@
 
 ### [ETL](ETL)
 - [Developer Guidelines]()
-- [NAACCR](NAACCR-ETL)
-  - [Walkthrough]()
+- [NAACCR ETL](NAACCR-ETL)
   - [Fixed-width conversion]()
   - [SQL ETL]()
 
