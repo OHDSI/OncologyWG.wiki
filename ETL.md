@@ -4,8 +4,6 @@
 #### What's available:
 *  [NAACCR ETL]()
     * [Walkthrough]()
-    * [From NAACCR]()
-    * [From METRIQ]()
+    * [Fixed-width Conversion]()
     * [SQL ETL]()
-        * [NAACCR_data_points]()
-* ... 
+  
