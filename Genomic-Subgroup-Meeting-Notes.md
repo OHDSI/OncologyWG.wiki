@@ -1,3 +1,15 @@
+** Meeting with Cong : 1/15/2020
+
+Seojeong reviewed with the group her findings on the impact/information loss if were to adopt dbSNP and ClinVar. The analysis was performed on their Lung Cancer data. Per her findings, there is a 16% loss of data with dbSNP and 5% loss of data with ClinVar. The team has decided to explore dbSNP as the foundation/standard variant vocabulary that the Genomic concept IDs will be mapped to.
+
+As next steps, the Vocabulary team needs to further explore these vocabulary systems to eventually create concept IDs. The vocabulary systems can be accessed using the link below.
+
+https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.ncbi.nlm.nih.gov%2Fsnp%2Fdocs%2FRefSNP_about%2F&amp;data=02%7C01%7Csratwani%40us.imshealth.com%7C5923f90d83bf45657b8508d7998da63f%7C5989ece0f90e40bf9c791a7beccdb861%7C1%7C0%7C637146705964953249&amp;sdata=WMx9NSafgR3ZliiKIyzLLN1kBXq%2FXtlDRnX2SEsE6JI%3D&amp;reserved=0
+
+https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.ncbi.nlm.nih.gov%2Fclinvar%2F&amp;data=02%7C01%7Csratwani%40us.imshealth.com%7C5923f90d83bf45657b8508d7998da63f%7C5989ece0f90e40bf9c791a7beccdb861%7C1%7C0%7C637146705964953249&amp;sdata=Nxohj4StUHjd2t62lTM71mIQoU8Zn6nNpDwcOP675ck%3D&amp;reserved=0
+
+Another idea that needs to be explored further on the next call is creating concepts IDs only for diagnostic variants (Does this variant provide an explanation for disease in an affected individual?) or predictive variants (Is an individual who inherits this variant likely to develop disease or be responsive to certain drugs).
+
 ** Meeting with Cong : 12/18/2019
 
 What is the purpose for genomic CDM, Genomics is already very standardized compared to clinical? Putting it in relational database might be challenging. Relational database is not designed for sequence query and sequence alignment. VCF files are used as they are better designed to index genome and query more efficiently. If you want to see patients with a variance in gnome position/chromosome 121023 and query all the patients in the database, relational database does not work. If we want to use Genomic CDM then we could limit to certain variants. This kind of information might be the scope for which we could use Genomic CDM. Otherwise, too much information will need to be stored in the CDM and we will make the query very difficult.
