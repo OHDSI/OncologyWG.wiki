@@ -1,14 +1,30 @@
 ** Meeting with Cong : 1/15/2020
+(1) Seojeong reviewed with the group her findings on the impact/information loss if were to adopt dbSNP (more research application) and ClinVar. The analysis was performed on their Lung Cancer data. 
 
-Seojeong reviewed with the group her findings on the impact/information loss if were to adopt dbSNP and ClinVar. The analysis was performed on their Lung Cancer data. Per her findings, there is a 16% loss of data with dbSNP and 5% loss of data with ClinVar. The team has decided to explore dbSNP as the foundation/standard variant vocabulary that the Genomic concept IDs will be mapped to.
+(2) The dbSNP data contains variant types such SNP, INDEL, Others. Copy Number Variation (CNV) and TRA (Fusion) are not used in dbSNP. dnSNP database is comprehensive, they have a lot of other information.
 
-As next steps, the Vocabulary team needs to further explore these vocabulary systems to eventually create concept IDs. The vocabulary systems can be accessed using the link below.
+(3) The ClinVar database (classified by clinical significance) contains variable pathogeny like Benign, Likely Benign etc. They do not have classification by the type of variance (deletion, insertion etc) the reason for this is because this information is carried within the chromosome position so once you have the chromosome position you can generate classification by the type of variance directly using tools used in bio-informatics. Also, this information is redundant for ClinVar.
+
+(4) dbSNP is a repository to host SNPs and ClinVar is repository to host variants submitted by physicians. There a possibility to communicate/report the 5% loss back to ClinVar and they would consider including it.
+
+(5) Of the total counts of 46,297 variants that were studied by Seojeong, there is a 16% loss of data with dbSNP (16.33% did not have rsID) and 5% loss of data with ClinVar (annotation). One observation/reason for there to be a greater loss using dbSNP vs ClinVar could be due to the fact that the data that was used in the analysis contains target sequencing gene panel. 
+
+(6) The idea to link between dbSNP and ClinVar is based on the fact that if we have the position of the variants (chromosome start and end position) we will be able to map it back to any vocabulary system using position annotation methods. We will not need to use the cross-link of the IDs
+
+(7) As a foundation vocabulary we can pick either ClinVar or dbSNP. We can then link ClinVar and dbSNP so we can easily run classification queries.
+
+(8) Ensembl is another genome browser that includes dbSNP, ClinVar, cosmic, protein variants, gene information. 		
+
+(9) Among other data sources that are included in Ensembl, there are 655M variants from dbSNP. 2 variants, 615K synonym, 648K phenotype. Complete list od data sources can be found in the link below:
+https://asia.ensembl.org/info/genome/variation/species/sources_documentation.html
+
+(10) As next steps, the Vocabulary team needs to further explore these vocabulary systems to eventually create concept IDs. The vocabulary systems can be accessed using the link below.
 
 https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.ncbi.nlm.nih.gov%2Fsnp%2Fdocs%2FRefSNP_about%2F&amp;data=02%7C01%7Csratwani%40us.imshealth.com%7C5923f90d83bf45657b8508d7998da63f%7C5989ece0f90e40bf9c791a7beccdb861%7C1%7C0%7C637146705964953249&amp;sdata=WMx9NSafgR3ZliiKIyzLLN1kBXq%2FXtlDRnX2SEsE6JI%3D&amp;reserved=0
 
 https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.ncbi.nlm.nih.gov%2Fclinvar%2F&amp;data=02%7C01%7Csratwani%40us.imshealth.com%7C5923f90d83bf45657b8508d7998da63f%7C5989ece0f90e40bf9c791a7beccdb861%7C1%7C0%7C637146705964953249&amp;sdata=Nxohj4StUHjd2t62lTM71mIQoU8Zn6nNpDwcOP675ck%3D&amp;reserved=0
 
-Another idea that needs to be explored further on the next call is creating concepts IDs only for diagnostic variants (Does this variant provide an explanation for disease in an affected individual?) or predictive variants (Is an individual who inherits this variant likely to develop disease or be responsive to certain drugs).
+(11) Another idea that needs to be explored further on the next call is creating concepts IDs only for diagnostic variants (Does this variant provide an explanation for disease in an affected individual?) or predictive variants (Is an individual who inherits this variant likely to develop disease or be responsive to certain drugs).
 
 ** Meeting with Cong : 12/18/2019
 
