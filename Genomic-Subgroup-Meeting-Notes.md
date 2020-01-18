@@ -1,4 +1,4 @@
-** Meeting with Cong : 1/15/2020
+** Meeting notes : 1/15/2020
 
 (1) Seojeong reviewed with the group her findings on the impact/information loss if were to adopt dbSNP (more research application) and ClinVar. The analysis was performed on their Lung Cancer data. 
 
