@@ -1,3 +1,28 @@
+** Meeting Notes - 1/16/2020 **
+
+Issues to discuss
+1)	AJCC visit -> discussion, planning and prep
+a.	Michael to provide an outline the issues with AJCC and will provide an overview with examples to the Vocabulary group. List of values that are not present in NAACCR.
+b.	Do we need Descriptions of the AJCC codes? Need to understand this better. If we only take the codes, then we may not need the license. 
+2)	NAACCR next steps
+a.	We need to continue to group variables. Any questions that come up in the process, we can reach out to NAACCR.
+b.	We should focus on the most prevalent staging system and then tackle the others.
+c.	Michael is going to provide locations of where we could possibly find the SEER cross-walk 
+d.	Going through variables that we are sure we need to use like size, laterality, metastases etc. We’ve seen them used in NAACCR, CAP, we know these variables are a part of the cancer model and we know that we are duplicating values across 150 cancer stages. We need to remove the duplication and reconcile versioning system 
+e.	Need to figure out how to resolves variables (date/period specific) that have duplication problems due to time spans and making sure how to map these.
+f.	Engage with Donna and perhaps use her as a facilitator/resource to engage with NAACCR
+
+
+3)	Ingest ICDO 3.2 into the OMOP vocabulary tables. #84 -> Michael wanted to discuss this with the leaders of the Oncology WG. We need Christian to have this conversation.
+4)	ICDO vocabulary issues have been documented. We standardize ICDO to SNOMED. Overall quality will be much better until SNOMED 3.2 release which is scheduled for April after which the plan is to release the fixes to the ICDO vocabulary issues. 
+5)	There is an inventory of mapping between ICDO and SNOMED. We have identified a lot of gaps in terms of granularity. SNOMED was willing to put the pre-coordinated concepts as well as any missing histology. Suzy Roy will investigate further with the SNOMED team.
+4)	Fix high-level treatment-like domain assignments. #49 -> Impact of moving this to the backlog. Need to discuss this with Christian and create a proposal for presentation to the bigger Vocabulary group. This issue was not discussed.
+5)	Add 'Tumor Registry' type concept to all domains. #11 -> Christian has confirmed the type concept change is complete. Discuss next steps. -> Christian is still in the process of completing disease status. 
+6)	Submit proposal to support numeric vocabulary concepts to CDM and Vocabulary Development Working Group. #40 -> Rimma has submitted a proposal on the Github where all CDM proposals reside. This should be a #1 priority for the next meeting. This task needs to happen sooner than later as by not being a part of the official extension there is a lot of one offish work that needs to happen 
+7)	Get the OMOP Oncology Extension into an official CDM release. #118 -> Michael has provided the CSV format per Claire's requirement to document the OMOP Oncology Extension. Rimma is going to reach out to Claire for a data dictionary for meta-data fields. Since the CSV format is provided to Claire, our part is done.
+8)	Progress on Vocabulary documentation
+
+
 ** Meeting Notes - 1/2/2020 **
 
 Completed issues:
