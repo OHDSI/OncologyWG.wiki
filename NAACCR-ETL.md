@@ -9,9 +9,10 @@
 
 ### Walkthrough
 
-// TODO 
+// TODO
 
-[Fixed-width conversion]()
+[Fixed-width conversion](https://github.com/OHDSI/OncologyWG/tree/master/NaaccrParser#naaccrparser)
 
-[SQL ETL]()
+[SQL ETL](https://github.com/OHDSI/OncologyWG/tree/master/etl/naaccr-etl)
+
 
