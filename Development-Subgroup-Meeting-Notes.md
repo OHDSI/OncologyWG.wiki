@@ -1,3 +1,26 @@
+*** Meeting Date: 1/22/2019 ***
+
+1) Scope of the Analytical package is to refine the functionality of the symposium package as it relates to the original use case of plotting the survival curves and time-to-treatment distribution. Keeping that in mind, below is my summary:
+
+What's complete:
+1) Integrated R scripts into a package (Onco package). Everything from prior scripts were integrated into the 2 functions (plot_survival and plot_time_to_rx_hist). This helped with reducing the number of steps to render the plots.
+2) Function plot_time_to_rx_hist() is the same as before with the exception of the database connector functionality which is new. The SQL script is now integrated in the function. 
+3) time_dx_to_rx.sql was not modified
+
+
+What's remaining:
+1) Test the database connector functionality at other sites.
+2) Customize functionality based on the testing at different sites.
+3) Indicate which schema the table is coming from using a schema argument possibly. 
+
+Future enhancement (OUTSIDE the scope of this Milestone):
+1) To support pathway function in ATLAS, set multiple outcome using diff medication to show the curve of different stages of cancer patients.
+2) Depending on use cases, make functions less restrictive so they are more generic based on end user needs.
+
+
+2) For the Drug Regimen Algorithm, Chan will share results of running the algorithm against their data. Anastasios will compare the results with his results to compare and contrast.
+
+
 *** Meeting Date: 12/18/2019 ***
 
 In-progress issues: 
