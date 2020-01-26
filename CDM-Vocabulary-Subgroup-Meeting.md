@@ -1,3 +1,65 @@
+** Meeting Notes - 1/23/2020 **
+
+1) Finalize AJCC agenda 
+Michael, Rimma and Christian will be there in-person. Michael Kallfelz (Odysseus) to dial into the conversation with IMO based on when the meeting is scheduled. 
+A doodle poll is sent out for the AJCC meeting.
+
+Agenda for the meeting:
+•	The approach with AJCC will be to request codes and description. 
+•	The reason for needing the codes is that even though there are people that know the AJCC codes from other environments, per Christian, description will be used for research and understand the provenance of the staging
+•	If we don’t get the codes from AJCC, then we can map them to something else. They can’t be standard concepts. 
+•	There is a possibility to get the codes and basic description in a non-proprietary format for internal vocabulary construction.
+•	They are only allowing us to see the API results in the context of this meeting, so we want to make sure we spend time going through the API, seeing the results of how the staging variables display with code, desc and guidance then determine what we need. Try to determine how to map it to other staging systems.
+•	Ahead of time, we can go through the AJCC documentation and review it so we know what the API generally looks like. Michael will send the AJCC documentation to the participants of this discussion.
+•	Michael will provide an outline of the issues with the AJCC variables and provide examples to the vocabulary team to get started on their review.
+•	Michael will create of missing codes list and description of how AJCC is used in NACCR and in clinical and pathologist check list. We need to support it as a standard vocabulary or as a source vocabulary.
+•	Our goal with this list is to get to a Cancer specific set of attributes and their values that makes sense to experts and allows us to conduct our use cases with a enough precision without boiling the ocean. We are considering the various systems to steal from. What is the minimal set of attributes we need for each cancer.
+•	Discuss the licensing. We pretty much know what to put on the table
+
+2) IMO agenda 
+
+•	Discuss relationship with OHDSI in terms of licensing.
+•	With the MSKCC funded project to standardize NAACCR and CAP, the visit to IMO needs to determine if they are willing and have resources to get into this collaboration.
+•	From a technical standpoint, there is a need to look at the NAACCR BC data and the CAP protocols. Andy has all the documentation he will need to do the initial assessment on NAACCR and should be able to ask questions and provide feedback. 
+•	Given that everything goes well, and they are willing and ready, we will discuss how we’ll move forward with the project
+•	Through the discussion with IMO, we may end up in the outcome that they are not willing to share their mapping with OHDSI but will do the work for MSKCC. This is an acceptable outcome of this discussion. 
+•	OR they won’t want to do the work for MSKCC and we walk out empty handed.
+•	IMO provides terminology content for their clients and performs mappings to standards. They are collecting content from multiple clients are building their content system. In this respect, there is a lot in this for them because they have not done much in the Oncology domain.
+•	We need to sell this to IMO’s management, so we need to get them in our F2F conversation as well.
+
+3) AACR presentation by Joe Sirintrapun (MSKCC) -> Compare and contrast ICD-O-3, NCIT, SNOMED-CT, and OncoTree strengths and weaknesses – NEXT MEETING
+•	For the meeting with Joe next week, the plan is to share the questions we have in preparation for our AJCC and IMO discussions. 
+•	We can ask Joe his opinion on our ambitious task of mapping between different international variety of staging systems. Joe is familiar with the Campbells and we need to introduce and assimilate him into OHDSI
+
+
+4) Align on PIONEER agenda: 
+	1) Starting with the raw list, walk the PIONEER team thru the 
+(1) Attributes we collected for supporting research use cases in a network.
+		(2) Attribute assignment
+		(3) Shift things between variables and values
+		(4) Deduplicate the values
+		(5) Questions for the PIONEER experts
+We want to reach out because they are building an OMOP network with cancer data, they want to use standardized analytics. 
+They have good use cases that they plan to execute for which they are in search of data. The potential of this collaboration with PIONEER could be we help them in running studies in our network and they can help us running studies on their network.
+They also offered to help us with our tumor specific attributes. The plan is to present to them what we did, ask them access our approach, to make an evaluation of what we are missing with the attributes. 
+
+5) Feedback on proposal submitted by Rimma for the representation of numeric concepts 10:55
+(https://github.com/OHDSI/CommonDataModel/issues/321). 
+
+Currently, we have the relationship to numeric solution as a part of the Oncology module. The problem with this approach is that it makes recommending the extension harder as it sounds like an offshoot thing. 
+
+In order to get someone to do the extension they have to go to a different location to get additional ddls and vocabulary loads through non standard routes, making the effort look less solid and challenging in embracing it.
+
+We could propose to the bigger CDM group 2 solutions (1) Relationship to numeric is one solution. (2) Other solution is to do what we did with the Drug Strength table which does something similar. 
+We can submit the relationship to numeric but the question from the bigger group could be, how many ways of doing the same thing are we proposing? 
+We could suggest an additional table which allows to map pieces of reference table to nontraditional information/non conceptual information. What is this table going to look like? 
+Plan is to then go to the CDM group with both the proposal and seek their guidance on picking one. 
+One of the problems with the solution 2 is that for us to make the solution more generic, the folks that created the Drug Strength table need to come together to find a generic solution. 
+Since our proposal (solution 1) is tested and we have outlined diff use cases and the proposal can be presented to the larger group.
+
+
+
+
 ** Meeting Notes - 1/16/2020 **
 
 Issues to discuss
