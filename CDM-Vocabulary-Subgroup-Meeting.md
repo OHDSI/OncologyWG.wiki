@@ -30,7 +30,7 @@ Agenda for the meeting:
 
 3) AACR presentation by Joe Sirintrapun (MSKCC) -> Compare and contrast ICD-O-3, NCIT, SNOMED-CT, and OncoTree strengths and weaknesses – NEXT MEETING
 •	For the meeting with Joe next week, the plan is to share the questions we have in preparation for our AJCC and IMO discussions. 
-•	We can ask Joe his opinion on our ambitious task of mapping between different international variety of staging systems. Joe is familiar with the Campbells and we need to introduce and assimilate him into OHDSI
+•	We can ask Joe his opinion on our ambitious task of mapping between different international variety of staging systems. Joe is familiar with the Campbells so it would be helpful to introduce him to OHDSI.
 
 
 4) Align on PIONEER agenda: 
