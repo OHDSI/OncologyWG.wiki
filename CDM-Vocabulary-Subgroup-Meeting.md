@@ -1,20 +1,21 @@
 ** Meeting Notes - 1/23/2020 **
 
 1) Finalize AJCC agenda 
+
 Michael, Rimma and Christian will be there in-person. Michael Kallfelz (Odysseus) to dial into the conversation with IMO based on when the meeting is scheduled. 
 A doodle poll is sent out for the AJCC meeting.
 
 Agenda for the meeting:
-•	The approach with AJCC will be to request codes and description. 
-•	The reason for needing the codes is that even though there are people that know the AJCC codes from other environments, per Christian, description will be used for research and understand the provenance of the staging
-•	If we don’t get the codes from AJCC, then we can map them to something else. They can’t be standard concepts. 
-•	There is a possibility to get the codes and basic description in a non-proprietary format for internal vocabulary construction.
-•	They are only allowing us to see the API results in the context of this meeting, so we want to make sure we spend time going through the API, seeing the results of how the staging variables display with code, desc and guidance then determine what we need. Try to determine how to map it to other staging systems.
-•	Ahead of time, we can go through the AJCC documentation and review it so we know what the API generally looks like. Michael will send the AJCC documentation to the participants of this discussion.
-•	Michael will provide an outline of the issues with the AJCC variables and provide examples to the vocabulary team to get started on their review.
-•	Michael will create of missing codes list and description of how AJCC is used in NACCR and in clinical and pathologist check list. We need to support it as a standard vocabulary or as a source vocabulary.
-•	Our goal with this list is to get to a Cancer specific set of attributes and their values that makes sense to experts and allows us to conduct our use cases with a enough precision without boiling the ocean. We are considering the various systems to steal from. What is the minimal set of attributes we need for each cancer.
-•	Discuss the licensing. We pretty much know what to put on the table
+•The approach with AJCC will be to request codes and description. 
+•The reason for needing the codes is that even though there are people that know the AJCC codes from other environments, per Christian, description will be used for research and understand the provenance of the staging
+•If we don’t get the codes from AJCC, then we can map them to something else. They can’t be standard concepts. 
+•There is a possibility to get the codes and basic description in a non-proprietary format for internal vocabulary construction.
+•They are only allowing us to see the API results in the context of this meeting, so we want to make sure we spend time going through the API, seeing the results of how the staging variables display with code, desc and guidance then determine what we need. Try to determine how to map it to other staging systems.
+•Ahead of time, we can go through the AJCC documentation and review it so we know what the API generally looks like. Michael will send the AJCC documentation to the participants of this discussion.
+•Michael will provide an outline of the issues with the AJCC variables and provide examples to the vocabulary team to get started on their review.
+•Michael will create of missing codes list and description of how AJCC is used in NACCR and in clinical and pathologist check list. We need to support it as a standard vocabulary or as a source vocabulary.
+•Our goal with this list is to get to a Cancer specific set of attributes and their values that makes sense to experts and allows us to conduct our use cases with a enough precision without boiling the ocean. We are considering the various systems to steal from. What is the minimal set of attributes we need for each cancer.
+•Discuss the licensing. We pretty much know what to put on the table
 
 2) IMO agenda 
 
