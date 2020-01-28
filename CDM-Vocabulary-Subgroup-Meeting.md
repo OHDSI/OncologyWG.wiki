@@ -76,13 +76,13 @@ e.	Need to figure out how to resolves variables (date/period specific) that have
 f.	Engage with Donna and perhaps use her as a facilitator/resource to engage with NAACCR
 
 
-3)	Ingest ICDO 3.2 into the OMOP vocabulary tables. #84 -> Michael wanted to discuss this with the leaders of the Oncology WG. We need Christian to have this conversation.
+3)	[Issue # 84](https://github.com/OHDSI/OncologyWG/issues/84) -> Michael wanted to discuss this with the leaders of the Oncology WG. We need Christian to have this conversation.
 4)	ICDO vocabulary issues have been documented. We standardize ICDO to SNOMED. Overall quality will be much better until SNOMED 3.2 release which is scheduled for April after which the plan is to release the fixes to the ICDO vocabulary issues. 
 5)	There is an inventory of mapping between ICDO and SNOMED. We have identified a lot of gaps in terms of granularity. SNOMED was willing to put the pre-coordinated concepts as well as any missing histology. Suzy Roy will investigate further with the SNOMED team.
-4)	Fix high-level treatment-like domain assignments. #49 -> Impact of moving this to the backlog. Need to discuss this with Christian and create a proposal for presentation to the bigger Vocabulary group. This issue was not discussed.
-5)	Add 'Tumor Registry' type concept to all domains. #11 -> Christian has confirmed the type concept change is complete. Discuss next steps. -> Christian is still in the process of completing disease status. 
-6)	Submit proposal to support numeric vocabulary concepts to CDM and Vocabulary Development Working Group. #40 -> Rimma has submitted a proposal on the Github where all CDM proposals reside. This should be a #1 priority for the next meeting. This task needs to happen sooner than later as by not being a part of the official extension there is a lot of one offish work that needs to happen 
-7)	Get the OMOP Oncology Extension into an official CDM release. #118 -> Michael has provided the CSV format per Claire's requirement to document the OMOP Oncology Extension. Rimma is going to reach out to Claire for a data dictionary for meta-data fields. Since the CSV format is provided to Claire, our part is done.
+4)	[Issue # 49](https://github.com/OHDSI/OncologyWG/issues/49) -> Impact of moving this to the backlog. Need to discuss this with Christian and create a proposal for presentation to the bigger Vocabulary group. This issue was not discussed.
+5)	[Issue # 11](https://github.com/OHDSI/OncologyWG/issues/11) -> Christian has confirmed the type concept change is complete. Discuss next steps. -> Christian is still in the process of completing disease status. 
+6)	[Issue # 40](https://github.com/OHDSI/OncologyWG/issues/40) -> Rimma has submitted a proposal on the Github where all CDM proposals reside. This should be a #1 priority for the next meeting. This task needs to happen sooner than later as by not being a part of the official extension there is a lot of one offish work that needs to happen 
+7)	[Issue # 118](https://github.com/OHDSI/OncologyWG/issues/118) -> Michael has provided the CSV format per Claire's requirement to document the OMOP Oncology Extension. Rimma is going to reach out to Claire for a data dictionary for meta-data fields. Since the CSV format is provided to Claire, our part is done.
 8)	Progress on Vocabulary documentation
 
 
