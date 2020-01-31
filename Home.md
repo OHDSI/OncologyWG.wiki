@@ -52,7 +52,7 @@ subgroup|schedule|links|main contact
     * [_CAP_](CAP)
 
 #### [ETL](ETL)
-*  [General ETL Guidelines](guidelines)
+*  [General ETL Guidelines](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:etl_best_practices)
 *  [ETL from tumor registries](ETLregistry)
     * [Crosswalk between NAACCR and OMOP]()
     * [SQL ETL]()
