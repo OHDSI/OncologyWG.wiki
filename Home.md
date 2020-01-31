@@ -52,8 +52,8 @@ subgroup|schedule|links|main contact
     * [_CAP_](CAP)
 
 #### [ETL](ETL)
-*  [General ETL Guidelines]()
-*  [NAACCR ETL]()
+*  [General ETL Guidelines](guidelines)
+*  [NAACCR ETL](NAACCR)
     * [Fixed-width conversion]()
     * [SQL ETL]()
 * ... 
