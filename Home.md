@@ -35,13 +35,14 @@ subgroup|schedule|links|main contact
 
 #### [CDM Extension ](CDM-Extension)
 
+* [Representation of Cancer Models](CancerModelsRepresentation)
+
 *  [Data Model](CDM-Extension#Data-Model)
     * [Concept_Numeric](Concept_Numeric)
     * [Measurement](Measurement)
     * [Episode](Episode)
     * [Episode_Event](Episode_event)
-    * ...
-* [Representation of Cancer Models](CancerModelsRepresentation)
+ 
 *  [Vocabularies]()
     * [ICD-O](ICD-O)
         * [Pre-coordination](Pre-coordination)
