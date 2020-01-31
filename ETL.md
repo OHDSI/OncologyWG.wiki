@@ -1,6 +1,6 @@
 // Introduction
 
-*  [General ETL Guidelines](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:etl_best_practices)
+*  [General ETL Guidelines for Developers](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:etl_best_practices)
 
 *  [ETL from tumor registries](ETLregistry)
     * [Crosswalk between NAACCR and OMOP]()
