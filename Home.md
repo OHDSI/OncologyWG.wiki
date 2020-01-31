@@ -2,7 +2,15 @@
 
 ## Oncology WG
 
-// TODO: WG introductory statement with purpose, goals, problem space
+###   Problem Space, Propose, Goal
+
+In a typical observational study, definition of study population (cohort), exposures and outcomes are usually based on diagnostic codes in addition to drug exposure, procedure occurrence or lab measurements. For cancer studies, this information is typically not sufficient, as more details are required for the proper identification of the study population, treatment and subsequent outcomes. 
+
+Appropriate characterization of cancer requires details such as anatomical site, morphology, local penetration, affected lymph nodes, metastatic spread, biomarkers and disease staging and grading. In a typical observational data sources the necessary level of detail is not regularly present. Patient results from diagnostic procedures are collected but may not be available within the given data source or what is collected cannot appropriately serve as a surrogate for the above attributes. Correct identification of cancer treatment regimens also tends to be more complex compared to other disease modalities within observational data. Most cancer treatments are administered in chemotherapy regimens with complex dosing and scheduling in multiple cycles and are often combined with targeted therapies, immunotherapies, surgery or radiotherapy. None of these attributes follow standard definition to be applied to observational data, as most regimens are personalized to the individual patient need, making a priori standardized definitions more complex. Additionally, clinically relevant information on disease, treatment and outcomes that appropriately reflects a patient’s journey including information on time of diagnosis, response to treatments, time to treatment failure, disease progression, recurrence and (disease free and overall) survival requires data abstraction and is rarely available in the source data and has not been traditionally supported in OMOP CDM.
+
+Oncology Module of the OMOP CDM provides foundation for representing cancer data at the levels of granularity and abstraction required to support observational cancer research. 
+
+The Module has been tested in EHR and Cancer Registry data against a number of typical use cases. (link to testing)
 
 (Placeholder) 
 MISSION: Extend OMOP CDM/Vocabulary and OHDSI analytic platform to support observational cancer research.
@@ -26,11 +34,22 @@ subgroup|schedule|links|main contact
 ## Contents
 
 #### [CDM Extension ](CDM-Extension)
+#### [Representation of Cancer Models](CancerModelsRepresentation)
+#### [Representation of Disease Abstraction](Representation_DiseaseAbstraction)
+
 *  [Data Model](CDM-Extension#Data-Model)
+    * [Concept_Numeric](Concept_Numeric)
+    * [Measurement](Measurement)
     * [Episode](Episode)
     * [Episode_Event](Episode_event)
     * ...
 *  [Vocabularies]()
+    * [ICD-O](ICD-O)
+        * [Pre-coordination](Pre-coordination)
+        * [Mapping to SNOMED](MappingSNOMED)
+    * [NAACCR](NAACCR)
+    * [HemOnc](HemOnc)
+    * [_CAP_](CAP)
 
 #### [ETL](ETL)
 *  [General ETL Guidelines]()
@@ -44,7 +63,7 @@ subgroup|schedule|links|main contact
 *  [...]()
 
 #### [Testing]()
-*  [Unit Testing]() 
+*  [Unit Testing](UnitTesting) 
 *  [Data Quality Dashboard]()
 *  ...
 
