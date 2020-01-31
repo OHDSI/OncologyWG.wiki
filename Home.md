@@ -35,7 +35,6 @@ subgroup|schedule|links|main contact
 
 #### [CDM Extension ](CDM-Extension)
 #### [Representation of Cancer Models](CancerModelsRepresentation)
-#### [Representation of Disease Abstraction](Representation_DiseaseAbstraction)
 
 *  [Data Model](CDM-Extension#Data-Model)
     * [Concept_Numeric](Concept_Numeric)
