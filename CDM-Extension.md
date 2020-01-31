@@ -1,9 +1,9 @@
 
 // Background, rationale, approach
-### Data Model
+### Oncology Module Data Dictionary and DDL
 // TODO: intro
 
-#### Data
+#### Data Dictionary
 * [Concept_Numeric](Concept_Numeric)
 * [Measurement](Measurement)
 * [Episode](Episode)
