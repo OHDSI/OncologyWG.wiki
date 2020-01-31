@@ -34,7 +34,6 @@ subgroup|schedule|links|main contact
 ## Contents
 
 #### [CDM Extension ](CDM-Extension)
-#### [Representation of Cancer Models](CancerModelsRepresentation)
 
 *  [Data Model](CDM-Extension#Data-Model)
     * [Concept_Numeric](Concept_Numeric)
@@ -42,6 +41,7 @@ subgroup|schedule|links|main contact
     * [Episode](Episode)
     * [Episode_Event](Episode_event)
     * ...
+* [Representation of Cancer Models](CancerModelsRepresentation)
 *  [Vocabularies]()
     * [ICD-O](ICD-O)
         * [Pre-coordination](Pre-coordination)
