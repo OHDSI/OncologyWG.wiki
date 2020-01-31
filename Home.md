@@ -53,14 +53,24 @@ subgroup|schedule|links|main contact
 
 #### [ETL](ETL)
 *  [General ETL Guidelines](guidelines)
-*  [NAACCR ETL](NAACCR)
-    * [Fixed-width conversion]()
+*  [ETL from tumor registries](ETLregistry)
+    * [Crosswalk between NAACCR and OMOP]()
     * [SQL ETL]()
-* ... 
+        * [From NAACCR to NAACCR_data_points]()
+        * [From NAACCR_data_points to OMOP]()
+* [Fixed-width conversion]()
+* [Derivation of Episodes]()
+    * [Chemotherapy Regimen]()
+    * [Treatment Courses]()
+    * [Disease Episodes]()
+* ...
 
 #### [Anaylsis]()
-*  [Survival]()
-*  [...]()
+*  [Survival from time of Diagnosis]()
+    * [By Cancer Type]()
+    * [By Metastatic vs. non-Metastatic Disease]()
+*  [Time from Diagnosis to Treatment]()
+*  ...
 
 #### [Testing]()
 *  [Unit Testing](UnitTesting) 
