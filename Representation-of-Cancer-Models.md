@@ -62,10 +62,10 @@ Episode modifiers are very similar to condition and procedure modifiers. For exa
 
 * **Episode derivation** may be accomplished by
   * Direct extraction from the source data (e.g. first disease occurrence extracted from Tumor Registry) 
-
-//(Link to Extraction of First Disease Occurrence and First Treatment Course from Tumor Registry)
+   
+//Link to Extraction of First Disease Occurrence and First Treatment Course from Tumor Registry
  
- * Algorithmic derivation from the lower level events (e.g. conditions, procedures, drugs) post ETL into OMOP CDM
+  * Algorithmic derivation from the lower level events (e.g. conditions, procedures, drugs) post ETL into OMOP CDM
 
-//(Link to Derivation of chemotherapy regimens)
+//Link to Derivation of chemotherapy regimens
 
