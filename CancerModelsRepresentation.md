@@ -7,8 +7,6 @@
 ![CancerRepresentation](fix)
 
 
-<img src="images/CancerModelsRepresentation/CancerRepresenation.png">
-
 //Links to various schemas and their attributes and diagnoses 
 
 ***
