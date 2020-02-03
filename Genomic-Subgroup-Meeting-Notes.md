@@ -22,16 +22,27 @@ We want to make sure the problem has not been solved already. There is an open s
 Questions/Next Steps:
 
 1.Continue investigating ClinVar.
+
 2.What is the rule we will use to create the Concept Name?? Gene will always be included in the Concept Name. In some cases, we don’t have the Gene in certain mutations. What do we do in those cases?
+
 3.What’s important in Civic that people may want to use? What are the use cases that participants wish to bring to the discussion? An example would be to find out whether a patient will have a mutation detected in their blood sample. The mutation will be from publications/trial protocols. Only recruit patients with certain types of mutations.
+
 4.Are we interested in linking with lab values and imaging results? Adding this to the backlog -> Incorporation of Phenotypes ontologies to the OMOP vocab and linking to diseases other domains.
+
 5.Andrew will invite Peter to present in a future genomic meeting to talk about description of the Phenotype and Genotype mapping. 
+
 6.Discuss and review the Genomic OMOP Model that was built by Chan’s team. 
+
 7.Start recruiting data to perform feasibility analysis to figure out how to map the data to OMOP Genomic concepts. 
+
     a.Cong is going to check with Karthik if he can get the data. 
+
     b.Maybe we setup a working/hands-on session to just play around with the data and do some analysis. 
+
     c.NW has data (JSON results file) that can be used.
+
 8.With the data, we want to find the variants for genes, find the variants for disease, types of variants etc. The challenge will be in seeing if the format/results file whether there is enough information that is available can be mapped easily to the OMOP standard vocabulary. 
+
 9.Explore Galaxy
 
 
