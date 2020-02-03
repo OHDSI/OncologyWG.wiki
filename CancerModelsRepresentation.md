@@ -6,6 +6,9 @@
 * **Diagnostic modifiers**, a set of diagnostic features that define a group of cancer diagnoses. These include stage, grade, laterality, genomic biomarkers, and other attributes. 
 ![CancerRepresentation](fix)
 
+
+<img src="images/CancerModelsRepresentation/CancerRepresenation.png">
+
 //Links to various schemas and their attributes and diagnoses 
 
 ***
