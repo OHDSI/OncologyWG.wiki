@@ -1,3 +1,41 @@
+** Meeting Notes – Genomic Subgroup 1/28 **
+
+Denys reviewed his findinds with ClinVar. 
+
+ClinVar values that are important to us are Gene, Disease, Type of Variant, Variant Location (Not possible to do this in a relational database), Pathogenic significance, 	Gene linked to a separate repo with Gene Location. Take what is in Concept Name and should be converted into human readable and searchable. 
+
+What is the rule we will use to create the Concept Name?? Gene will always be included in the Concept Name. In some cases, we don’t have the Gene in certain mutations. What do we do in those cases?
+Some of the ambiguity for simple ones are coming from the fact that they are different genome assembly. We could kick one and use the latest genome assembly which will reduce the number of notations. Looking for participants that have any experience with this. Vocabulary team will investigate this and make a proposal next time.
+
+There is Variant Type in the ClinVar and there is a crosslink between ClinVar and Civic. ClinVar can be used as Standard and Civic can be used as a Classification system. 
+
+What’s important in Civic that people may want to use? What are the use cases that participants wish to bring to the discussion? Find out whether a patient will have a mutation detected in their blood sample. The mutation will be from publications/trial protocols. Only recruit patients with certain types of mutations.
+Go to clinicaltrials.gov and see how they refer to genomic information so that we can define it, so it becomes unambiguous and clean.
+
+Are we interested in linking with lab values and imaging results? Example, using Phenotypes using HPO (Human Phenotypes Ontology – is beyond disease) terms to describe a patient. HPO terms already annotated with certain kind of mutations. We can use certain algorithms to lead us to find the mutations and order certain tests on those patients using certain gene panels. We can try linking Genotypes to Phenotypes using the concept relationship table. A lot of genetic providers are using HPO terms to write notes for their patient. – Adding this to the backlog -> Incorporation of Phenotypes ontologies to the OMOP vocab and linking to diseases other domains.
+Andrew will invite Peter to present in a future genomic meeting to talk about description of the Phenotype and Genotype mapping. 
+Start recruiting data to perform feasibility analysis to figure out how to map the data to OMOP Genomic concepts. 
+Cong is going to check with Karthik if he can get the data. Maybe we setup a working/hands-on session to just play around with the data and do some analysis. NW has data (JSON results file) that can be used.
+With the data, we can find the variants for genes, find the variants for disease, types of variants etc. The challenge will be in seeing if the format/results file whether there is enough information that is available can be mapped easily to the OMOP standard vocabulary. 
+We want to make sure the problem has not been solved already. There is an open source tool called Galaxy which has data munging component to facility genetic data sets injects the data so it’s suitable for analysis.
+
+Questions/Next Steps:
+
+1.Continue investigating ClinVar.
+2.What is the rule we will use to create the Concept Name?? Gene will always be included in the Concept Name. In some cases, we don’t have the Gene in certain mutations. What do we do in those cases?
+3.What’s important in Civic that people may want to use? What are the use cases that participants wish to bring to the discussion? An example would be to find out whether a patient will have a mutation detected in their blood sample. The mutation will be from publications/trial protocols. Only recruit patients with certain types of mutations.
+4.Are we interested in linking with lab values and imaging results? Adding this to the backlog -> Incorporation of Phenotypes ontologies to the OMOP vocab and linking to diseases other domains.
+5.Andrew will invite Peter to present in a future genomic meeting to talk about description of the Phenotype and Genotype mapping. 
+6.Discuss and review the Genomic OMOP Model that was built by Chan’s team. 
+7.Start recruiting data to perform feasibility analysis to figure out how to map the data to OMOP Genomic concepts. 
+    a.Cong is going to check with Karthik if he can get the data. 
+    b.Maybe we setup a working/hands-on session to just play around with the data and do some analysis. 
+    c.NW has data (JSON results file) that can be used.
+8.With the data, we want to find the variants for genes, find the variants for disease, types of variants etc. The challenge will be in seeing if the format/results file whether there is enough information that is available can be mapped easily to the OMOP standard vocabulary. 
+9.Explore Galaxy
+
+
+
 ** Meeting notes : 1/15/2020
 
 (1) Seojeong reviewed with the group her findings on the impact/information loss if were to adopt dbSNP (more research application) and ClinVar. The analysis was performed on their Lung Cancer data. 
