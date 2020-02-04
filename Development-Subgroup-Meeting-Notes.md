@@ -1,3 +1,34 @@
+** Meeting Notes – Development Subgroup 1/29 **
+
+Closed Issues 
+[Issue #111](https://github.com/OHDSI/OncologyWG/issues/111)
+[Issue #239](https://github.com/OHDSI/OncologyWG/issues/239)
+[Issue #73](https://github.com/OHDSI/OncologyWG/issues/73)
+[Issue #198](https://github.com/OHDSI/OncologyWG/issues/198)
+[Issue #199](https://github.com/OHDSI/OncologyWG/issues/199)
+
+
+In-Progress
+[Issue #241](https://github.com/OHDSI/OncologyWG/issues/241) – should be completed this week and communicated to Ray (Columbia) along with the issue [Issue #239](https://github.com/OHDSI/OncologyWG/issues/239) that is already complete.
+
+[Issue #114](https://github.com/OHDSI/OncologyWG/issues/114) – Database parameterization, platform independent. Have one SQL that gets translated through the OHDSI R package that handles that using SQLRender. Package can be tested at MSK once the ETL work is done which is scheduled for middle of Feb.
+
+[Issue #115](https://github.com/OHDSI/OncologyWG/issues/115)
+Thomas (Columbia) – We had problems with adapting RedShift queries into SQLServer 2014. Able to fix most of the issues. Should have the results soon.
+Chan (Korea) - Discuss with Chan to find a way to produce results that evaluates the matching ration from the algorithm compared to Note from the Physicians
+Robert (Tufts) – Updating the vocabularies is complete. Should have executed the query today or tomorrow.
+
+[Issue #116](https://github.com/OHDSI/OncologyWG/issues/116)
+At this point it seems like we don’t have the level of majority needed to validate at the level at which it is required. For the sake of scoping it out, we can compare the algorithm results to Notes from the Physicians. At a basic we can look to see if the # of regimens match, the ingredients in the regimen match, begin and end date match to chart abstracted data. There could be many things explaining the mismatches. The important thing is knowing that there could be a lot of reasons for the mismatch and it’s not an indication that the algorithm is flawed.
+
+When we algorithmically derive data, we make assumptions. We must have a framework to be able to test results as it’s difficult to work with partners. (1) OMOP version differences (2) Vocabulary version differences (3) Different SQL dialects. Propose a framework of creating algorithms in a way that it can be used across different partners. This topic has been added to the agenda to discuss in the EU Development Workshop to be held in Oxford around the EU symposium. 
+
+
+[Issue #169](https://github.com/OHDSI/OncologyWG/issues/169) – Waiting on Christian to complete the task of consolidating the type concepts. Once that’s done, the hardcoding can be removed.
+
+On a separate note, so far, we have only created Drug Regimen derivation from EHR data. Idea is eventually to create disease episodes, recurrence episodes, tumor characteristics from the EHR data. The analytical package is not created to run on Oncology EHR data as it’s hard coding NAACCR concepts. Invite IQVIA team to present their challenges in creating Oncology Extension from EHR data.
+
+
 *** Meeting Date: 1/22/2019 ***
 
 1) Scope of the Analytical package is to refine the functionality of the symposium package as it relates to the original use case of plotting the survival curves and time-to-treatment distribution. Keeping that in mind, below is my summary:
