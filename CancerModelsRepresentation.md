@@ -4,8 +4,8 @@
 * **Cancer diagnosis** (condition), a combination of histology (morphology) and topography (anatomy). 
 * **Diagnostic schema**, a group of cancer diagnoses with similar diagnostic features
 * **Diagnostic modifiers**, a set of diagnostic features that define a group of cancer diagnoses. These include stage, grade, laterality, genomic biomarkers, and other attributes. 
-![CancerRepresenation](https://user-images.githubusercontent.com/57408355/73710420-e7d7a500-46d1-11ea-90a1-39c7ea26632d.png)
 
+![CancerRepresenation](https://user-images.githubusercontent.com/57408355/73710420-e7d7a500-46d1-11ea-90a1-39c7ea26632d.png)
 
 //Links to various schemas and their attributes and diagnoses 
 
@@ -16,9 +16,9 @@
 * **Cancer diagnosis** is stored in the Condition_Occurrence table
 * **Diagnostic modifiers** are stored in the Measurement table. They are explicitly linked to the cancer diagnosis record in the Condition_Occurrence via modifier_of_event_id and modifier_of_field_concept_id fields: modifier_of_event_id contains value of the respective condition_occurrence_id. Modifier_of_field_concept_id contains concept for the condition_occurrence_id field (1147127).
 
-![CancerRepresentation](https://user-images.githubusercontent.com/57408355/73710987-78fb4b80-46d3-11ea-843e-a442b5dac009.png)
+![CancerDxRepresentation](https://user-images.githubusercontent.com/57408355/73713638-1e1a2200-46dc-11ea-90c6-d8441b2e438b.png)
 
-![Example of cancer diagnosis in the OMOP CDM](fixit2)
+![CancerDxOMOPexample](https://user-images.githubusercontent.com/57408355/73713575-ee6b1a00-46db-11ea-9fb6-6e078f5a46fc.png)
 
 ETL instructions are available here: [Oncology ETL](https://github.com/OHDSI/OncologyWG/wiki/ETL)
 
@@ -30,7 +30,7 @@ ETL instructions are available here: [Oncology ETL](https://github.com/OHDSI/Onc
 ### **Representation of Disease and Treatment Episodes**
 Clinically and analytically relevant representation of cancer diagnoses, treatments, and outcomes requires data abstraction. Examples include first disease occurrence, remission, progression, stable disease, treatment course, treatment cycle, treatment regimen.
 
-![Disease and Treatment Episodes](fixit3)
+![CancerRepresentation](https://user-images.githubusercontent.com/57408355/73710987-78fb4b80-46d3-11ea-843e-a442b5dac009.png)
 
 * **Disease and treatment episodes** are represented in the Episode table described below:
 
