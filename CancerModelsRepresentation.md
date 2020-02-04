@@ -4,7 +4,7 @@
 * **Cancer diagnosis** (condition), a combination of histology (morphology) and topography (anatomy). 
 * **Diagnostic schema**, a group of cancer diagnoses with similar diagnostic features
 * **Diagnostic modifiers**, a set of diagnostic features that define a group of cancer diagnoses. These include stage, grade, laterality, genomic biomarkers, and other attributes. 
-![CancerRepresentation]()
+![CancerRepresenation](https://user-images.githubusercontent.com/57408355/73710420-e7d7a500-46d1-11ea-90a1-39c7ea26632d.png)
 
 
 //Links to various schemas and their attributes and diagnoses 
@@ -16,7 +16,7 @@
 * **Cancer diagnosis** is stored in the Condition_Occurrence table
 * **Diagnostic modifiers** are stored in the Measurement table. They are explicitly linked to the cancer diagnosis record in the Condition_Occurrence via modifier_of_event_id and modifier_of_field_concept_id fields: modifier_of_event_id contains value of the respective condition_occurrence_id. Modifier_of_field_concept_id contains concept for the condition_occurrence_id field (1147127).
 
-![Cancer Diagnosis representation](fixit)
+![CancerRepresentation](https://user-images.githubusercontent.com/57408355/73710987-78fb4b80-46d3-11ea-843e-a442b5dac009.png)
 
 ![Example of cancer diagnosis in the OMOP CDM](fixit2)
 
@@ -59,7 +59,7 @@ Episode modifiers are very similar to condition and procedure modifiers. For exa
  
 * **Connection between episodes and lower level events** (e.g. conditions, procedures, drugs) are represented in the linking Episode_Event table. In this table: event_id contains value of the respective lower level event (e.g. condition_occurrence_id) and ;episode_event_field_concept_id field contains concept for the corresponding field (e.g. concept ID 1147127 for ‘condition_occurrence_id field’).
 
-![Episodes and lower level event](fixit5)
+![EpisodeLowerlever](https://user-images.githubusercontent.com/57408355/73711017-8fa1a280-46d3-11ea-93db-273da6b56e6f.png)
 
 * **Episode derivation** may be accomplished by
   * Direct extraction from the source data (e.g. first disease occurrence extracted from Tumor Registry)  
