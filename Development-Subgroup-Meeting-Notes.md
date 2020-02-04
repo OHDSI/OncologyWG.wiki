@@ -1,6 +1,7 @@
 ** Meeting Notes – Development Subgroup 1/29 **
 
 Closed Issues 
+
 [Issue #111](https://github.com/OHDSI/OncologyWG/issues/111)
 [Issue #239](https://github.com/OHDSI/OncologyWG/issues/239)
 [Issue #73](https://github.com/OHDSI/OncologyWG/issues/73)
@@ -9,6 +10,7 @@ Closed Issues
 
 
 In-Progress
+
 [Issue #241](https://github.com/OHDSI/OncologyWG/issues/241) – should be completed this week and communicated to Ray (Columbia) along with the issue [Issue #239](https://github.com/OHDSI/OncologyWG/issues/239) that is already complete.
 
 [Issue #114](https://github.com/OHDSI/OncologyWG/issues/114) – Database parameterization, platform independent. Have one SQL that gets translated through the OHDSI R package that handles that using SQLRender. Package can be tested at MSK once the ETL work is done which is scheduled for middle of Feb.
