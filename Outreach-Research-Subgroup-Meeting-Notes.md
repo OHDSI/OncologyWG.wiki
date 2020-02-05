@@ -1,3 +1,27 @@
+** Meeting Notes 2/4.20 **
+
+1)	EU Oncology Workshop
+a.	First goal with the EU Oncology Workshop is to orient the participants towards an introduction of OHDSI. Benefits of a common data model and vocabulary. How can the CDM be leveraged in the Oncology space. 
+b.	Further down the line we can prepare to talk about the comparison between registries used in EU/Korea and NAACCR/SEER. How much can be leveraged from the work that’s already been done in NAACCR.
+c.	Prepare some use cases to show in the workshop -> National Cancer registries (EU/Korea/US) need to start to understand how surveillance epidemiology can benefit from the international contrast.
+2)	Focused discussion with Donna
+a.	Understand and define what we’re going to do with SEER, their analytical goals, the capacity to what OHDSI would bring to what SEER is able to do and extending the registry work that we’ve done in NAACCR to SEER databases and the strategy for that. Give Donna some sense of the capacity of linking between EHR and registry as well as tackling issues around recurrence within the OHDSI community. 
+3)	We’ve been taking individual institutions who have a mix of EHR and Tumor Registry data and converting their tumor registry to Oncology. SEER is the collection of all the submissions of all the institutions into one national database. By converting their nationalized database to the OMOP CDM, they could take their entire pool of cancer database and compare it to other national registries like Netherlands, Norway etc. 
+4)	Documentation
+a.	NAACCR mapping to OMOP -> Rimma
+b.	Derivation of episodes (Treatment Courses and Disease Episodes) -> Rimma
+c.	Chemotherapy Regimen ->?? (Need assignment)
+d.	SQL ETL section, Unit Testing -> Development Subgroup (Need assignment) # No code just references to the code
+e.	Analysis section ->?? (Need assignment)
+f.	Tutorial -> Slide deck that would go through the above sections, describe what the model is, what the vocabulary is and explain them in detail with the above.
+g.	ETA for completion of documentation and slide deck is 3/6. Review with Chan to ensure his needs for the EU Oncology workshop are met.
+5)	Add an effort to highlight/understand/discuss factors that distinguishes the OHDSI Oncology efforts from what other organizations (Trinetics/other efforts) are doing to get Oncology data to support large scale Oncology research. This could be a good review paper and opportunity for a student (informatics) to work on.   
+6)	Andrew, Christian and Rimma are invited to publish in the journal of cancer informatics. This is going to be done under the category of using classification systems. Deadline is in May 2020.
+7)	Prep for AMIA
+a.	In the context of standardizing to SNOMED the Nebraska protocols and talk about incorporating Nebraska mapping into OHDSI. Work being done at MSK to standardize pathology report.
+b.	Submit a panel proposal on the topic of standardization of cancer data solutions.  Present our solution and invite competitors (mCode, Gini – Jeremy, FDA - Mitra) to present theirs. Deadline to submit the panel proposal is March 11. We need to get other people as well to agree to participant in this panel discussion. 
+
+
 **Meeting Date: 11/5/2019**
 
 Attendees: Michael Gurley <m-gurley@northwestern.edu>; Robert Miller <rmiller1@tuftsmedicalcenter.org>; Anastasios Siapos <anastasios.siapos@iqvia.com>; Reich, Christian <CReich@us.imshealth.com>; awilliams15@tuftsmedicalcenter.org; Rimma Belenkaya <rimma.belenkaya@gmail.com>; Leanne Goldstein <goldstein.leanne@gmail.com>;Shaadi Mehr <mehrs@themmrf.org>
