@@ -1,10 +1,11 @@
 ** Meeting Notes – Genomic Subgroup 2/4 **
 
-1. Denys shared with the group an idea of what the concept table will look like with the Gene and variants mapped to Concepts from ClinVar and Civic. 
-2. Concept Relationship has relations between Gene and Variants as well as ClinVar and Civic. Using ClinVar as the standard as it has more variants while Civic has more human readable format. ClinVar also gives us code that are related to SNOMED. If researcher wants to find what variant can cause which disease, we can give them the SNOMED conditions. 
-3. ClinVar provides a link between ClinVar and HGVS nomenclature so you can search ClinVar using the HGVS and vice versa. 
-4. The group discussed what should go in the Concept Code. HGVS expression ?? or Alleleid from ClinVar. Alleleid from ClinVar can be used as Concept Code in the future. Having the HGVS expression will be helpful.
-5. Denys has a proposal for the creation of readable Concept Names as below:
+1.	Denys shared with the group an idea of what the concept table will look like with the Gene and variants mapped to Concepts from ClinVar and Civic. 
+2.	Concept Relationship has relations between Gene and Variants as well as ClinVar and Civic. Using ClinVar as the standard as it has more variants while Civic has more human readable format. ClinVar also gives us code that are related to SNOMED. If researcher wants to find what variant can cause which disease, we can give them the SNOMED conditions. 
+3.	ClinVar provides a link between ClinVar and HGVS nomenclature so you can search ClinVar using the HGVS and vice versa. 
+4.	The group discussed what should go in the Concept Code. HGVS expression ?? or Alleleid from ClinVar. Alleleid from ClinVar can be used as Concept Code in the future. Having the HGVS expression will be helpful.
+5.	Denys has a proposal for the creation of readable Concept Names as below:
+
 
 Clinvar Name -> NM_004870.4(MPDU1):c.537C>T (p.Asn179=)	
 Concept_name -> Homo sapiens mannose-P-dolichol utilization defect 1, Substitution in position 537, Cytosine replaced by Thymine, Asparagine in position 179 replaced by Self
@@ -20,15 +21,18 @@ MPDU1 -> the gene where mutation is
 C>T  -> nucleotide substitution
 p.Asn179= -> 'Asn' protein that affected by mutation, '179' position of this protein and '=' with what protein is replaced by
 
-6. Chan recommended that we extend our domains to Genomics. Currently, Domain ID is Measurement. This group will proceed with creating the Domain ID -> ‘Genomics’. At some point in the future, we need to bring this up with the CDM/Vocabulary Team.
-7. Within ClinVar, there are also identifiers for sets of variants that might represent a genomic panel that could have a single HGVS expression. Andrew recommended that we understand the relevance of these sets. The question raised is, do we need sets to be represented instead of individual variants.
-8. The ClinVar data includes the HGVS expression, Alleleid, database name/identifier (dbSNP and dbVar). This database identifier tells us which of the 2 NCPI variation the variant is known to be represented in (RSID). Currently, the database identifier is not being captured in the OMOP Vocabulary. Need to better understand the role of the datanase identifier and if there is a need to distinguish between these in our data. Below publication shared by Asieh shows the coverage between ClinVar and the NCPI databases.
+
+
+
+6.	Chan recommended that we extend our domains to Genomics. Currently, Domain ID is Measurement. This group will proceed with creating the Domain ID -> ‘Genomics’. At some point in the future, we need to bring this up with the CDM/Vocabulary Team.
+7.	Within ClinVar, there are also identifiers for sets of variants that might represent a genomic panel that could have a single HGVS expression. Andrew recommended that we understand the relevance of these sets. The question raised is, do we need sets to be represented instead of individual variants.
+8.	The ClinVar data includes the HGVS expression, Alleleid, database name/identifier (dbSNP and dbVar). This database identifier tells us which of the 2 NCPI variation the variant is known to be represented in (RSID). Currently, the database identifier is not being captured in the OMOP Vocabulary. Need to better understand the role of the database identifier and if there is a need to distinguish between these in our data. Below publication shared by Asieh shows the coverage between ClinVar and the NCPI databases.
 https://ascopubs.org/doi/pdf/10.1200/PO.18.00371
-9. Michael recommended that before the data holders start mapping the source data, it would be helpful to publish a prototype version of the ClinVar within the OMOP Vocabulary (not official release to Athena) and publish it just like we did for NAACCR. That way we don’t each have to download ClinVar and try to figure out how to structure it. 
-10. The format of the Data source will be dependent on sites. The strategy for NAACCR may apply for the most widely used panels and may speed up thing by creating a common ETL (foundation results etc) that way each site can use the generic ETL. 
-11. In the next meeting, Denys will provide the group information on the effort to publish the entire ClinVar in the OMOP Vocabulary along with the readable Concept Names. 
-12. Last week, Andrew had mentioned a tool called Galaxy that does data munging. Participants on the call shared their experience with Galaxy as being mostly used as an analytical tool rather than in a mapping capacity.
-13. The Civic page has short hand variant signatures which are more human readable compared to HGVS nomenclature. Where are these in the Vocabulary that can be used? Michael suggested that these mappings should be present in the OMOP Vocabulary itself. Jhaney confirmed that these are very valuable for research and are missing in ClinVar. Per Jhaney, there are several resources that produce this information. There is a paper called ‘Comparative analysis of public knowledge based for precision oncology’ that describes how these compare with each other, their coverage, how many variants they have etc. We can use these as Concept Names for our variants and link it with ClinVar. Denys to look further into this.
+9.	Michael recommended that before the data holders start mapping the source data, it would be helpful to publish a prototype version of the ClinVar within the OMOP Vocabulary (not official release to Athena) and publish it just like we did for NAACCR. That way we don’t each have to download ClinVar and try to figure out how to structure it. 
+10.	In the next meeting, Denys will provide the group information on the effort to publish the entire ClinVar in the OMOP Vocabulary along with the readable Concept Names. 
+11.	The format of the Data source will be dependent on sites. The strategy for NAACCR may apply for the most widely used panels and may speed up thing by creating a common ETL (foundation results etc) that way each site can use the generic ETL. 
+12.	Last week, Andrew had mentioned a tool called Galaxy that does data munging. Participants on the call shared their experience with Galaxy as being mostly used as an analytical tool rather than in a mapping capacity.
+13.	The Civic page has short hand variant signatures which are more human readable compared to HGVS nomenclature. Where are these in the Vocabulary that can be used? Michael suggested that these mappings should be present in the OMOP Vocabulary itself. Jhaney confirmed that these are very valuable for research and are missing in ClinVar. Per Jhaney, there are several resources that produce this information. There is a paper called ‘Comparative analysis of public knowledge based for precision oncology’ that describes how these compare with each other, their coverage, how many variants they have etc. We can use these as Concept Names for our variants and link it with ClinVar. Denys to look further into this.
 
 
 ** Meeting Notes – Genomic Subgroup 1/28 **
