@@ -16,6 +16,7 @@ For the building of the Disease Episodes:
 For building of the Treatment Episodes -> the script that Anastasios created was used. 
 
 **Next steps/explore further**
+
 (1) One of the participants pointed out that the Concept_name -> Disease_First_Occurrence may not be the best representation as there is a difference between abstracted/confirmed diagnosis vs the first occurrence of the data. It may not be a confirmed diagnosis. 
 
 (2) In situations where we have Tumor Registry Data and we supplement it with EHR data, we may need to plan for how to reconcile the 2 together and decide what to take from where. 
