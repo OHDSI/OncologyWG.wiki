@@ -16,13 +16,13 @@ For the building of the Disease Episodes:
 For building of the Treatment Episodes -> the script that Anastasios created was used. 
 
 **Next steps/explore further**
-One of the participants pointed out that the Concept_name -> Disease_First_Occurrence may not be the best representation as there is a difference between abstracted/confirmed diagnosis vs the first occurrence of the data. It may not be a confirmed diagnosis. 
+(1) One of the participants pointed out that the Concept_name -> Disease_First_Occurrence may not be the best representation as there is a difference between abstracted/confirmed diagnosis vs the first occurrence of the data. It may not be a confirmed diagnosis. 
 
-In situations where we have Tumor Registry Data and we supplement it with EHR data, we may need to plan for how to reconcile the 2 together and decide what to take from where. 
+(2) In situations where we have Tumor Registry Data and we supplement it with EHR data, we may need to plan for how to reconcile the 2 together and decide what to take from where. 
 
-Now that we have tackled Tumor Registry Data, we should try to supplement it with EHR data (disease occurrence, reoccurrence etc.) This will allow us to get from EHR data all the cancer diagnosis that are in the patient population but not in tumor registry. 
+(3) Now that we have tackled Tumor Registry Data, we should try to supplement it with EHR data (disease occurrence, reoccurrence etc.) This will allow us to get from EHR data all the cancer diagnosis that are in the patient population but not in tumor registry. 
 
-The analytical package can be run on the Oncology Extension generated from the EHR but in a very limited scope. Since the data captures Disease First Occurrence and Disease First Line Treatment, time to treatment and survival analysis can be run. There are 2 approaches for the analysis -> Cancer type and metastatic/non-metastatic. For the time being until a change is made, analysis can be run using the Cancer Type approach. In the future, the package can be enhanced as it’s doing NAACCR specific queries on the data. We also need to look for end result rather than how it looks in NAACCR. 
+(4) The analytical package can be run on the Oncology Extension generated from the EHR but in a very limited scope. Since the data captures Disease First Occurrence and Disease First Line Treatment, time to treatment and survival analysis can be run. There are 2 approaches for the analysis -> Cancer type and metastatic/non-metastatic. For the time being until a change is made, analysis can be run using the Cancer Type approach. In the future, the package can be enhanced as it’s doing NAACCR specific queries on the data. We also need to look for end result rather than how it looks in NAACCR. 
 
 
 
