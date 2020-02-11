@@ -1,3 +1,32 @@
+** Meeting Notes – Development Subgroup 2/5 **
+
+Michael and Robert will meet to discuss the ETL specific documentation. The layout of the ETL documentation needs to be re-arranged to split out the NAACCR ETL from EHR ETL. **Tatiana will provide content for the non-NAACCR ETL section.**
+
+Tatiana walked us through the ETL from EHR to Oncology Extension as it pertains to the IQVIA Oncology data asset.
+
+For the building of the Disease Episodes:
+1.	Because the source data did not distinguish between first occurrence, recurrence or remission, an assumption was made that all episodes were first occurrence. The first diagnosis date of cancer is disease first occurrence. 
+2.	Source data did not have ICDO codes, so to map cancer diagnosis to ICDO vocabulary, the mapping was derived by concatenating ico_code+histology_code+source_histology_desc+behavior from the source data.
+3.	The source data had cancer diagnosis and modifiers. The condition_occurrence was created with condition source value as ICDO concept code. 
+4.	The corresponding modifiers were created in the MEASUREMENT table, the 2 additional columns in the MEASUREMENT table that were included in the Oncology Extension (modifier_of_event, modifier_of_field_concept_id) were used to link to the Condition_occurence table. 
+5.	In cases where there was no histology or behavior information in the source data, a look-up table was created to store a list of all the ICD9CM and ICD10CM codes. When building the episodes, it’s not only built for the condition_occurence where considitoon_source_value was ICDO but also for records where condition_source value was cancer code built using the lookup.
+6.	For the Episode table, cancer diagnosis for the same patient was used. Minimum associated condition_start_date for the episode_start_datetime. Even though the Oncology Extension requires the episode_end_datetime, there was no information in condition_occurence_end_date, the episode_end_datetime was left empty. Episode_source_value and episode_source_concept_id was also left empty. This is because there are cases where we have 2 condition_occurences one for ICDO and the other for ICD9CM and we don’t know which value to take.  The episode_object_concept_id was populated with the corresponding condition_concept_id 
+7.	Episode_event links episode to corresponding condition_occurence_id from Condition_Occurrence table and Modifiers from Measurement table.
+
+For building of the Treatment Episodes -> the script that Anastasios created was used. 
+
+**Next steps/explore further**
+One of the participants pointed out that the Concept_name -> Disease_First_Occurrence may not be the best representation as there is a difference between abstracted/confirmed diagnosis vs the first occurrence of the data. It may not be a confirmed diagnosis. 
+
+In situations where we have Tumor Registry Data and we supplement it with EHR data, we may need to plan for how to reconcile the 2 together and decide what to take from where. 
+
+Now that we have tackled Tumor Registry Data, we should try to supplement it with EHR data (disease occurrence, reoccurrence etc.) This will allow us to get from EHR data all the cancer diagnosis that are in the patient population but not in tumor registry. 
+
+The analytical package can be run on the Oncology Extension generated from the EHR but in a very limited scope. Since the data captures Disease First Occurrence and Disease First Line Treatment, time to treatment and survival analysis can be run. There are 2 approaches for the analysis -> Cancer type and metastatic/non-metastatic. For the time being until a change is made, analysis can be run using the Cancer Type approach. In the future, the package can be enhanced as it’s doing NAACCR specific queries on the data. We also need to look for end result rather than how it looks in NAACCR. 
+
+
+
+
 ** Meeting Notes – Development Subgroup 1/29 **
 
 Closed Issues 
