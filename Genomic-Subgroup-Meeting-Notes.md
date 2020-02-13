@@ -1,3 +1,29 @@
+**Genomic WG Meeting Minutes 2/11**
+
+1) Denys raised the question about classification of variants like Pathogenic, Likely pathogenic, Uncertain significance, Likely benign, Benign. 
+How will we create a relationship between variants and their classifications? 
+Which domains etc.?
+Plan is to create the necessary vocab records, the necessary class concept records, the necessary relationship records -> Several questions need to be answered before we can create the records -> Do we have the links? Can we infer the links? are the links reliable? 
+
+2) Extension of CDM -> Review the Genomic extension model create by Chan. We need to go through and decide which of the vocabulary records will fit into which of these tables, which tables we don’t need anymore because vocabulary takes care of it. For example -> Gene field, vocabulary tells us for which variant what the gene is. Reference information needs to be dragged into the vocab tables and taken out of the patient data -> Next step (1) Have Chan go through the model and we decide what fields need to be dropped. (2) Figure out if the reference table strong is enough to replace the fields in the tables. If we correctly form the vocabulary then a lot of the fields in the Genomic CDM model will redundant (3) Like we did for NAACCR, write a proposal (identify the deltas, new fields, new tables etc.) on why and how we’re going to put in the vocabulary and CDM. This is required for the larger CDM group. For the CDM extension, there is a format that everyone adheres to.
+
+
+3) Proposal for the creation of readable Concept Names -> HGVS to human readable format. For all the types of variants that exist (Substitutions, deletion, insertion, repeat etc.), Denys to create a proposal and share with the team. Suggestion is that since most of the researchers will query using the abbreviation of the Gene, even though a relation between Gene and Variant exist, the abbreviation should still be in the Concept Names. Details can go in the synonyms. Denys will create a complete proposal for the Concept Names taking different pieces and translating them into human readable and keyword searchable, highlighting the reasoning behind his approach. There is also a possibility that we don’t need an algorithm to generate the Concept Names that the Abbreviations are already present in the source vocabulary. 
+
+4) Publish a mini prototype version of the entire ClinVar in the OMOP Vocabulary along with the readable Concept Names. -> Start with a use case -> Michael will be able to bring basic use cases to the discussion. A very basic use case would be to show the patients that have a certain variant and along with is also their co-occurring variants. 
+
+5) Mapping of the short hand variant signatures from the Civic page -> Relations between Civic (Non-standard) and ClinVar (Standard). Denys to list all the various choices (minimal), if choices are not clear then list the alternatives. Show it to the group before the meeting so people can talk. On the ClinVar website it seems like the column ‘Protein Change’ is the variant shorthand. This in combination with the Gene Name can be the Concept Name.
+
+6) Concept Code should map to Alleleid from ClinVar. HGVS goes in Concept Synonym. This needs to be documented as well. How did we arrive at this decision? What are the consequences of the choices we are making?
+https://www.ncbi.nlm.nih.gov/clinvar/?term=G12C
+
+
+7) In the Clinical Trials WG they are at the point where they have reviewed bringing clinical trial data into OMOP -> One of the needs is for vocab to represent biomarkers used in trials that don’t have a current representation in the OHDSI vocabulary. Understanding the scope of what needs to be done to represent these biomarkers in the OHDSI vocabulary is of importance. What should the coordination with the Clinical Trials WG look like as this work progresses? Shilpa to make sure we coordinate with the Clinical Trial WG to setup a call -> agenda is to horizon scan about candidate vocabulary that might be relevant, come up with what the process might be to evaluate their suitability and the define a criterion that will be used in the evaluation of their suitability. 
+
+Below is the knowledge base that Cong shared.
+https://sbmi.uth.edu/dotAsset/27d8d4c5-01bb-44d1-af3d-6bebe7515480.txt (stores information of genetic variants as the inclusion/exclusion criteria in clinical trial)
+
+
 ** Meeting Notes – Genomic Subgroup 2/4 **
 
 1.	Denys shared with the group an idea of what the concept table will look like with the Gene and variants mapped to Concepts from ClinVar and Civic. 
