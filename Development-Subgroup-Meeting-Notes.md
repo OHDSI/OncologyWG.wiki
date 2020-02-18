@@ -1,3 +1,28 @@
+**Development meeting notes 2/12 **
+
+Jim and team shared their improvements to the NAACCR ETL
+
+1) The changes they implemented primarily impacted the performance of the execution time as well as fixed some bugs. Documentation of the changes can be found in the link below.
+
+2) The improvements reduced runtime from 11 hours to 1 1/2. 
+
+3) The Odysseus team is going to make a pull request. Jim will access if they can make the pull request using SQLServer so the SQLRender can translate it. The steps will be to make any changes in PostGres, run against unit test, then migrate the changes to SQLServer, run the scripts that translates to all 3 versions, let the SQLRender translate from SQLServer, re-run the unit tests. 
+
+Tatiana and Natalia walked us through the alternate way of identifying Oncology regimens to build Treatment Episodes. The idea behind this approach is based on HemOnc.org website. 
+
+1) For each cancer diagnosis, there are all possible therapies that can be assigned to a patient. If you navigate to a therapy, it says what the duration of the cycle should be, combination of medicines in that cycle, which day of cycle which medication should be given etc. 
+
+2) The idea is to check original data (drug_exposure fields), take cancer diagnosis and see if in drug_exposure we have cycles that match with HemOnc website. If source data is of good quality, there will be cycles in drug_exposure table. There could be discrepancies with pattern of cycle so the first check should be to see if drug_exposure contains cycles and then build look-up table for regimens where information from HemOnc website is stored.
+
+3) The lookup is joined with drug_exposure table to see if same cycles can be identified. When there were exact matches, exact episodes and enumerated episode within the cycles can be identified. When order was not a match, those cycles were excluded. 
+
+4) In summary, HemOnc was used to build lookup table, join the lookup table to drug_exposure, identify the same regimens. 
+
+5) If we have the information from HemOnc in csv files with regimens, cycle duration etc., majority of the treatments can be identified in the EHR data. Jeremy has provided this information, processing it and see how it can be incorporated in the Vocabulary tables. This needs to be tested with more examples of regimens.
+
+6) Next steps is to collaborate and consolidate the efforts around algorithms. This will be discussed further when the Developer workshop convenes in London on the 30th of March.
+
+
 ** Meeting Notes – Development Subgroup 2/5 **
 
 Michael and Robert will meet to discuss the ETL specific documentation. The layout of the ETL documentation needs to be re-arranged to split out the NAACCR ETL from EHR ETL. **Tatiana will provide content for the non-NAACCR ETL section.**
