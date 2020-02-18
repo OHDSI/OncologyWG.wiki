@@ -1,4 +1,4 @@
-**Development meeting notes 2/12 **
+**Meeting Notes 2/12 **
 
 Jim and team shared their improvements to the NAACCR ETL
 
@@ -23,7 +23,7 @@ Tatiana and Natalia walked us through the alternate way of identifying Oncology 
 6) Next steps is to collaborate and consolidate the efforts around algorithms. This will be discussed further when the Developer workshop convenes in London on the 30th of March.
 
 
-** Meeting Notes – Development Subgroup 2/5 **
+** Meeting Notes 2/5 **
 
 Michael and Robert will meet to discuss the ETL specific documentation. The layout of the ETL documentation needs to be re-arranged to split out the NAACCR ETL from EHR ETL. **Tatiana will provide content for the non-NAACCR ETL section.**
 
