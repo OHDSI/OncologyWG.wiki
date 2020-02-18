@@ -1,4 +1,4 @@
-** Meeting Notes 2/4.20 **
+** Meeting Notes 2/4 **
 
 1)	EU Oncology Workshop
 a.	First goal with the EU Oncology Workshop is to orient the participants towards an introduction of OHDSI. Benefits of a common data model and vocabulary. How can the CDM be leveraged in the Oncology space. 
