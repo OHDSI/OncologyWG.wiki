@@ -15,6 +15,8 @@
    - [NAACCR](NAACCR)
    - [HemOnc](HemOnc)
    - [_CAP_](CAP)
+   - [ClinVar](ClinVar)
+
 ### [ETL](ETL)
 - [Developer Guidelines](Developer-Guidelines)
 - [NAACCR ETL](NAACCR-ETL)
