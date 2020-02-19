@@ -71,6 +71,7 @@ This representation was also suggested in this Forum post: https://forums.ohdsi.
 When data represented by “numeric” concepts is stored in the Measurement table as described in the previous section, queries based on numeric values become possible against this data. 
 
 For example:
+
     SELECT * 
     FROM measurement
     WHERE measurement_concept_id = 4139794	-- Tumor size
