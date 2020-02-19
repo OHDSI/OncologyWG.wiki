@@ -24,7 +24,7 @@
  - [ClinVar](ClinVar)
 
 ### [ETL](ETL)
-[Developer Guidelines]()
+[Developer Guidelines](Developer-Guidelines)
   * [??]()
   * [Derivation of Episodes]()
     * [Chemotherapy Regimen]()
@@ -33,8 +33,8 @@
 
 [NAACCR ETL](NAACCR-ETL)
   * [Crosswalk]()
-  * [Walkthrough]()
+  * [Walkthrough](NAACCR-ETL#Walkthrough)
 
 ### [Analysis](Analysis)
 
-### [Data Quality]()
+### [Data Quality](Data-Quality)
