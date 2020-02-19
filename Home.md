@@ -37,7 +37,7 @@ subgroup|schedule|meeting details|meeting notes
 
 #### [CDM Extension ](CDM-Extension)
 
-*  [Installation](Installation)
+*  [Installation](CDM-Extension-Installation)
 
 *  [Data Model](CDM-Extension#Data-Model)
     * [Cancer Representation](CancerModelsRepresentation)
