@@ -34,11 +34,6 @@
 [NAACCR ETL](NAACCR-ETL)
   * [Crosswalk]()
   * [Walkthrough]()
-      * [Requirements]()
-      * [DDL]()
-      * [Data Preparation]()
-      * [SQL ETL]()
-      * [Unit Testing]()
 
 ### [Analysis](Analysis)
 
