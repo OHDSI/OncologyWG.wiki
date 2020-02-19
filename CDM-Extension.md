@@ -5,8 +5,7 @@
 
 ### Contents
 
-[Installation](Installation)
-  * [DDL]()
+[Installation](CDM-Extension-Installation)
 
 [Data Model](CDM-Extension#Data-Model)
   * [Cancer Representation](CancerModelsRepresentation)
