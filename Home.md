@@ -31,49 +31,8 @@ subgroup|schedule|meeting details|meeting notes
 // TODO: Description of what we've accomplished and plan to accomplish, specify what we are currently working on. (Another table here?)
 
 ***
+
 ## Contents
-
-#### [CDM Extension ](CDM-Extension)
-
-* [Representation of Cancer Models](CancerModelsRepresentation)
-
-*  [Data Model](CDM-Extension#Data-Model)
-    * [Concept_Numeric](Concept_Numeric)
-    * [Measurement](Measurement)
-    * [Episode](Episode)
-    * [Episode_Event](Episode_event)
- 
-*  [Vocabularies](Vocabularies)
-    * [ICD-O](ICD-O)
-        * [Pre-coordination](Pre-coordination)
-        * [Mapping to SNOMED](MappingSNOMED)
-    * [NAACCR](NAACCR)
-    * [HemOnc](HemOnc)
-    * [_CAP_](CAP)
-
-#### [ETL](ETL)
-*  [General ETL Guidelines](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:etl_best_practices)
-*  [ETL from tumor registries](ETLregistry)
-    * [Crosswalk between NAACCR and OMOP]()
-    * [SQL ETL]()
-        * [From NAACCR to NAACCR_data_points]()
-        * [From NAACCR_data_points to OMOP]()
-* [Fixed-width conversion]()
-* [Derivation of Episodes]()
-    * [Chemotherapy Regimen]()
-    * [Treatment Courses]()
-    * [Disease Episodes]()
-* [Testing]()
-    *  [Unit Testing](UnitTesting) 
-
-#### [Analysis]()
-*  [Survival from time of Diagnosis]()
-    * [By Cancer Type]()
-    * [By Metastatic vs. non-Metastatic Disease]()
-*  [Time from Diagnosis to Treatment]()
-*  ...
-
-## Contents - V2
 
 
 #### [CDM Extension ](CDM-Extension)
