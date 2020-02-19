@@ -1,10 +1,9 @@
 
-// Background, rationale, approach
-### Oncology Module Data Dictionary and DDL
-// TODO: intro
+### Oncology Module CDM Extension
+// TODO: intro, background
 
 
-## Contents
+### Contents
 
 [Installation](Installation)
   * [DDL]()
