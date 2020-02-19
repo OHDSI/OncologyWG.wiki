@@ -65,14 +65,9 @@ subgroup|schedule|meeting details|meeting notes
       * [Treatment Courses]()
       * [Disease Episodes]()
 
-*  [NAACCR ETL]()
+*  [NAACCR ETL](NAACCR-ETL)
     * [Crosswalk]()
-    * [Walkthrough]()
-        * [Requirements]()
-        * [DDL]()
-        * [Data Preparation]()
-        * [SQL ETL]()
-        * [Unit Testing]()
+    * [Walkthrough](NAACCR-ETL#Walkthrough)
 
 #### [Analysis]()
 #### [Data Quality]()
