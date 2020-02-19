@@ -32,7 +32,7 @@
     * [Disease Episodes]()
 
 [NAACCR ETL](NAACCR-ETL)
-  * [Crosswalk to OMOP](crosswalk)
+  * [Crosswalk to OMOP](naaccr-crosswalk)
   * [Walkthrough](NAACCR-ETL#Walkthrough)
 
 ### [Analysis](Analysis)
