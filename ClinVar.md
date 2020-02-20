@@ -1,0 +1,1 @@
+[Proposal for Genomic Vocabulary](https://github.com/OHDSI/OncologyWG/tree/master/documentation)
