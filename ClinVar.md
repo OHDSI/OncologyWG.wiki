@@ -1,1 +1,1 @@
-[Proposal for Genomic Vocabulary](https://github.com/OHDSI/OncologyWG/tree/master/documentation)
+[Proposal for Genomic Vocabulary](https://github.com/OHDSI/OncologyWG/tree/master/documentation/Proposal for Genomic vocabularies.pptx)
