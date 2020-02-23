@@ -1,3 +1,52 @@
+** Development WG meeting notes 2/19 **
+
+Peter from IKNL shared their ETL spec and went through their questions with the WG.
+(1)	Episode_Object_Concept_ID takes its value from the ‘Condition’ domain in case of the ‘Disease Episode’ and from the ‘Procedure/Treatment’ domain in case of ‘Treatment Episodes’. There is no such domain as ‘Procedure/Treatment’. It should either be ‘Procedure’ or ‘Regimen’. This needs to be fixed in the documentation.
+
+(2)	There is no ‘Episode of care’ domain -> This was a speculation. No one has tried to implement this yet. There is a ‘Episode of care’ concept_class. There is no use case yet.
+
+(3)	Started looking at Treatments, they are defined by our cancer registry so no standard vocabularies. Looking at translation to standard vocabularies. Ran into the following problems -> ECEP -> Chemo Therapy. In Athena this is a regimen. Single drugs in HemoOnc are monotheraphy drug regimens. If drugs are not found, then we could follow up with HemoOnc to include them. Anastasios -> We can help map regimens to HemoOnc regimes. Currently exploring the challenges with mappings of Regimens.
+
+(4)	Converting NKR to OHDSI but its part of a bigger project to make NKR FAIR. Per FAIR principles require globally recognized identifiers. But in OHDSI IDs in a table are always integers. Not sure how that would work with globally recognized identifiers. FAIR applies to meta-data (master patient index) its hard to create OMOP is only 1 data representation, its hard to have the same unique ID in OMOP and HER. Create a Master patient index that would would sever to map all systems into this patient master index. -> Non issue
+
+(5)	Gender concepts -> IKNL has gender ‘hermafrodiet’ but OMOP has only male and female. Is there a specific reason why there is no ‘Other’? If there is a use case, then this can be added. Peter to submit an issue in the CDM repo to request this.
+
+(6)	Race and Ethnicity entries are mandatory and IKNL does have this information. The guidance is that this can be ignored and set a 0 value.
+
+(7)	Episode_start_dateitme -> For diagnosis this would be the data of incidence. Per Michael, for disease first occurrence, it’s the time the diagnosis was established to begin. There is confident that the disease actually began. In the US, Tumor registrars do a good job at identifying first occurrence. The abstractors decide what the initial diagnosis date is. It’s not a precise date and is left to interpretation. At IKLN, there are list of rules to identify incidence dates. These rules can be used to populate the date. For disease first occurrence there is no end date. OHDSI has not formalized this yet. Was more targeted at treatment. For disease its more imp to concentrate on the start date. Discuss disease end date further.
+
+(8)	Episode type concept id -> IKNL takes data from EHR, they would chose episode derived from registry. All registry is derived from EHR data. The idea is what was the most immediate source of the episode.
+
+(9)	Adding treatments, treatments are child of a diagnosis episode. Because treatment is a result of a diagnosis, it has to be able to calculate time to treatment type of use cases
+
+(10)	 For the Measurement (TNM values), issue here is that measurement data time is a required field but don’t have that and link to diagnosis are measurements. For measurements, IKNL has the incidence dates only. For naaccr, we are taking for the tumor characteristics the actual diagnosis date. Measurement date cannot be 0. 0 is only for Concept_ID fields. If you don’t know the date it becomes an Observation record. In this case, you can put the date of observation. If a date is unknown it is considered more of a history. This needs to be discussed further to come up with a convention. If you don’t know the date it becomes a history. The observation date time is time of actual assessment date. Today you know the history so that becomes the observation date. We don’t have vocab support to map from measurement staging TNM concept to a history of staging TNM concept. Take this guidance as an experimental work-in-progress.
+
+(11)	 All treatments are treatment regimens. No treatment cycle is known. Treatments start is first date of treatment. Episode end date is not nullable. So it can be left as null.
+
+(12)	 In the Procedure table, there is a procedure_type, modifier concept_id, you can have a procedure and a modifier to the procedure. This can also be 0 if there is no modifier to the procedure. The modifier concept id is required is strange and it shouldn’t. This can be discussed further and bring it up as to why it’s required.
+
+(13)	 In morphology there is an option unknown; What would we do with this. This is an existing vocabulary issue. In NAACCR there is sometimes people only have an anatomical location. Eg) Brian cancer but not what type. We have created a combination of anatomic site and unknown so it can be mapped into. Dima has created all combination of unknown for morphology. Need to add it to the ETL documentation. Need to implement this in the NAACCR ETL.
+
+(14)	For data standardization; Drug regimens maps to HemOnc; Non drug maps (radiation therapy and surgery) map to NAACCR or SNOMED. If we don’t do it similar (US and EU), then research/studies will be difficult. The goal is radiation therapy would be mapped it to the same concept that would get mapped by US tumor registry data so research can be uniform. We don’t know how much coverage NAACCR provides. We are going to map NAACCR to standard, would be more maintenance if EU mapped it to something else to map it to NAACCR. 
+
+Odysseus unit testing questions:
+
+(1)	Gap between the existing unit test produced by thw WG and initial QA/Data Quality testing. The existing unit test framework adds dummy data to the NAACCR data points, runs the ETL to create the CDM tables and executes to make sure records are created in the CDM tables.
+
+(2)	The other things that Odysseus will need -> Need to do an assessment of the source data to access the completeness of OMOP. First things is test of completeness. We have so many variables with so many values, checks what’s in the source and what’s in the target. Because a lot of this is automated and there is a direct mapping between source and target values, we could come up with data quality tests. There is also a post ETL scripts does this test to compare the source and target to make sure every variable is mapped. Is everything in the NACCRR data point table has it landed somewhere in the CDM. 
+
+(3)	There are some potential problems with how vocab was ingested. This could impact how the data is converted. This is a global issue. We had some small examples, based on collapsing schemas where things would get lost. This was a small impact based on Tufts and NU. Once Odysseus is finished with NAACCR they could run this post script to make sure there is no loss of data. The script is available in the Git repo. Michael will send the link to Odysseus.
+
+(4)	Data Quality Dashboard needs to be implemented fully for Oncology.
+
+(5)	Next level of testing for Odysseus would be to run the analytical package.
+
+(6)	Jim asked about the technical specification of the NAACCR ETL which is in progress. Rimma and Asieh are working on the crosswalk between NAACCR and OMOP and should be ready this week. Rimma and Jim will re-group to walk through the crosswalk to make sure everything is mapped correctly.
+
+
+
+
+
 **Meeting Notes 2/12 **
 
 Jim and team shared their improvements to the NAACCR ETL
