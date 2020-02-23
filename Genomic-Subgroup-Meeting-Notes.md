@@ -1,3 +1,18 @@
+** Genomic WG meeting notes 2/18 **
+
+Denys shared the vocabulary mapping documentation from HGNC and ClinVar to the OMOP standardized vocabulary
+1)	The documentation on the vocabulary approach can be found in the link https://github.com/OHDSI/OncologyWG/wiki/ClinVar
+2)	From the HGNC source field 
+a.	‘location’ (cytogenic location of gene) gets mapped to the Concept_class_id fieldin the Concept table. 
+b.	‘alias_symbol’ field from source are mapped to concept_synonym_name fields in the ‘Concept_synonym’ table. So, if there are multiple alias names then we can create multiple entries in the ‘Concept_synonym’ table. This will allow for researchers to search based on their needs -> Denys will submit a forum post to solicit guidance on whether to map all the synonyms. Denys will check if Athena shows the multiple synonyms.
+3)	From the ClinVar source fields
+a.	For all fields marked in Blue in the proposal (above link), we can figure out how to map them to OMOP standard vocabulary if it is needed by the Model.
+b.	If the Blue fields are not needed, then there are examples where all other information (including ‘allelid’) is identical with the exception of the fields marked on Blue and the variable can be collapsed into 1 standard concept.
+c.	If the Blue fields are needed, then we could still collapse the variable into 1 standard concept and record the information related to Genome Reference in the concept_relationship tables or in other tables separate from the vocabulary tables -> The modeling question here is these are the same variants with 2 diff genome reference so we really want 2 separate concepts or should we collapse them into one and store the reference somewhere. Do we have a use case that will help us with a solution? Asieh pointed out that the higher built (‘assembly’ -> GRCh38) might have more information in addition to the older build. Denys will try to model this in the next meeting to see how we can keep it in the vocabulary without any additional tables.
+4)	Denys presented the logic behind creating a readable and searchable Concept Name as a combination of the Gene, Coding DNA Sequence and Protein Sequence. Including the Protein Sequence is important because it can link to different Genes and the Protein Sequence and Gene combination is unique. Denys will take a deeper look to refine the Concept Name and make it more usable/readable/searchable. 
+5)	Per Asieh’ s suggestion (slide # 19 -> Genomic proposal document), a relationship needs to be established between the Clinical Significance and the Site (Location). 
+
+
 **Genomic WG Meeting Minutes 2/11**
 
 1) Denys raised the question about classification of variants like Pathogenic, Likely pathogenic, Uncertain significance, Likely benign, Benign. 
