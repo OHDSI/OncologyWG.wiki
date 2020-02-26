@@ -1,3 +1,27 @@
+** Meeting Notes - 2/20/2020 **
+
+SNOMED Meeting in April 
+
+(1)	Issues related to mappings and extensions of SNOMED based on gaps Rimma has found in the coverage of cancer diagnosis during the mapping of ICDO to SNOMED.
+
+(2)	Christian has requested a meeting in April to discuss further.
+
+
+SNOMED Issues [#240](https://github.com/OHDSI/OncologyWG/issues/240)
+
+(1)	Rimma discovered some additional issues with ICDO and duplicate concepts. This is of high importance given this is foundation diagnostic vocabulary and we are mapping data to it. (https://github.com/OHDSI/OncologyWG/issues/240). There are 500 unique names that have duplicates. Some of them are deprecated concepts. Some of them are cancer’s with different behaviors but they are still reflected with same type of cancer. Even if their naming does not have differentiation, we must have differentiation in our vocabulary.
+
+(2)	Need to check in real data if the 3-character codes are present. NU tumor registry does not use 3 character ICDO sites. If they show up in real data, then we should know how to represent them and understand the nature of the deprecation.
+
+(3)	Dima and Eudard will investigate each concept separately and make decisions on how to handle the duplicates.
+
+
+(4)	Either build mappings (map to) from old/deprecated to new codes. Another approach suggested is creating SNOMED extension for these depreciated ICDO codes. ICDO maps to SNOMED extension. 
+
+(5)	Rimma’s suggestion -> Identify the duplicates, if they are describing class then we move to classes. If there are changes in behavior or change to completely new concept, then we should deprecate the old and map the new. For deleted ones, we can deprecate them. 
+
+
+
 ** Meeting Notes - 1/23/2020 **
 
 1) Finalize AJCC agenda 
