@@ -1,3 +1,72 @@
+** Genomic WG meeting notes 2/25 **
+
+1)	Discussed the recommendation proposed by Chan, Michael and Christian. Here are some key points:
+
+a.	The problem with using ClinVar is that it’s mostly germline with very little somatic mutation information. 
+
+b.	We could use ClinVar somatic and others which specialize on Cancer. Importing a bunch of these knowledgebases and creating anonymous variants based on the HSGV notations
+
+c.	Adopt ClinVar, Ciciv, Cosmic etc. and create a union of all HGVSs, like VICC does. Or steal it from them. Let’s see what that looks like
+
+d.	VICC is already creating a summarized solution so we’ll steal it from them. Based on our assessment of VICC we can decide if we need to build the union ourselves or steal it from somewhere else? 
+
+e.	Meeting with VICC on the 12th of March. We need from them a machine readable version of their specification, an aggregation of these variant definitions from other DBs, staple identifier, links to HGVS notations.
+
+f.	NU has an effort to map genomic data to HL7 (Luke Rothmen). Maybe something similar between FIHR and OMOP. They are working with GA4GH. Could be an opportunity to collaborate. Michael will try to connect with Luke for more information.
+
+g.	Next Steps:
+
+      i.	understand these various Civic, Cosmic etc
+
+      ii.	Figure out how reliable is the interoperability of the HGVS notations. 
+
+      iii.	Figure out how our representation is going to be based on the use cases.
+
+      iv.	Meet with VICC
+
+
+
+
+2)	Some of the use cases to explore
+
+    a.	Give me all patients with aberration in a pathway. Essentially comes down to listing genes in the pathway. Uniquely identify the aberration. 
+    
+    b.	Give me all patients with aberrations that has been observed in XYZ cancer.
+    
+    c.	Asieh has some use cases that are geared towards outcome and predictive markers.
+    
+    d.	The goal is to identify uniquely an aberration unambiguously so that if a patient has the aberration, we can find these patients. What are these aberrations in the vocabulary? What are the ones that will show in the cancer data? Which DB has these?
+
+
+3)	Genomic-OMOP CDM
+
+    a.	Seojeong walked us through the Minimized Genomic-CDM model. The existing model has 3 tables -> Genomic_Test, Target_Gene, Genomic (Combination of 2 tables Variant_Occurrence, Variant_Annotation that were previously created)
+
+    b.	These genomic tables are connected to other tables of omop-cdm for storing clinical information.
+
+    c.	Columns ‘gene1’ and ‘gene2’ will be replaced by ‘Gene1_Concept_ID’ and ‘Gene2_Concept_ID’
+
+    d.	The model will be impacted/altered based on how the Vocabulary is modeled. 
+
+    e.	In keeping with the fundamentals of database normalization, tables will only have data that is relevant to the primary key everything else goes to the reference tables. 
+   
+    f.	One of the ideas discussed is to keep HGVS nomenclature in the model. If there is no standard vocab for local variants, then we keep it with Concept ID 0. 
+
+    g.	Negative variants have been accounted for in the model. Both the presence and absence of the variant needs to be recorded. Value_as_Concept_ID will be “yes’ or ‘No’.
+
+    h.	Some important questions to investigate:
+
+       i.	The idea of using the existing Measurement table as an alternative to using the Minimized Genomic CDM needs to be explored if everything else is in the vocabulary.
+
+       ii.	Do we think the vocab can take every variant and every possible gene combination?
+
+       iii.	Copy_Number_Variation may be tricky to store in Measurement. Copy_Number_Variation is not unique for a patient and is an attribute of the variant. 
+   
+       iv.	The idea behind the Genomic Vocabulary is to create a very rich ontology with all the attributes which should be relationships. There are some variants existing in LOINC code. LOINC codes can have negative results and aberration. 
+
+       v.	Should we use fact_relationship for the relationships between attributes.  If its designated gene variant to procedure/specimen relationship type can we estimate if it’s many to many.
+
+
 ** Genomic WG meeting notes 2/18 **
 
 Denys shared the vocabulary mapping documentation from HGNC and ClinVar to the OMOP standardized vocabulary
