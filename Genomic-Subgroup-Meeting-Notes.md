@@ -56,15 +56,15 @@ g.	Next Steps:
 
     h.	Some important questions to investigate:
 
-       i.	The idea of using the existing Measurement table as an alternative to using the Minimized Genomic CDM needs to be explored if everything else is in the vocabulary.
+           i.	The idea of using the existing Measurement table as an alternative to using the Minimized Genomic CDM needs to be explored if everything else is in the vocabulary.
 
-       ii.	Do we think the vocab can take every variant and every possible gene combination?
+           ii.	Do we think the vocab can take every variant and every possible gene combination?
 
-       iii.	Copy_Number_Variation may be tricky to store in Measurement. Copy_Number_Variation is not unique for a patient and is an attribute of the variant. 
+           iii.	Copy_Number_Variation may be tricky to store in Measurement. Copy_Number_Variation is not unique for a patient and is an attribute of the variant. 
    
-       iv.	The idea behind the Genomic Vocabulary is to create a very rich ontology with all the attributes which should be relationships. There are some variants existing in LOINC code. LOINC codes can have negative results and aberration. 
+           iv.	The idea behind the Genomic Vocabulary is to create a very rich ontology with all the attributes which should be relationships. There are some variants existing in LOINC code. LOINC codes can have negative results and aberration. 
 
-       v.	Should we use fact_relationship for the relationships between attributes.  If its designated gene variant to procedure/specimen relationship type can we estimate if it’s many to many.
+           v.	Should we use fact_relationship for the relationships between attributes.  If its designated gene variant to procedure/specimen relationship type can we estimate if it’s many to many.
 
 
 ** Genomic WG meeting notes 2/18 **
