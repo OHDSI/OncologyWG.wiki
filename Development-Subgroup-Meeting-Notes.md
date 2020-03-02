@@ -1,3 +1,35 @@
+** Development Meeting 2/26 **
+
+1)	IKNL questions 
+
+     a.	Adding modifiers/measurements -> TNM stage; In the CDM proposal, Modifiers are linked to Procedure_Occurrence, Condition_Occurrence and Episode_Events. Michael clarified that it should be Episodes and not Episode_Events.
+     
+     b.	How should TNM staging information be added? NAACCR ETL creates a Condition_Occurence entry and for all tumor modifiers from the NAACCR data like TNM or grading it will create Modifiers that will point to the Condition_Occurence. The NAACCR ETL also creates duplicate set of all those Diagnosis in the Episode table and duplicate set of entries in Measurement table that point to Episode. This will allow for analysis at Episode level as well as the Condition_Occurence. The NAACCR ETL creates Condition_Occurence, creates Modifiers in the Measurement that point to Condition_Occurence, creates an entry in Episodes that’s equal to Condition_Occurence, copies all Measurements and points to Episodes for Condition_Occurence.
+
+2)	Analytical package
+ 
+     a.	Michael ran the analytical package on NU data. For the 2 plots (1) Time to Survival from Diagnosis (2) Time to First Treatment, #1 is creating a plot, #2 creates an empty page. These results are like what Robert observed. Michael and Robert will work with Meera as it seems to be a problem with the code. 
+
+     b.	Once Ray is done ETLing the Columbia data, they will run the package. MSK conversion will be done by end of Feb and plans to run the analysis by mid of March.
+
+3)	Drug Regimen Algorithm
+
+     a.	The algorithm creates the following cohort (1) Patients with Bladder Cancer (2) Bladder Cancer with metastasis (SNOMED code that are translated from ICD10, ICD9 codes) to Liver and (3) Bladder Cancer with metastasis to any site. It populates comorbidities, identifies regimens, does analysis on oncology regime, analysis on lines of treatment, identifies which kinds of regimens were in first line. Anastasios is going to prepare a report by end of this week.
+
+     b.	Columbia (Thomas) and Tufts (Robert) have run the algorithm and populated Regimens. Both sites have executed the Bladder Cancer study and are troubleshooting issues.
+
+     c.	Anastasios has worked to make the algorithm database agnostic (SQLServer). Anastasios is going to upload latest SQLserver to github along with populated results.
+
+     d.	Chan and Hoykun (Korea) have also created a drug regimen alrogithm which was presented in the OHDSI Community meeting on 2/25. They have invited participants to run the algorithm. Package intakes Diagnosis and Regimens. Cancer types is parameterized and is taken as an input to run the package. The algorithm has been run on sample for breast, colorectal and lung cancer. Package contents are on the github page. Hoykun will present the package in the next Development Subgroup meeting.
+
+     e.	The plan is to merge the algorithms together in a package -> Users can select the algorithm they want to run. There is also a plan to create a framework that allows to add Oncology identifier and test it.
+
+     f.	Anastasios’s algorithm takes the End dates of the Drug_Exposure. If Drug Exposure End Date is populated, then it considers it. Hoykun’s algorithm also uses the Drug_Exposure table and uses Start and End date to extract regimen records. Episode_Start is from Drug_Exposure_Start and Episode End is from Drug_Exposure_End date. Algorithm assumes all data has end date. Hoykun will explore how to handle when Drug_Exposure_End date is not present.
+
+
+
+
+
 ** Development WG meeting notes 2/19 **
 
 Peter from IKNL shared their ETL spec and went through their questions with the WG.
