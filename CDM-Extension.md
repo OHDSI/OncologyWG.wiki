@@ -14,11 +14,9 @@
   * [EPISODE](Episode)
   * [EPISODE_EVENT](Episode_event)
  
-[Vocabularies](Vocabularies)
-  * [ICD-O](ICD-O)
-      * [Pre-coordination](Pre-coordination)
-      * [Mapping to SNOMED](MappingSNOMED)
-  * [NAACCR](NAACCR)
-  * [HemOnc](HemOnc)
+Vocabularies
+  * [ICD-O](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:icdo3)
+  * [NAACCR](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR)
+  * [HemOnc](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:HemOnc)
   * [_CAP_](CAP)
 
