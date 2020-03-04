@@ -47,9 +47,7 @@ subgroup|schedule|meeting details|meeting notes
     * [EPISODE_EVENT](Episode_event)
  
 *  [Vocabularies](Vocabularies)
-    * [ICD-O](ICD-O)
-        * [Pre-coordination](Pre-coordination)
-        * [Mapping to SNOMED](MappingSNOMED)
+    * [ICD-O](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:icdo3)
     * [NAACCR](NAACCR)
     * [HemOnc](HemOnc)
     * [_CAP_](CAP)
