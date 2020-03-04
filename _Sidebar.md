@@ -16,7 +16,7 @@
 
 [Vocabularies](Vocabularies)
  - [ICD-O](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:icdo3)
- - [NAACCR](NAACCR)
+ - [NAACCR](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR)
  - [HemOnc](HemOnc)
  - [_CAP_](CAP)
  - [ClinVar](ClinVar)
