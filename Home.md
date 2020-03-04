@@ -49,7 +49,7 @@ subgroup|schedule|meeting details|meeting notes
 *  [Vocabularies](Vocabularies)
     * [ICD-O](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:icdo3)
     * [NAACCR](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR)
-    * [HemOnc](HemOnc)
+    * [HemOnc](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:HemOnc)
     * [_CAP_](CAP)
 
 
