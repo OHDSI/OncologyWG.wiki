@@ -1,3 +1,27 @@
+** Meeting Notes - 2/27/2020 ** 
+
+1)	Data standardization project 
+
+->Execution and plan for data quality checks 
+Need to establish quality measures related to consistency of relationships; Absence of dup names etc.
+
+->To address the quality issues in the short term, Rimma will post HemOnc issues on Github; Mik will review all issues that have been reported by Rimma, work with Rimma to prioritize and propose a plan to fix them.
+
+->In the long term, Mik, Dima and CR will discuss a systemic approach and establish the rules and execute them on a regular basis. Every release of the vocabulary will need to have QA, documentation. 
+
+2)	ICDO and Nebraska 
+
+-> Eduardo shared the proposal around current states and what pathways (2 pathways; 2nd pathway has SNOMED extensions; Easier to maintain) we could take to improve them.
+Get C-Keys from CAP directly. C-Keys map to SNOMED and ICDO. Nebraska mapped it directly and not using C-Keys. Nebraska is also going to work with CAP to release C-Keys to us. 
+
+->Is there a diff between ICDO mapping between what Nebraska does and what SNOMED does? CAP has ICDO -> SNOMED mapping. Lexicon maps site histology to SNOMED. We don’t know if they are reusing the mappings that CAP is releasing. 
+
+->Need to verify with Nebraska Lexicon whether they are validating CAP’s mapping? Mik will follow-up with Scott if they have been correcting any existing SNOMED-> ICDO mappings. Do they correct attributes?
+
+->Meeting with SNOMED on the 2nd of April-> Discuss our problems/issues with their content team and figure out how they can help us. We want to know from them if they can take on SNOMED extension and add it to SNOMED. Essentially, we are looking for answers to questions like -> How do you do it? how can you scale it up? how can we help?
+
+
+
 ** Meeting Notes - 2/20/2020 **
 
 SNOMED Meeting in April 
