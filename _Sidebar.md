@@ -7,7 +7,7 @@
 
 [Installation](CDM-Extension-Installation)
 
-[Data Model](CDM-Extension#Data-Model)
+Data Model
   * [Cancer Representation](CancerModelsRepresentation)
   * [CONCEPT_NUMERIC](Concept_Numeric)
   * [MEASUREMENT](Measurement)
