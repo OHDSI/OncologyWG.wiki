@@ -5,7 +5,7 @@
 * **Diagnostic schema**, a group of cancer diagnoses with similar diagnostic features
 * **Diagnostic modifiers**, a set of diagnostic features that define a group of cancer diagnoses. These include stage, grade, laterality, genomic biomarkers, and other attributes. 
 
-![CancerRepresenation](https://user-images.githubusercontent.com/57408355/73710420-e7d7a500-46d1-11ea-90a1-39c7ea26632d.png)
+![CancerRepresenation](https://user-images.githubusercontent.com/57408355/76053847-9c1c5380-5f3c-11ea-8ac2-4efbcc4ee66e.png)
 
 //Links to various schemas and their attributes and diagnoses 
 
@@ -16,9 +16,10 @@
 * **Cancer diagnosis** is stored in the Condition_Occurrence table
 * **Diagnostic modifiers** are stored in the Measurement table. They are explicitly linked to the cancer diagnosis record in the Condition_Occurrence via modifier_of_event_id and modifier_of_field_concept_id fields: modifier_of_event_id contains value of the respective condition_occurrence_id. Modifier_of_field_concept_id contains concept for the condition_occurrence_id field (1147127).
 
-![CancerDxRepresentation](https://user-images.githubusercontent.com/57408355/73713638-1e1a2200-46dc-11ea-90c6-d8441b2e438b.png)
+![CancerDxRepresentation](https://user-images.githubusercontent.com/57408355/76053733-2912dd00-5f3c-11ea-9ae5-0e3d95aef79d.png)
 
-![CancerDxOMOPexample](https://user-images.githubusercontent.com/57408355/73713575-ee6b1a00-46db-11ea-9fb6-6e078f5a46fc.png)
+![CancerDxOMOPexample](https://user-images.githubusercontent.com/57408355/76053666-f8cb3e80-5f3b-11ea-895a-f4375686b43f.png)
+
 
 ETL instructions are available here: [Oncology ETL](https://github.com/OHDSI/OncologyWG/wiki/ETL)
 
@@ -30,7 +31,7 @@ ETL instructions are available here: [Oncology ETL](https://github.com/OHDSI/Onc
 ### **Representation of Disease and Treatment Episodes**
 Clinically and analytically relevant representation of cancer diagnoses, treatments, and outcomes requires data abstraction. Examples include first disease occurrence, remission, progression, stable disease, treatment course, treatment cycle, treatment regimen.
 
-![CancerRepresentation](https://user-images.githubusercontent.com/57408355/73710987-78fb4b80-46d3-11ea-843e-a442b5dac009.png)
+![CancerRepresentation](https://user-images.githubusercontent.com/57408355/76054020-354b6a00-5f3d-11ea-8107-ec3ce45370f0.png)
 
 * **Disease and treatment episodes** are represented in the Episode table described below:
 
@@ -52,14 +53,14 @@ episode_source_concept_id|No|integer|A foreign key to a Episode Concept that ref
 ***
 //Detailed explanation of concepts, parent episode, episode number.
 
-Example of disease and treatment episodes in the ![Episode table](fixit4)
+![trtEpisode](https://user-images.githubusercontent.com/57408355/76054102-82c7d700-5f3d-11ea-988b-82fec7919989.png)
 
 * **Episode modifiers**
 Episode modifiers are very similar to condition and procedure modifiers. For example, ‘First disease occurrence’ of ‘Carcinoma of breast’ will have stage, grade, and other attributes of the ‘Carcinoma of breast’. However, these will be clean modifiers.
  
 * **Connection between episodes and lower level events** (e.g. conditions, procedures, drugs) are represented in the linking Episode_Event table. In this table: event_id contains value of the respective lower level event (e.g. condition_occurrence_id) and ;episode_event_field_concept_id field contains concept for the corresponding field (e.g. concept ID 1147127 for ‘condition_occurrence_id field’).
 
-![EpisodeLowerlever](https://user-images.githubusercontent.com/57408355/73711017-8fa1a280-46d3-11ea-93db-273da6b56e6f.png)
+![EpisodeLowerlever](https://user-images.githubusercontent.com/57408355/76054164-c0c4fb00-5f3d-11ea-9a36-b873ed92cb94.png)
 
 * **Episode derivation** may be accomplished by
   * Direct extraction from the source data (e.g. first disease occurrence extracted from Tumor Registry)  
