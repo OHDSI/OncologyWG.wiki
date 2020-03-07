@@ -20,7 +20,7 @@ Vocabularies
  - [HemOnc](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:HemOnc)
  - [_CAP_](CAP)
  - [ClinVar](ClinVar)
- - [Nebraska Lexicon](Nebraska Lexicon)
+ - [Nebraska Lexicon](https://github.com/OHDSI/OncologyWG/wiki/Nebraska-Lexicon)
 
 ### [ETL](ETL)
 [Developer Guidelines](Developer-Guidelines)
