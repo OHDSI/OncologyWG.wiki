@@ -4,7 +4,7 @@ Nebraska Lexicon is oncology-focused [SNOMED CT edition](https://confluence.ihts
 
 Nebraska Lexicon contains both new concepts that are absent from SNOMED CT International Edition and extended logical definition for already existing concepts through application of detailed attributes.
 
-# Implementation Pathway 1
+## Implementation Pathway 1
 
 All Nebraska Lexicon concepts are added to Standardized vocabularies, regardless of if they have active SNOMED counterparts or not. Concepts that share codes with SNOMED concepts are made non-standard and are mapped to their SNOMED counterparts. Concepts that are specific to Nebraska Lexicon are kept standard.
 
@@ -19,7 +19,7 @@ All Nebraska Lexicon concepts have attribute definition assigned to them in conc
 * Full duplication of most SNOMED codes
 * Standard concepts are split between different Vocabularies in OMOP CDM.
 
-# Implementation Pathway 2
+## Implementation Pathway 2
 SNOMED Vocabulary in OMOP CDM is already formed from SNOMED International, US and UK editions. It is possible to use Nebraska Lexicon release files to implement them as yet another source for SNOMED vocabulary.
 
 ### Pros:
