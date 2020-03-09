@@ -1,3 +1,49 @@
+** Genomic WG Meeting Notes – 3/3/2020 **
+
+VICC meeting is on Thur 3/12. Plan is for Christian, Cong and Michael to attend the meeting, introduce OHDSI and begin the conversation around the Genomic database and linkages.
+
+Denys walked us through ClinVar, Civic and HGVS representation on the Vocabulary. Link to the document can be found under
+
+https://github.com/OHDSI/OncologyWG/blob/master/documentation/Proposal%20for%20Genomic%20vocabularies-1.pptx
+
+Some key discussion points are as below:
+
+For readable Concept Name 
+-> We can use Civic but it will not be full Concept Name. Civic contains Genomic locations like ClinVar. 
+-> To link between Civic and ClinVar, fields like hgvs_expression can be used.
+
+To-do -> Deltas between Civic and Clinvar. 
+Civic contains information about translocation. Table Gene1 and then another table has Gene2. ClinVar contains somatic and germline mutations. Mostly germlines are in ClinVar. There are around 1000 variants only that can be linked using the HGVS expression linkage. But Civic contains functional type of variants and ClinVar contains structural type of variants. We can link Civic functional type and ClinVar structural type. The short name is not present in ClinVar.
+
+Denys has only looked at the Substitution part, don’t know how it will be for addition, insertion etc. 
+CR -> For the substitutions, are there Civics which are not in ClinVar, is that a problem of the notation or ClinVar? Denys -> It is a problem that Civic did not give whole information of location or good HGVS exp. It does that only for a small bunch of concepts. Other variants have empty fields for HGVS expression.
+
+To-do -> (1) Get the other databases (OncoKB etc) in the Concept table. Denys to check links provided by Asieh and work with CR to obtain licenses where needed. (2) Check out the links using HGVS expressions and see whether the links are reliable and robust. For Substitutions, we know they are linked directly from Civic to ClinVar, take that link and see whether we can create the same link using the HGVS expression. If we decide to create a standard using the linkages, we want to make sure the HGVS exp can be relied on. Take the links and see where you cannot reproduce them. 
+
+If ClinVar becomes the standard the problem with it is, its weak on somatic and hence on Oncology variations. The alternate to using ClinVar is taking a whole lot of database inputs and create standards based on a generic desc of a variant. We want to know the notation is robust enough. In order to test that, take a set of these links and check if we can reproduce that based on the HGVS expression.
+
+To-do -> Can we create a list of all these explorations that Denys is working on, so we know what needs to be done and the labor can be divvied up?
+
+Seojoung walked us through the Measurement table for storing Genomic data. Key points captured as below:
+
+1) For the columns ‘Measurement_Concept_ID’ and ‘Measurement_Source_value’, there are 2 concepts for sequencing. For targeted genomic sequence, additional information is added to the name. Domain is procedure which is probably wrong. We need more concepts for Measurement domain.
+
+2) For measurement_type_concept_id column, we can use concept_id which can be lab_results which is most appropriate for expressing genomic sequencing data. 
+
+3) For storing variants with SNP, fusion and CNV, we can use the 3 columns ‘value_as_number’, ‘value_as_concept_id’ and ‘value_source_value’.
+
+4) If variant type is fusion, 2 gene names will appear in the value_source_value. If variant is CNV, we use the ‘value_as_number’ column to express how many times the variant is copied. We can represent the variants if we have the variant concept_id. 
+
+5) Chan raised a concern about using the Measurement table related to loss of information related to the quality of the sequence. Information that may be important for registrars. Chan’s preference is a dedicated genomic CDM. Cong suggested that the quality is the responsibility of the institution that is ETLing their source data and not that of the model.
+
+To-do -> Put variants in the Measurement_Concept_ID, use Measurement_Type_Concept_ID to distinguish them. Use Value_As_Number to indicate absence or presence.
+
+6) Rimma raised the requirements to establish linkages between condition and mutation and tissue and mutation. Are we planning to do any explicit linkages between tumor or is it just going to be build in the definition of the concept? The original model has reference to procedure, specimen etc. If we wanted to track, we could keep those references. Relevant information -> what specimen it came from, is the linkages between specimens, state of disease, methodology used to derive the mutation and the mutation itself. This is important for specific types of use cases like people who have colon cancer, specific variants derived from tumor from a particular pathology, particular location etc. Plan is to add this requirement to the backlog
+
+Backlog -> Group decided for the first phase to develop the vocab for variants then we can extend to sequencing pipeline, relations between specimen’s information etc. The most urgent problem is to standardize the representation of what gets measured. 
+
+
+
 ** Genomic WG meeting notes 2/25 **
 
 1)	Discussed the recommendation proposed by Chan, Michael and Christian. Here are some key points:
