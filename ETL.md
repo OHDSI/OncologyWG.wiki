@@ -2,8 +2,7 @@
 
 
 [Developer Guidelines]()
-   * [??]()
-   * [Derivation of Episodes]()
+     * [Derivation of Episodes]()
      * [Chemotherapy Regimen]()
      * [Treatment Courses]()
      * [Disease Episodes]()
