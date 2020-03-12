@@ -25,7 +25,7 @@ Vocabularies
 ### [ETL](ETL)
 [Developer Guidelines](Developer-Guidelines)
    * [Derivation of Episodes]()
-      * [Chemotherapy Regimen]()
+      * [Chemotherapy Regimen](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Clinical%20Characterization%20of%20Cancer%20Treatment%20Using%20OMOP.pptx)
       * [Treatment Courses]()
       * [Disease Episodes]()
 
