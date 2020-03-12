@@ -24,11 +24,10 @@ Vocabularies
 
 ### [ETL](ETL)
 [Developer Guidelines](Developer-Guidelines)
-  * [??]()
-  * [Derivation of Episodes]()
-    * [Chemotherapy Regimen]()
-    * [Treatment Courses]()
-    * [Disease Episodes]()
+   * [Derivation of Episodes]()
+   * [Chemotherapy Regimen]()
+   * [Treatment Courses]()
+   * [Disease Episodes]()
 
 [NAACCR ETL](NAACCR-ETL)
   * [Crosswalk to OMOP](naaccr-crosswalk)
