@@ -1,1 +1,1 @@
-chemotherapy regimen algorithm
+[Chemotherapy Regimen Algorithm](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Clinical%20Characterization%20of%20Cancer%20Treatment%20Using%20OMOP.pptx)
