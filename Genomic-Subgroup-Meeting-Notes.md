@@ -1,3 +1,33 @@
+** Genomic WG Meeting – 3/10/2020 **
+
+1) Scott Campbell -> SNOMED CT author gave us a detailed overview of their approach using HGVS and SNOMED to represent Genomic data. 
+
+2) Scott in conjunction with CHC has created SNOMED CT observable entity concepts for Gene Sequence ID/Nucleotide Sequence ID for only the genes that are in the 50 gene target panel used in Nebraska. Results are in an HL7 method. This work is in production in their environment.
+
+3) With regards to how they created the SNOMED CT observable entity -> they are measuring a property of a Nucleotide Sequence that exists in a named Gene, they call out the gene, the Gene is either located in a malignant tissue or a normal tissue. This is how they support detecting difference between Somatic and Germline Mutation. The fully specified name is the name identified by Hugo, they maintain a simple map between the Gene Concept ID and HGNC identifier.
+
+4) The intention is it would be a hand off between a clinical term and the world of genomic maintained by HUGO etc. Simple map between a Gene and its Reference id in these commonly used Gene databases. Intent was to make a complex set of data ingestible by the EHR, it makes the Gene Sequence report msg no diff from a lab result message. 
+
+5) They have SNOMED CT mapped to named Genes and this info is repeated in the HGVS syntax and the reason for doing this is -> managing display and query times -> Genes they have created SNOMED CT Concepts for these Genes they know have clinical reference called out and representation in cancer protocols. While the more experimental concepts (Foundation Medicine etc) they can manage but preferred not to create SNOMED CT concept for those, so they use more general SNOMED concepts and let the HGVS carry the Gene name itself.
+
+6) In terms of SNOMED it’s not a big deal to add concepts. They have created SNOMED concepts for about 1000 genes (clinical specificity). The largest panel that foundation med offers. How useful and manageable would this be is still being discussed. What would the clinical utility of this would be? Many of these foundation med genes are for research purpose only. FDA has not given foundation medicine any ability/clearance to use for clinical purposes.
+
+7) To summarize, they created SNOMED CT concepts for the genes and not for the variants. They store the variants as nominal exp using HGVS syntax. There are a lot of variation in how the same variant gets expressed in HGVS, how do we make it computable and easy to identify across datasets? -> Scott identified this as one of the weakness. This is the direction in which folks are moving international. CAP and AMP have favored, Netherlands is doing that as well.  
+
+8) Mike asked how does it get from variant to HGVS expression-> Scott explained that they have developed the terminology on their own, Genomonc is their sign out system for their molecular pathologist and they have incorporated the terminology into their work processes. Their parse creates the HGVS syntax from the vcf file. Its an open source parser. If hgvs can continue to specify and standardize, it becomes easy to ingest this and run analysis. 
+
+9) Question -> What do you do if there are diff aberrations in a gene -> they store the HGVS exp in the database so the variant exp does not get thrown away. The variant does not get conceptualized in SNOMED with its ID. Keep the HGVS variant as a discrete data element string variable. Store the whole variant call file as an artifact elsewhere thru a link.
+
+10) Question -> How many genes have you put into SNOMED -> 900 are in SNOMED. For the remaining, all they need to so is run a script to create 900 observable entities to go with that gene. For the 20K gene -> SNOMED international would choke if all would need to be upload. Scott can do it give it to us by running a script. The question then comes up is if its clinically actionable. 
+
+11) Foundation Med is not public -> Nebraska Lexicon’s vendor has a parsing software that does API work for Foundation Med, as they kick out their results, Nebraska can ingest using the API. Scott stated that if we use their services, they will give you the API at no cost. If MSK uses Foundation Medicine then they can get the API at no charge. 
+
+12) Scott mentioned that the SNOMED CT observable concept ids are included in the regular Lexicon that was shared with Mik. 
+
+13) VICC -> Scott would love to have insight into what VICC is doing. 
+
+
+
 ** Genomic WG Meeting Notes – 3/3/2020 **
 
 VICC meeting is on Thur 3/12. Plan is for Christian, Cong and Michael to attend the meeting, introduce OHDSI and begin the conversation around the Genomic database and linkages.
