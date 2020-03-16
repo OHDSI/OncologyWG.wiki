@@ -1,3 +1,16 @@
+** Meeting Notes - 3/12/2020 ** 
+
+Dima and team are working on including the new version of HemOnc to OMOP. Current version is from last year. Link to HemOnc documentation has been provided to Donna for her review and feedback.
+
+Current version does not have temporality or has poor representation. Dima and team are looking at the source more carefully, he plans to bring back their findings and discuss further with Jeremy.
+
+Status on vocabulary projects so far -> The Odysseus team is working on processing what they have from Nebraska Lexicon. They are still waiting for C-Keys/permission to use the C-Keys. Mik is working on the licensing with CAP. Dima is identifying a few issues with Nebraska Lexicon. One such issue is with the description that Scott has provided. This description is different from CAP so it’s not a 1-1 mapping. 
+
+Question for Nebraska Lexicon:
+1)	Pre-coordinated new concepts that Dima found in Nebraska Lex and see how Scott is handling those and discuss our approach. 
+2)	Nebraska is consistent within itself but it does not concur with the SNOMED guidelines. They use relationships that are present in SNOMED but they apply values that are not allowed to be used by the relationship per SNOMED model. Concepts of class ‘Observable Entity’ cannot have relationship to Specimen per SNOMED rules.d not specimen. 
+
+
 ** Meeting Notes - 2/27/2020 ** 
 
 1)	Data standardization project 
