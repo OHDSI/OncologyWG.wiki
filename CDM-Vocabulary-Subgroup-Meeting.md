@@ -11,6 +11,10 @@ Question for Nebraska Lexicon:
 2)	Nebraska is consistent within itself but it does not concur with the SNOMED guidelines. They use relationships that are present in SNOMED but they apply values that are not allowed to be used by the relationship per SNOMED model. Concepts of class ‘Observable Entity’ cannot have relationship to Specimen per SNOMED rules.d not specimen. 
 
 
+Next Steps with Donna:
+Donna has an internal mtg to understand SEER challenges to adopt the OMOP model. She plans to discuss these challenges with the Oncology WG.
+
+
 ** Meeting Notes - 2/27/2020 ** 
 
 1)	Data standardization project 
