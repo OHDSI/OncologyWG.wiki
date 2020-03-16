@@ -7,15 +7,15 @@ Clin Stage Group
 940 TNM Clin 
 T950 TNM Clin 
 N960 TNM Clin 
-M970 TNM 
+M970 TNM Clin
 
-// # on the left is the naaccr code -> concept code. If you have clinical staging then these are the naaccr variables to map to.
 
 Path Stage Group
+
 880 TNM Path 
 T890 TNM Path 
 N900 TNM Path 
-M910 TNM Path Stage Group
+M910 TNM Path
 
 Question:
 Peter asked if there is a way to indicate which TNM version was used
