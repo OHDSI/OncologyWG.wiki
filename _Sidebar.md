@@ -28,7 +28,7 @@ Vocabularies
 
 [NAACCR ETL](NAACCR-ETL)
 * Crosswalk to OMOP
-  * [Low Level Clinical Events](naaccr-crosswalk)
+  * [Clinical Events](naaccr-crosswalk)
   * Episodes
     * [Disease](https://github.com/OHDSI/OncologyWG/wiki/DiseaseEpisodes)
     * [Treatment](https://github.com/OHDSI/OncologyWG/wiki/TreatmentEpisodes)
