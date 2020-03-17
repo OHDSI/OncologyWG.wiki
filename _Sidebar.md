@@ -23,9 +23,9 @@ Vocabularies
  - [Nebraska Lexicon](https://github.com/OHDSI/OncologyWG/wiki/Nebraska-Lexicon)
 
    * [Derivation of Episodes]()
-      * [Chemotherapy Regimen](https://github.com/OHDSI/OncologyWG/wiki/Chemotherapy-Regimen)
-      * [Treatment Courses]()
-      * [Disease Episodes]()
+    
+      * [Treatment Episodes](https://github.com/OHDSI/OncologyWG/wiki/TreatmentEpisodes)
+      * [Disease Episodes](https://github.com/OHDSI/OncologyWG/wiki/DiseaseEpisodes)
 
 ### [ETL](ETL)
 [Developer Guidelines](Developer-Guidelines)
