@@ -31,8 +31,11 @@
 2. Populate Modifier record in **Measurement** for values as concepts
   
    a) Take values from the following fields from the **Condition_Occurrence** record created in Step 1 and populate Measurement fields:
+
       i.	**condition_person_ID** -> **measurement_person_ID**
+ 
       ii.	**condition_recurrence_ID** -> **modifier_of_event_id**
+    
       iii.	and **‘1147127’** that is a concept for _'condition_occurrence.condition_occurrence_id'_ -> **modifier_field_concept_id**
 
    ![2a](https://user-images.githubusercontent.com/57408355/76047732-aedd5b00-5f31-11ea-8188-8eaf97efd73b.png)
