@@ -22,12 +22,16 @@ Vocabularies
  - [ClinVar](ClinVar)
  - [Nebraska Lexicon](https://github.com/OHDSI/OncologyWG/wiki/Nebraska-Lexicon)
 
-### [ETL](ETL)
-[Developer Guidelines](Developer-Guidelines)
    * [Derivation of Episodes]()
       * [Chemotherapy Regimen](https://github.com/OHDSI/OncologyWG/wiki/Chemotherapy-Regimen)
       * [Treatment Courses]()
       * [Disease Episodes]()
+
+### [ETL](ETL)
+[Developer Guidelines](Developer-Guidelines)
+   * [Derivation of Episodes]()
+      * [Treatment Episodes](https://github.com/OHDSI/OncologyWG/wiki/TreatmentEpisodes)
+      * [Disease Episodes](https://github.com/OHDSI/OncologyWG/wiki/DiseaseEpisodes)
 
 [NAACCR ETL](NAACCR-ETL)
   * [Crosswalk to OMOP](naaccr-crosswalk)
