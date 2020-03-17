@@ -29,7 +29,7 @@ Vocabularies
 [NAACCR ETL](NAACCR-ETL)
 * Crosswalk to OMOP
   * [Clinical Events](naaccr-crosswalk)
-  * [Disease Episodes](DiseaseEpisodes)
+  * [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
   * [Treatment Episodes](TreatmentEpisodes)
 * [ETL Walkthrough](NAACCR-ETL#Walkthrough)
 
