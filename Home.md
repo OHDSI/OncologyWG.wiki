@@ -27,7 +27,7 @@ subgroup|schedule|meeting details|meeting notes
 
 ###   Roadmap
 
-![Picture1](https://user-images.githubusercontent.com/57408355/76824439-7705cb80-67ed-11ea-98cf-d7ed6f2ecdff.png)
+![Picture1](https://user-images.githubusercontent.com/57408355/76824481-9bfa3e80-67ed-11ea-8758-ef8b4b7cfffd.png)
 
 ***
 
