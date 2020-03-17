@@ -27,8 +27,7 @@ subgroup|schedule|meeting details|meeting notes
 
 ###   Roadmap
 
-
-// TODO: Description of what we've accomplished and plan to accomplish, specify what we are currently working on. (Another table here?)
+![roadmap](https://user-images.githubusercontent.com/57408355/76821030-2c7f5180-67e3-11ea-8a26-775b21836e4e.png)
 
 ***
 
