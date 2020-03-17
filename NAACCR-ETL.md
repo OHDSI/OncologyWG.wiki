@@ -5,7 +5,7 @@
 
 ## Contents
 
-[Crosswalk/ Methodology(?)]()
+[Crosswalk To OMOP]
  
 [Walkthrough](NAACCR-ETL#Walkthrough)
   * [Requirements](NAACCR-ETL#requirements)
