@@ -34,7 +34,7 @@ Vocabularies
 * [ETL Walkthrough](NAACCR-ETL#Walkthrough)
 
 ### [Derivation of Episodes](DerivationofEpisodes)    
-   *   [Disease Episodes](DiseaseEpisodes)
+   *   [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
    *   [Treatment Episodes](TreatmentEpisodes)
  
 
