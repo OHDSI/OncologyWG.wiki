@@ -29,13 +29,13 @@ Vocabularies
 [NAACCR ETL](NAACCR-ETL)
 * Crosswalk to OMOP
   * [Clinical Events](naaccr-crosswalk)
-  * [Disease Episodes](https://github.com/OHDSI/OncologyWG/wiki/DiseaseEpisodes)
-  * [Treatment Episodes](https://github.com/OHDSI/OncologyWG/wiki/TreatmentEpisodes)
+  * [Disease Episodes](DiseaseEpisodes)
+  * [Treatment Episodes](TreatmentEpisodes)
 * [ETL Walkthrough](NAACCR-ETL#Walkthrough)
 
 ### [Derivation of Episodes](DerivationofEpisodes)    
-   *   [Disease Episodes](https://github.com/OHDSI/OncologyWG/wiki/DiseaseEpisodes)
-   *   [Treatment Episodes](https://github.com/OHDSI/OncologyWG/wiki/TreatmentEpisodes)
+   *   [Disease Episodes](DiseaseEpisodes)
+   *   [Treatment Episodes](TreatmentEpisodes)
  
 
 ### [Analysis](Analysis)
