@@ -33,7 +33,7 @@ Vocabularies
   * [Treatment Episodes](TreatmentEpisodes)
 * [ETL Walkthrough](NAACCR-ETL#Walkthrough)
 
-### [Derivation of Episodes](DerivationofEpisodes)    
+### [Derivation of Episodes](DiseaseEpisodes)    
    *   [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
    *   [Treatment Episodes](TreatmentEpisodes)
  
