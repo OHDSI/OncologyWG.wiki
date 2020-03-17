@@ -22,19 +22,18 @@ Vocabularies
  - [ClinVar](ClinVar)
  - [Nebraska Lexicon](https://github.com/OHDSI/OncologyWG/wiki/Nebraska-Lexicon)
 
-   * [Derivation of Episodes]()
-    
+Derivation of Episodes    
       * [Treatment Episodes](https://github.com/OHDSI/OncologyWG/wiki/TreatmentEpisodes)
       * [Disease Episodes](https://github.com/OHDSI/OncologyWG/wiki/DiseaseEpisodes)
 
 ### [ETL](ETL)
 [Developer Guidelines](Developer-Guidelines)
-   * [Derivation of Episodes]()
-      * [Treatment Episodes](https://github.com/OHDSI/OncologyWG/wiki/TreatmentEpisodes)
-      * [Disease Episodes](https://github.com/OHDSI/OncologyWG/wiki/DiseaseEpisodes)
 
 [NAACCR ETL](NAACCR-ETL)
   * [Crosswalk to OMOP](naaccr-crosswalk)
+        * [Diagnosis]()
+        * [Treatement]()
+        * [Episodes]()
   * [Walkthrough](NAACCR-ETL#Walkthrough)
 
 ### [Analysis](Analysis)
