@@ -23,17 +23,17 @@ Vocabularies
  - [Nebraska Lexicon](https://github.com/OHDSI/OncologyWG/wiki/Nebraska-Lexicon)
 
 Derivation of Episodes    
-      * [Treatment Episodes](https://github.com/OHDSI/OncologyWG/wiki/TreatmentEpisodes)
-      * [Disease Episodes](https://github.com/OHDSI/OncologyWG/wiki/DiseaseEpisodes)
+      [Treatment Episodes](https://github.com/OHDSI/OncologyWG/wiki/TreatmentEpisodes)
+      [Disease Episodes](https://github.com/OHDSI/OncologyWG/wiki/DiseaseEpisodes)
 
 ### [ETL](ETL)
 [Developer Guidelines](Developer-Guidelines)
 
 [NAACCR ETL](NAACCR-ETL)
   * [Crosswalk to OMOP](naaccr-crosswalk)
-        * [Diagnosis]()
-        * [Treatement]()
-        * [Episodes]()
+        [Diagnosis]()
+        [Treatement]()
+        [Episodes]()
   * [Walkthrough](NAACCR-ETL#Walkthrough)
 
 ### [Analysis](Analysis)
