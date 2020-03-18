@@ -1,6 +1,6 @@
 // Introduction
 
-[NAACCR ETL]()
+NAACCR ETL
   * [Crosswalk]()
       * [Clinical Events]()
       * [Disease Episodes]()
