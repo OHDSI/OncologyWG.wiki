@@ -26,7 +26,7 @@
 
 ### [ETL](ETL)
 
-[NAACCR ETL](NAACCR-ETL)
+NAACCR ETL
 
 Crosswalk to OMOP
   * [Clinical Events](naaccr-crosswalk#Crosswalk-between-NAACCR-and-OMOP)
