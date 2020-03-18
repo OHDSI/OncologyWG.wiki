@@ -7,7 +7,7 @@ This section provides a crosswalk documentation and ETL codes for data transform
 
 [Crosswalk To OMOP](NAACCR-ETL#Crosswalk-To-OMOP)
   * [Clinical Events](naaccr-crosswalk#Crosswalk-between-NAACCR-and-OMOP)
-  * [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
+  * [Disease Episodes](DiseaseEpisodes)
   * [Treatment Episodes](TreatmentEpisodes)
  
 [Walkthrough](NAACCR-ETL#Walkthrough)
