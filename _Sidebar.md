@@ -1,4 +1,4 @@
-### [Oncology WG](Home#Oncology WG)
+### [Oncology WG](Home#Oncology-WG)
 
 [Subgroups & Meeting Schedule](Home#subgroups--meeting-schedule)
 
