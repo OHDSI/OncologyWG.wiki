@@ -2,9 +2,9 @@
 
 [NAACCR ETL]()
   * [Crosswalk]()
-      * Clinical Events()
-      * Disease Episodes()
-      * Treatment Episodes()
+      * [Clinical Events]()
+      * [Disease Episodes]()
+      * [Treatment Episodes]()
   * [ETL Walkthrough]()
       * [Requirements]()
       * [DDL]()
