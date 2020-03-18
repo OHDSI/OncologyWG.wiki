@@ -2,7 +2,10 @@
 
 [NAACCR ETL]()
   * [Crosswalk]()
-  * [Walkthrough]()
+      * Clinical Events()
+      * Disease Episodes()
+      * Treatment Episodes()
+  * [ETL Walkthrough]()
       * [Requirements]()
       * [DDL]()
       * [Data Preparation]()
@@ -10,10 +13,6 @@
       * [Unit Testing]()
 
 
- [Derivation of Episodes]()
-   * [Chemotherapy Regimen](https://github.com/OHDSI/OncologyWG/wiki/Chemotherapy-Regimen)
-   * [Treatment Courses]()
-   * [Disease Episodes]()
 
 
   
