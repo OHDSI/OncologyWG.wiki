@@ -1,7 +1,7 @@
 
 ### Introduction
 
-// TODO
+This section provides a crosswalk documentation and ETL codes for data transformation from US tumor registry into OMOP
 
 ## Contents
 
