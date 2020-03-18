@@ -5,7 +5,10 @@
 
 ## Contents
 
-[Crosswalk To OMOP]
+[Crosswalk To OMOP](NAACCR-ETL#Crosswalk-To-OMOP)
+  * Clinical Events
+  * Disease Episodes
+  * Treatment Episodes
  
 [Walkthrough](NAACCR-ETL#Walkthrough)
   * [Requirements](NAACCR-ETL#requirements)
