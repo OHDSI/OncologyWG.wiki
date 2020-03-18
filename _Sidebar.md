@@ -7,14 +7,14 @@
 
 [Installation](CDM-Extension-Installation)
 
-[Data Model](CDM-Extension#Data-Model)
+[Data Model](CDM-Extension#Data-Model#Data-Model)
   * [Cancer Representation](CancerModelsRepresentation)
   * [CONCEPT_NUMERIC](Concept_Numeric)
   * [MEASUREMENT](Measurement)
   * [EPISODE](Episode)
   * [EPISODE_EVENT](Episode_event)
 
-Vocabularies
+[Vocabularies](CDM-Extension#Data-Model#Vocabularies)
  - [ICD-O](ICD-O)
  - [NAACCR](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR)
  - [HemOnc](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:HemOnc)
