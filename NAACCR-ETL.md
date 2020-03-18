@@ -1,24 +1,4 @@
 
-### Introduction
-
-This section provides a crosswalk documentation and ETL codes for data transformation from US tumor registry into OMOP
-
-## Contents
-
-[Crosswalk To OMOP](NAACCR-ETL#Crosswalk-To-OMOP)
-  * [Clinical Events](naaccr-crosswalk#Crosswalk-between-NAACCR-and-OMOP)
-  * [Disease Episodes](DiseaseEpisodes)
-  * [Treatment Episodes](TreatmentEpisodes)
- 
-[Walkthrough](NAACCR-ETL#Walkthrough)
-  * [Requirements](NAACCR-ETL#requirements)
-  * [Prepare Database](NAACCR-ETL#prepare-database)
-  * [Format Source Data](NAACCR-ETL#format-source-data)
-  * [SQL ETL](NAACCR-ETL#sql-etl)
-  * [Unit Testing](NAACCR-ETL#unit-testing)
-
-***
-
 ### Walkthrough
 
 // TODO
