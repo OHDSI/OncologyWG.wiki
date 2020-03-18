@@ -1,4 +1,4 @@
-### Crosswalk between NAACCR and OMOP
+### Crosswalk between NAACCR and OMOP for clinical events
 
 1. Populate Condition record in **Condition_Occurrence**
 
