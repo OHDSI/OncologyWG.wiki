@@ -27,7 +27,8 @@
 ### [ETL](ETL)
 
 [NAACCR ETL](NAACCR-ETL)
-* [Crosswalk to OMOP]
+
+Crosswalk to OMOP
   * [Clinical Events](naaccr-crosswalk#Crosswalk-between-NAACCR-and-OMOP)
   * [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
   * [Treatment Episodes](TreatmentEpisodes)
