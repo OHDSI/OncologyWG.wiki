@@ -33,7 +33,7 @@ NAACCR ETL
   * [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
   * [Treatment Episodes](TreatmentEpisodes)
   
- [ETL Walkthrough](NAACCR-ETL#Walkthrough)
+ [ETL Walkthrough](ETL#Walkthrough)
 
 ### [Derivation of Episodes](DiseaseEpisodes#Derivation-of-Episodes)    
    *   [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
