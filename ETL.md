@@ -8,11 +8,11 @@ This section provides a crosswalk documentation and ETL codes for data transform
       * [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
       * [Treatment Episodes]()
   * [ETL Walkthrough](ETL-Walkthrough#Walkthrough)
-      * [Requirements](NAACCR-ETL#Requirements)
-      * [DDL](NAACCR-ETL#Format-source-data)
-      * [Data Preparation](NAACCR-ETL#Prepare-database)
-      * [SQL ETL](NAACCR-ETL#SQL-ETL)
-      * [Unit Testing](NAACCR-ETL#Unit-Testing)
+      * [Requirements](ETL-Walkthrough#Requirements)
+      * [DDL](ETL-Walkthrough#Format-source-data)
+      * [Data Preparation](ETL-Walkthrough#Prepare-database)
+      * [SQL ETL](ETL-Walkthrough#SQL-ETL)
+      * [Unit Testing](ETL-Walkthrough#Unit-Testing)
 
 
 
