@@ -1,3 +1,47 @@
+** Genomic Meeting Notes – 3/17/2020 **
+
+
+**Seojeong presented the changes to the OMOP Model based on previous discussions. The 2 topics she covered are as below:**
+1)	How to distinguish the row of the result of the cancer panel test? -> Prior to answering this question, the design recommendation was to use an existing concept 44818720 which is ‘Lab Results’ to represent Genomic data. However, in order to represent cancer panel tests, we will need to create a new concept for expressing Genomic Sequencing. This new concept ID for Genomic Sequencing will go in the column Measurement_Type_Concept_ID in the Measurement table.
+Under Genomic Sequencing, there are 4 types of sequencing (‘Genomic Sequencing’ is the parent and the 4 types of sequencing are a part of the generic ‘Genomic Sequencing’) (1) Sanger Sequencing (2) NGS Gene Panel (3) Exome Sequencing (4) Genome Sequencing. Field Measurement_Concept_ID can be used for the concept ID for the different sequencing.
+By creating concepts for the different sequencing, we can distinguish the results of the cancer panels. 
+2)	How to indicate the absence of a variant?
+For the 3 variant types (1) SNP (2) Fusion (3) CNV, columns Value_As_Number, Value_As_Concept_ID (random number) and Value_Source_Value can be used. The column Value_Source_Value will be used for Gene and Variant combination and Value_As_Concept_ID for the corresponding Concept_ID. 
+If the Variant Type is Fusion, then 2 Genes will appear in the Value_Source_Value column (Gene1&2 + Variation). If the variant type is CNV, we can use the column Value_As_Number to indicate how many times the Variant is copied. To indicate the absence of a Variant, we can use 0 in the Value_As_Number column and NULL in the column Value_As_Concept_ID. A value of 1 is used to represent presence of Variant Type SNP and Fusion. 0 means the Variant is absent in the result but the panel is targeted.
+
+**Key discussion points related to reporting panel information in the Measurement table:**
+1)	Need to understand how the concepts are stored in the vocabulary and what their relationships are to the panel. 
+2)	The challenge with representing panels will be that we then have to start vocabularizing panels, make sure the panels are uniquely identifiable and manageable, panels could also change overtime. The only problem is can we have a good comprehensive list of panels and keep them up to date.
+3)	Identify the use cases with panels. Another use case to add to the backlog -> The effectiveness of a panel. The current use cases are identifying which variation do we observe in a patient
+4)	Representing panel information is important as the confidence in the outcomes is also crucial.
+5)	The new recommendation for the Measurement table:
+In the Measurement table, Measurement_Concept_ID should be what we have in Value_As_Concept_ID. 
+Value_As_Concept_ID should be the result ‘yes’/’no’ etc. 
+Measurement_Type_Concept_ID is whether we should have panel or specific panel. 
+6)	The PROS of the above recommendation (# 5) are that in the feature extraction package the concepts are divided using Measurement_Concept_ID. With the above recommendation, this will become possible as the previous recommendation had identical Measurement_Concept_ID. 
+7)	 The CONS with the above recommendation (# 5) are that it may not work with the existing OHDSI feature extraction package. It’s possible to populate this in the feature extraction package but constrained due to the resources. 
+8)	In OHDSI, negative and/or missing values are not addressed. The Measurement table should also go the OHDSI way. There needs to be an alignment between OHDSI pipeline and data model. There is already an existing issue that the CDM architecture and packages are not aligned with each other. This is also and existing problem with CDM v6 which is not compliant with the feature extraction package. The library of OHDSI is not prepared for CDM v 6. 
+
+**Next Steps:**
+1)	Based on all the above dialogue it was decided to only cover variants in Phase 1 of the Genomic Model Development. Phase 2 will include panels and an indicator for absence or presence of Variants.
+2)	The new recommendation for the Measurement table:
+In the Measurement table, Measurement_Concept_ID should be what we have in Value_As_Concept_ID today. (Phase 1)
+Value_As_Concept_ID should be the result ‘yes’/’no’ etc. (Phase 2) ??
+Measurement_Type_Concept_ID is panel or specific panel. (Phase 2) ??
+
+
+**Denys presented the work he's being doing based on feedback he received in previous meetings:**
+
+**Key discussion points:**
+
+1)	Denys compared Civic and ClinVar and also studies the reliability of the HGVS linkages
+2)	Civic is not only structured but functional as well. ClinVar is more specific for structured ones. 
+3)	Civic has 2500 variants presented. Out of which, 600 can be mapped to ClinVar using linkage given by Civic.  Around ~400 we can mapped in a semiautomated manner. This means we have ~1000 CIViC variant that can have a strong relationship to ClinVar. Some of ClinVar is depreciated so the linkage is not reliable using the Civic relationship.
+4)	There are a bunch of concepts like Fusions and Translocations that are not present well in ClinVar. This missing information are important in clinical areas. 
+5)	Findings about the ClinVar structure (HGVS ambiguous/duplicates etc.) -> In some cases, Clinvar has same chromosome location can have different HGVS Expression so to identify Variants we need to do them as DNA Sequence, Protein Sequence. Bunch of attributes need to be present.
+
+
+
 ** Genomic WG Meeting – 3/10/2020 **
 
 1) Scott Campbell -> SNOMED CT author gave us a detailed overview of their approach using HGVS and SNOMED to represent Genomic data. 
