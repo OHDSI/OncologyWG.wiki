@@ -1,3 +1,30 @@
+** Development Meeting Notes – 3/18 **
+
+With TNM staging issues reported by IKNL, it seems like the same Staging values are in pathological and clinical because in certain scenarios you can use clinical stating if you have not been analyzed/declared by a pathological report. So, in some instances, the fall back is to use Clinical staging for pathological staging for TNM variables. There are other examples that we need to look at to confirm the above. Need to scope mapping based on this understanding to scope it to the clinical staging variables. 
+
+For the Analytical package, MSK still has ETL issues and they are working through them. They will execute the package once the issues are resolved.
+New task created to incorporate changes from Odysseus and make it dialect independent. We need to code everything in SQLServer and use the SQLServer package to translate it. 
+
+New Milestone/Tasks discussed as below:
+1)	For the Milestone - Creating methodology for converting cancer data from EHR ->
+Ingest Radiation Therapy and Surgery data and assign them to Episodes (first disease occurrence). Creating Diagnosis Modifiers from non-registry data. 
+Creating disease episodes and treatment episodes (Anastasios -> Map regimens to HemOnc.org for the algorithms to be run.) from EHR data for Radiation Therapy and Surgery). 
+2)	Explore a new Milestone - Create disease recurrence episode and link it to first episode from Tumor Registry (direct mappings or algorithms-next generation of algorithms)/Claims*/EHR*. Time to recurrence and time to progression use cases. A modeling question that will need to be explored is should this be captured in the Measurement table as a measure of the Disease First Occurrence or should this be a separate Disease Episode entry that is then linked it to the first episode (for the first occurrence). 
+*possibly
+
+3)	Explore a new Milestone - Creating methodology for converting cancer data from Claims
+Ingest Radiation Therapy and Surgery data and assign them to Episodes (first disease occurrence). Creating Diagnosis Modifiers from non-registry data. 
+Derive radiation therapy episodes and surgery episodes from claims. (This will be post ETL algorithm) -> Michael will point Ning to existing work that has been done to ingest OROT surgery and radiation.
+
+
+For the Drug Regimen Extraction Algorithm -> 
+
+Anastasios is in the process of adding results from NU, Tufts and IQVIA in a report. Based on the results, Anastasios has documented a list of issues with each partner’s results. He plans to reach out to them and discuss further.
+
+Henry and Anastasios are adapting the Oncology Regime Package to take into consideration Measurements and the NAACCR Vocabulary to be able to identify metastasis. This is because in some registry data we cannot find metastasis in the Condition_Occurence table as is currently coded. They just add the primary cancer as Condition and Measurement includes the metastasis, so package needs to be modified. This is true for MSK where this information is stored in Measurement. The modeling group needs to help us decide if the metastasis information needs to be included as Measurement of Disease First Occurrence or it should be a separate Disease Episode entry that is then linked it to the first episode (for the first occurrence). 
+
+
+
 ** Development Meeting Notes 3/11 **
 
 Peter (Netherlands) is working on adding TNM to the ETL -> Per Michael’s recommendation, they will do the mapping using NAACCR variables. This is the approach that others have adopted for the time being. There are limitations with using NAACCR. NAACCR was populated from UICC ver 7. This was available through SEER API. Any news codes added in AJCC 8 and UICC 8 are not there. For a future solution, the team is coming up with a standard vocabulary for tumor characteristics. Plan is to use SNOMED as a target and NAACCR and loin as a source vocabulary. At this point we want to all decide to use one method to be able to do a comparison across. 
