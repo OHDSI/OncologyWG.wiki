@@ -10,7 +10,7 @@ Appropriate characterization of cancer requires details such as anatomical site,
 
 Oncology Module of the OMOP CDM aims to provide foundation for representing cancer data at the levels of granularity and abstraction required to support observational cancer research. 
 
-The Module has been tested in EHR and Cancer Registry data against a number of typical use cases. (link to testing)
+The Module has been tested in EHR and Cancer Registry data against a number of typical use cases. [Link to Testing](https://github.com/OHDSI/OncologyWG/tree/master/etl/naaccr-etl)
 
 (Placeholder) 
 MISSION: Extend OMOP CDM/Vocabulary and OHDSI analytic platform to support observational cancer research.
