@@ -1,3 +1,10 @@
+** Genomic Meeting Notes – 3/24/2020 **
+
+https://zoom.us/rec/share/-etxcrby5nFJU6vMw0jda6IRQL3cT6a813Mf-vBZzEgj3HiyuSPxzLeFCzzshDzA?startTime=1585054707000
+
+
+
+
 ** Genomic Meeting Notes – 3/17/2020 **
 
 
