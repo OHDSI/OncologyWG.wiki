@@ -1,5 +1,7 @@
 ** Genomic Meeting Notes – 3/24/2020 **
 
+Below is a link to the presentation that Ron Miller from IQVIA gave:
+
 https://zoom.us/rec/share/-etxcrby5nFJU6vMw0jda6IRQL3cT6a813Mf-vBZzEgj3HiyuSPxzLeFCzzshDzA?startTime=1585054707000
 
 
