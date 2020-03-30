@@ -1,3 +1,45 @@
+** Development Meeting Notes – 3/25/2020 **
+
+**Below are the next few planned milestones:**
+
+Milestone 1 (Existing milestone) - Create methodology for converting cancer data from EHR/Claims ->
+	Task 1 -> Ingest Radiation Therapy and Surgery data and assign them to Episodes (Treatment episodes and disease episodes).	
+
+Milestone 2 (New milestone) - Create disease recurrence episode and link it to first episode from Tumor Registry (This will enable use cases related to ‘Time to recurrence’ and ‘Time to progression’)	 
+	Task -> Modeling question - Should this be captured in the Measurement table as a measure of the Disease First Occurrence or should this be a separate Disease Episode entry that is then linked it to the first episode (for the first occurrence). 
+
+Milestone 4 (New milestone) - Derivation of Episodes
+	Task 1 -> Derive radiation therapy episodes and surgery episodes from claims. (This will be post ETL algorithm)
+
+Mike and Robert will evaluate if they can adopt the same approach for mapping radiation therapy information to Disease Episodes and Treatment Episodes in OMOP.
+
+Key points regarding running the Bladder Cancer study at MSK:
+1)	The standardization is not clear as MSK is not ETLing their full OMOP CDM. Nature of registry is diff from EHR. Eg) Metastases in registry data is in the measurement. In EHR we look for sec malignant neoplasm in Condition_Occurence and use the OMOP hierarchy in the vocabulary. As nothing is standardize, it’ss difficult to create scripts that only suit one site.
+2)	With MSK -> the cohort definition does not capture the whole univ of concepts that Rimma was expecting to capture, ICDO, NAACCR. 300 codes have been identified as missing from Anastasios cohort definition. 
+3)	The top-level SNOMED concepts would include the ICDO concepts that are a part of the hierarchy. Need to build additional branches for the ICDO codes.
+4)	There are about 27 ICDO codes that are malignant neoplasm but they are not connected to the SNOMED code for malignant neoplasm. Current, ICDO is not updated to conform to SNOMED. New vocabulary with corrected ICDO will be released this week. Once the new vocabulary is in place, we’ll check if the problem still persists.
+5)	Anastasios’s goal was to create regimen extractions, then using Cohorts definition in registry and HER and get the same people this validated that the regimens were identified correctly. Bladder Cancer was just a proof of concept. We are not at the point where we have fully developed the fundamentals for testing and validating the algorithms and creating unified cohort definitions.
+6)	Anastasis’s script is characterizing oncology drug regimens for malignant bladder cancer patients, using hierarchical SNOMED codes.  Anastasios is looking at CONDITION_OCCURRENCE/CONDITION_ERA entries, not 'Disease First Occurrence' EPISODE entries which is why his package is not analyzing bladder cancer patients from initial diagnosis but rather initial observational incidence. 
+
+Next steps for the Bladder Cancer Study:
+
+For the short term, take ICDO codes that don’t fully match into consideration until the hierarchy can be solidified. 
+
+Bladder Cancer Cohort definition 
+The cohort was created to include people to have the following: 
+(1) Index date defined as the first condition occurrence of Primary malignant neoplasm of bladder SNOMED (See Below). 
+
+Additional inclusion criteria includes: 
+1. Age at the index date greater than 18 years. 
+2. At least one drug exposure of the ATC classification (See Below)
+
+Concept Id 	Concept Name 	                        Domain Id 	Vocabulary Id 	Concept class 
+196360 	        Primary malignant neoplasm of bladder 	Condition 	SNOMED 	          Clinical Finding 
+21601387 	Antineoplastic Agents 	                Drug 	        ATC 	          ATC 2nd 
+
+
+
+
 ** Development Meeting Notes – 3/18 **
 
 With TNM staging issues reported by IKNL, it seems like the same Staging values are in pathological and clinical because in certain scenarios you can use clinical stating if you have not been analyzed/declared by a pathological report. So, in some instances, the fall back is to use Clinical staging for pathological staging for TNM variables. There are other examples that we need to look at to confirm the above. Need to scope mapping based on this understanding to scope it to the clinical staging variables. 
