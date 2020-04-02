@@ -12,9 +12,6 @@ Oncology Module of the OMOP CDM aims to provide foundation for representing canc
 
 The Module has been tested in EHR and Cancer Registry data against a number of typical use cases. [Link to Testing](https://github.com/OHDSI/OncologyWG/tree/master/etl/naaccr-etl)
 
-(Placeholder) 
-MISSION: Extend OMOP CDM/Vocabulary and OHDSI analytic platform to support observational cancer research.
-
 ###   Subgroups & Meeting Schedule
 
 
