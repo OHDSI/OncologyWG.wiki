@@ -3,7 +3,7 @@
 [Subgroups & Meeting Schedule](Home#subgroups--meeting-schedule)
 
 [Roadmap](Home#Roadmap)
-### [CDM Extension](CDM-Extension)
+### [CDM Extension]
 
 [Installation](CDM-Extension-Installation)
 
