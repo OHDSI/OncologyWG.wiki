@@ -22,8 +22,6 @@ Vocabularies
  - [ClinVar](ClinVar)
  - [Nebraska Lexicon](https://github.com/OHDSI/OncologyWG/wiki/Nebraska-Lexicon)
 
-
-
 ### [ETL](ETL)
 
 NAACCR ETL
