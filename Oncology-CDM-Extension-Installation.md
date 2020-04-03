@@ -1,4 +1,4 @@
-These are steps on how to Install the Oncology CDM Extension.  Currently, the Oncology CDM Extension has not been incorporated into an official OMOP CDM release.  Consequently, installation of the Oncology CDM Extension requires additional steps byeond simply installing the OMOP CDM.
+This page overs how to Install the Oncology CDM Extension.  Currently, the Oncology CDM Extension has not been incorporated into an official OMOP CDM release.  Consequently, installation of the Oncology CDM Extension requires additional steps byeond simply installing the OMOP CDM.
 
 #### Prerequisites 
 Must already have standard OHDSI CDM v5.31 | [link](https://github.com/OHDSI/CommonDataModel/releases/tag/v5.3.1)
