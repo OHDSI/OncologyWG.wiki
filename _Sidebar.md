@@ -5,7 +5,7 @@
 [Roadmap](Home#Roadmap)
 ### Oncology CDM Extension
 
-[Installation](CDM-Extension-Installation)
+[Installation](Oncology-CDM-Extension-Installation)
 
 Data Model
   * [Cancer Representation](CancerModelsRepresentation)
