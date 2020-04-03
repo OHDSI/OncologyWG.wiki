@@ -8,7 +8,7 @@ Compile the OMOP CDM v5.31 Data Model Tables from the CommondDataModel Github re
    1. For example, for PostgreSQL execute this DDL srcipt: | [link](https://github.com/OHDSI/OncologyWG/blob/master/ddl/PostgreSQL/OMOP%20CDM%20postgresql%20ddl%20Oncology%20Module.txt)
 
 #### Load the OMOP Vocabulary Tables.
-1. Populate CDM vocabulary tables with, at minimum, the most recent version of the following vocabularies: SNOMED, ICDO3, HemOnc, RxNorm, NAACCR, Episode Type 
+1. Populate CDM vocabulary tables with, at minimum, the most recent version of the following vocabularies: SNOMED, ICDO3, HemOnc, RxNorm, NAACCR and Episode Type.
 1. ATHENA is the recommended approach for navigating and downloading OHDSI vocabularies | [link](http://athena.ohdsi.org/) 
 1. Vocabulary ingestion scripts are organized by database platform type| [link](https://github.com/OHDSI/CommonDataModel)
 
