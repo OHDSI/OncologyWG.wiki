@@ -1,7 +1,7 @@
 This page covers how to install the Oncology CDM Extension.  Currently, the Oncology CDM Extension has **not** been incorporated into an official OMOP CDM release.  Consequently, the installation of the Oncology CDM Extension requires additional steps beyond simply installing the OMOP CDM.  The Oncology CDM Extension currently supports OMOP CDM v5.31.
 
 #### Prerequisites 
-Compile the OMOP CDM v5.31 Data Model.  Skip the loading of the OMOP Vocabulary tables.  We will do this in a later step.  | [link](https://github.com/OHDSI/CommonDataModel/releases/tag/v5.3.1)
+Compile the OMOP CDM v5.31 Data Model (Tables, Constraints and Indexes).  Skip the loading of the OMOP Vocabulary tables.  We will do this in a later step.  | [link](https://github.com/OHDSI/CommonDataModel/releases/tag/v5.3.1)
 
 #### Prepare database
 1. Create tables | [link]()
