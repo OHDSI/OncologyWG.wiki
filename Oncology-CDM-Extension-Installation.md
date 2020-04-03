@@ -4,8 +4,13 @@ This page covers how to install the Oncology CDM Extension.  Currently, the Onco
 Compile the OMOP CDM v5.31 Data Model Tables.  Find the DDL relevant to your database platform (PostgreSQL, Sql Server, Oracle and Redshift).  Do not yet compile the constraints and indexes.  Do not yet load the vocabulary tables.  We will do these next. [link](https://github.com/OHDSI/CommonDataModel/releases/tag/v5.3.1)
 
 
-#### Compile Oncology CDM Extension  Tables  
-1. Create tables | [link]()
+#### Compile Oncology CDM Extension Tables  
+1. The CDM Extension DDL lives here: | [link](https://github.com/OHDSI/OncologyWG/tree/master/ddl)
+  1. For example, for PostgreSQL execute the DDL srcipt: | [link] (https://github.com/OHDSI/OncologyWG/blob/master/ddl/PostgreSQL/OMOP%20CDM%20postgresql%20ddl%20Oncology%20Module.txt)
+
+
+
+
 2. Compile constraints | [link]()
 3. Compile indexes | [link]()
 
