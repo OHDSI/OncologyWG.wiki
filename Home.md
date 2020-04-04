@@ -10,7 +10,7 @@ Appropriate characterization of cancer requires details such as anatomical site,
 
 The Oncology CDM Extension of the OMOP CDM aims to provide a foundation for representing cancer data at the levels of granularity and abstraction required to support observational cancer research. 
 
-The Module has been tested in EHR and Cancer Registry data against a number of typical use cases. [Link to Testing](https://github.com/OHDSI/OncologyWG/tree/master/etl/naaccr-etl)
+The extension has been tested in EHR and Cancer Registry data against a number of typical use cases. 
 
 ###   Subgroups & Meeting Schedule
 
