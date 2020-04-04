@@ -1,4 +1,4 @@
-TODO: One sentence description
+The EPISODE table contains records aggregating lower-level clinical events (VISIT_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, DEVICE_EXPOSURE) into a higher-level abstraction representing an discrete phase of a disease or extended diagnostic or therapeutic intervention for specific patient condition(s). A EPISODE can be delivered at regular intervals, cycles or fractions. The parent-child relationship between a tratment episode and its constituent treatment cycles can be represented by the self-referencing foreign key column episode_parent_id within the EPISODE table.  The relationship between a disease episode and administered treatment episodes can be represented by the self-referencing foreign key column episode_parent_id within the EPISODE table.
 
 Field Name| Required| Datatype| Field Description
 :------------------|:--------------------------|:------------|:--------------------
