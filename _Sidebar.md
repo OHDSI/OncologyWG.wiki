@@ -3,7 +3,7 @@
 [Subgroups & Meeting Schedule](Home#subgroups--meeting-schedule)
 
 [Roadmap](Home#Roadmap)
-### OMOP Oncology Extension
+### Oncology CDM Extension
 
 [Installation](Oncology-CDM-Extension-Installation)
 
