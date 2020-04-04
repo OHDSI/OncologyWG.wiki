@@ -1,9 +1,9 @@
-### [Oncology Workgroup](Home#Oncology-WG)
+### [OHDSI Oncology Workgroup](Home#Oncology-WG)
 
 [Subgroups & Meeting Schedule](Home#subgroups--meeting-schedule)
 
 [Roadmap](Home#Roadmap)
-### Oncology CDM Extension
+### OHDSI Oncology Workgroup
 
 [Installation](Oncology-CDM-Extension-Installation)
 
