@@ -1,6 +1,6 @@
 
 
-## OMOP Oncology Extension
+## OHDSI Oncology Workgroup
 
 ###   Problem Space, Goal
 
