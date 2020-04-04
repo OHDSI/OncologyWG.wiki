@@ -11,7 +11,8 @@ Compile the OMOP CDM v5.31 data model tables from the [OHDSI/CommonDataModel](ht
 * Populate CDM vocabulary tables with, at minimum, the most recent version of the following vocabularies: SNOMED, ICDO3, HemOnc, RxNorm, NAACCR, and Episode Type.
 * ATHENA is the recommended approach for navigating and downloading OHDSI vocabularies. [See ATHENA here.](http://athena.ohdsi.org/) 
 * Vocabulary ingestion scripts are organized by database platform in the [OHDSI/CommonDataModel](https://github.com/OHDSI/CommonDataModel) Github repository.  Refer back to the OMOP CDM v5.31 release you downloaded in step 1.
-* Execute the vocabulary patch file to support metadata description/reference of the Oncology CDM Extension's new tables and additional columns.  The patch file currently only supports the PostgreSQL database platform.  You will need to manually translate the vocabulary patch file to other database platforms.  [See patch file here.](https://github.com/OHDSI/OncologyWG/blob/master/ddl/PostgreSQL/CDM_patch.sql)
+* Execute the vocabulary patch file from the [OncologyWG](https://github.com/OHDSI/OncologyWG) Github repository to support metadata description/reference of the Oncology CDM Extension's new tables and additional columns.  The patch file currently only supports the PostgreSQL database platform.  You will need to manually translate the vocabulary patch file to other database platforms.  [See patch file here.](https://github.com/OHDSI/OncologyWG/blob/master/ddl/PostgreSQL/CDM_patch.sql)
+* Run the vocabulary ingestion script to populate the Oncology CDM Extension's newly added CONCEPT_NUMERIC vocabulary table from the [OncologyWG](https://github.com/OHDSI/OncologyWG) Github repository. 
 
 #### Step 4: Load the OMOP Standardized Clinical Data Tables
 * This step will be institution-specific and involves transforming your local EHR, claims database and other data sources into the common data structures and semantics of the OMOP CDM.  The OMOP CDM includes (among others) representations for patients (PERSON), providers (PROVIDER), healthcare facilities (CARE_SITE and LOCATION), healthcare encounters (VISIT_OCCURRENCE), diagnoses (CONDITION_OCCURRENCE), medication prescriptions and administrations (DRUG_EXPOSURE), labs (MEASUREMENT), medical procedures (PROCEDURE_OCCURRENCE) and clinical notes (NOTE). [See ETL creation best practices here.](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:etl_best_practices)
@@ -23,10 +24,3 @@ Compile the OMOP CDM v5.31 data model tables from the [OHDSI/CommonDataModel](ht
 * For example, for the PostgreSQL database platform, execute the indexes DDL script. [See PostgreSQL indexes DDL script here.](https://github.com/OHDSI/OncologyWG/blob/master/ddl/PostgreSQL/OMOP%20CDM%20postgresql%20pk%20indexes%20Oncology%20Module.txt)
 * Compile the Oncology CDM Extension constrints from the [OncologyWG](https://github.com/OHDSI/OncologyWG) Github repository.  Find the constrints DDL relevant to your database platform (PostgreSQL, Sql Server, Oracle and Redshift).  [See DDL folder here.](https://github.com/OHDSI/OncologyWG/tree/master/ddl)
 * For example, for the PostgreSQL database platform, execute the constraints DDL script. [See PostgreSQL constraints DDL script here.](https://github.com/OHDSI/OncologyWG/blob/master/ddl/PostgreSQL/OMOP%20CDM%20postgresql%20constraints%20Oncology%20Module.txt)
-
-
-
-#### Step 5: Patch vocabularies
-// TODO, description about this being a temporary fix 
-1. Insert metadata concepts | [link]()
-2. Insert concept_numeric data | [link]()
