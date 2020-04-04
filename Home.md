@@ -2,7 +2,7 @@
 
 ## OHDSI Oncology Workgroup
 
-###   Problem Space and Goal
+###   Problem Space and Goals
 
 In a typical observational study, definition of study population (cohort), exposures and outcomes are usually based on diagnostic codes in addition to drug exposure, procedure occurrence or lab measurements. For cancer studies, this information is typically not sufficient, as more details are required for the proper identification of the study population, treatment and subsequent outcomes. 
 
