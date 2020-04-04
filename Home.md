@@ -1,6 +1,6 @@
 
 
-## Oncology WG
+## OMOP Oncology Extension
 
 ###   Problem Space, Goal
 
