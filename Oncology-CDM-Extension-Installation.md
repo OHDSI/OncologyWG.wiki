@@ -6,7 +6,7 @@ Compile the OMOP CDM v5.31 Data Model Tables from the  [OHDSI/CommonDataModel](h
 
 #### Step 2: Compile the Oncology CDM Extension Tables  
 * The Oncology CDM Extension DDL lives in the OncologyWG Github repository.  Find the DDL relevant to your database platform (PostgreSQL, Sql Server, Oracle and Redshift).  | [link](https://github.com/OHDSI/OncologyWG/tree/master/ddl)
-   * For example, for the PostgreSQL database platform, execute this DDL srcipt: | [link](https://github.com/OHDSI/OncologyWG/blob/master/ddl/PostgreSQL/OMOP%20CDM%20postgresql%20ddl%20Oncology%20Module.txt)
+* For example, for the PostgreSQL database platform, execute this DDL srcipt: | [link](https://github.com/OHDSI/OncologyWG/blob/master/ddl/PostgreSQL/OMOP%20CDM%20postgresql%20ddl%20Oncology%20Module.txt)
 
 #### Load the OMOP Vocabulary Tables.
 1. Populate CDM vocabulary tables with, at minimum, the most recent version of the following vocabularies: SNOMED, ICDO3, HemOnc, RxNorm, NAACCR, and Episode Type.
