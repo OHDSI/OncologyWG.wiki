@@ -9,7 +9,7 @@ Compile the OMOP CDM v5.31 data model tables from the [OHDSI/CommonDataModel](ht
 
 #### Step 3: Load the OMOP Vocabulary Tables.
 * Populate CDM vocabulary tables with, at minimum, the most recent version of the following vocabularies: SNOMED, ICDO3, HemOnc, RxNorm, NAACCR, and Episode Type.
-* ATHENA is the recommended approach for navigating and downloading OHDSI vocabularies | [See ATHENA here.](http://athena.ohdsi.org/) 
+* ATHENA is the recommended approach for navigating and downloading OHDSI vocabularies. [See ATHENA here.](http://athena.ohdsi.org/) 
 * Vocabulary ingestion scripts are organized by database platform in the [OHDSI/CommonDataModel](https://github.com/OHDSI/CommonDataModel) Github repository.  Refer back to the OMOP CDM v5.31 release you downloaded in step 1.
 
 2. Compile constraints | [link]()
