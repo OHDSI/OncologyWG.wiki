@@ -7,3 +7,6 @@ Field|Required|Type|Description
 |episode_id|Yes|bigint|A foreign key identifier to the Episode that the Episode Event belongs to.|
 |event_id|Yes|bigint|A foreign key identifier to the underlying event (condition, procedure, measurement, etc.) record in a respective table for which an episode is recorded.|
 |episode_event_field_concept_id|Yes|int|A foreign key identifier to the standardized concept corresponding to the table primary key column (condition_occurrence.condition_occurrence_id, procedure_occurrence.procedure_occurrence_id, measurment.measurment_id etc.) where the underlying event is stored.|
+
+Conventions
+* Some episodes may not have links to the underlying events. For such episodes, the EPISODE_EVENT table is not populated.
