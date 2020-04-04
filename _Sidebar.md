@@ -11,7 +11,7 @@ Data Model
   * [Cancer Models Representation](Cancer-Models-Representation)
   * [EPISODE](Episode)
   * [EPISODE_EVENT](Episode_event)
-  * [MEASUREMENT](Measurement)
+  * [measurement](Measurement)
   * [CONCEPT_NUMERIC](Concept_Numeric)
 
 Vocabularies
