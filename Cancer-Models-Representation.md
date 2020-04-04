@@ -13,7 +13,7 @@ The **Cancer Diagnostic Model in the OMOP vocabulary** is comprised of:
 
 ### **Cancer Diagnosis representation in the OMOP CDM:**
 
-* **Cancer diagnosis** is stored in the CONDITION_OCCURRENCE table
+* **Cancer diagnosis** is stored in the CONDITION_OCCURRENCE table.
 * **Diagnostic modifiers** are stored in the MEASUREMENT table. They are explicitly linked to the cancer diagnosis record in the Condition_Occurrence via modifier_of_event_id and modifier_of_field_concept_id fields: modifier_of_event_id contains value of the respective condition_occurrence_id. Modifier_of_field_concept_id contains concept for the condition_occurrence_id field (1147127).
 
 ![CancerDxRepresentation](https://user-images.githubusercontent.com/57408355/76053733-2912dd00-5f3c-11ea-9ae5-0e3d95aef79d.png)
