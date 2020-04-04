@@ -13,7 +13,7 @@ Compile the OMOP CDM v5.31 data model tables from the [OHDSI/CommonDataModel](ht
 * Vocabulary ingestion scripts are organized by database platform in the [OHDSI/CommonDataModel](https://github.com/OHDSI/CommonDataModel) Github repository.  Refer back to the OMOP CDM v5.31 release you downloaded in step 1.
 
 #### Step 4: Load the OMOP Standardized Clinical Data Tables
-* This step will be institution-specific and involves transforming your local EHR, Claims and other data sources into the common data structures and semantics of the OMOP CDM.  The OMOP CDM includes (among others) representations for patients (PERSON), providers (PROVIDER), healthcare facilities (CARE_SITE and LOCATION), healthcare encounters (VISIT_OCCURRENCE), diagnoses (CONDITION_OCCURRENCE), medication prescriptions and administrations (DRUG_EXPOSURE), labs (MEASURMENT) and medical procedures (PROCEDURE_OCCURRENCE). [See ETL creation best practices here.](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:etl_best_practices)
+* This step will be institution-specific and involves transforming your local EHR, Claims and other data sources into the common data structures and semantics of the OMOP CDM.  The OMOP CDM includes (among others) representations for patients (PERSON), providers (PROVIDER), healthcare facilities (CARE_SITE and LOCATION), healthcare encounters (VISIT_OCCURRENCE), diagnoses (CONDITION_OCCURRENCE), medication prescriptions and administrations (DRUG_EXPOSURE), labs (MEASUREMENT) and medical procedures (PROCEDURE_OCCURRENCE). [See ETL creation best practices here.](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:etl_best_practices)
 * Sometimes you will be inserting d
 
 #### Step 5: Compile indexes and constraints.
