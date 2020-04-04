@@ -34,7 +34,7 @@ Disease Remission
 
 ![CancerRepresentation](https://user-images.githubusercontent.com/57408355/76054020-354b6a00-5f3d-11ea-8107-ec3ce45370f0.png)
 
-* **Disease and treatment episodes** are represented in the EPISODE table.  See the definition of the EPISODE table here.
+**Disease and treatment episodes** are represented in the EPISODE table.  See the definition of the EPISODE table here.
 
 ***
 //Detailed explanation of concepts, parent episode, episode number.
