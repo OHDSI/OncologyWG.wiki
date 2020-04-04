@@ -17,6 +17,11 @@ Compile the OMOP CDM v5.31 data model tables from the [OHDSI/CommonDataModel](ht
 * Some implementations will layer insertion of data into the Oncology CDM Extension tables on top of data from other sources.  Other implementations will insert data into the Oncology CDM Extension tables in a satellite OMOP CDM instance and merge the data into a main OMOP CDM instance.  This will based on local institutional practices and strategies.
 
 #### Step 5: Compile indexes and constraints.
+* Compile the OMOP CDM v5.31 indexes and constraints from the [OHDSI/CommonDataModel](https://github.com/OHDSI/CommonDataModel) Github repository.  Find the indexes and constraints DDL relevant to your database platform (PostgreSQL, SQL Server, Oracle and Redshift).  Refer back to the OMOP CDM v5.31 release you downloaded in step 1.
+* Compile the Oncology CDM Extension indexes from the [OncologyWG](https://github.com/OHDSI/OncologyWG) Github repository.  Find the indexes DDL relevant to your database platform (PostgreSQL, Sql Server, Oracle and Redshift).  [See DDL folder here.](https://github.com/OHDSI/OncologyWG/tree/master/ddl)
+* For example, for the PostgreSQL database platform, execute the indexes DDL script. [See PostgreSQL indexes DDL script here.](https://github.com/OHDSI/OncologyWG/blob/master/ddl/PostgreSQL/OMOP%20CDM%20postgresql%20pk%20indexes%20Oncology%20Module.txt)
+
+
 
 #### Step 5: Patch vocabularies
 // TODO, description about this being a temporary fix 
