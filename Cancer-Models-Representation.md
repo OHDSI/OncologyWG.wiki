@@ -34,22 +34,7 @@ Disease Remission
 
 ![CancerRepresentation](https://user-images.githubusercontent.com/57408355/76054020-354b6a00-5f3d-11ea-8107-ec3ce45370f0.png)
 
-* **Disease and treatment episodes** are represented in the Episode table described below:
-
-Field Name| Required| Datatype| Field Description
-:------------------|:--------------------------|:------------|:--------------------
-episode_id|Yes|bigint|A unique identifier for each Episode event
-person_id|Yes|bigint| foreign key identifier to the Person who is experiencing the episode. The demographic details of that Person are stored in the PERSON table.
-episode_concept_id|Yes|integer|A foreign key that refers to a Standard Concept identifier in the Standardized Vocabularies belonging to the 'Episode' domain.
-episode_start_datetime|Yes|datetime|The date and time when the Episode begins.
-episode_end_datetime|No|datetime|The date when the instance of the Episode is considered to have ended.
-episode_parent_id|No|bigint|A foreign key that refers to a parent Episode entry representing an entire episode if the episode spans multiple cycles.
-episode_number|No|integer|An ordinal count for an Episode that spans multiple times.
-episode_object_concept_id|Yes|integer|A foreign key that refers to a concept identifier in the Standardized Vocabularies describing the disease, treatment, or other abstraction that the episode describes.  Episode entries from the 'Disease Episode' concept class should have an episode_object_concept_id that comes from the Condition domain.  Episode entries from the 'Treatment Episode' concept class should have an episode_object_concept_id that some from the 'Procedure' or 'Regimen' domain.
-episode_type_concept_id|Yes|integer|A foreign key to the predefined Concept identifier in the Standardized Vocabularies reflecting the source data from which the Episode was recorded, the level of standardization, and the type of occurrence. These belong to the 'Episode Type' vocabulary
-episode_source_value|No|varchar(50)|The source code for the Episode as it appears in the source data. This code is mapped to a Standard Condition Concept in the Standardized Vocabularies and the original code is stored here for reference.
-episode_source_concept_id|No|integer|A foreign key to a Episode Concept that refers to the code used in the source.
-
+* **Disease and treatment episodes** are represented in the EPISODE table.  See the definition of the EPISODE table here.
 
 ***
 //Detailed explanation of concepts, parent episode, episode number.
