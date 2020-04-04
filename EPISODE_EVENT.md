@@ -1,4 +1,4 @@
-TODO: One sentence description
+The EPISODE_EVENT table connect qualifying clinical events (VISIT_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, DEVICE_EXPOSURE) to the appropriate EPISODE entry.
 
 Field|Required|Type|Description
 :------------------|:--------|:------------|:----------------------------------
