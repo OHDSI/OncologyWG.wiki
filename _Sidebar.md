@@ -8,7 +8,7 @@
 [Installation](Oncology-CDM-Extension-Installation)
 
 Data Model
-  * [Cancer Representation](CancerModelsRepresentation)
+  * [Cancer Models Representation](Cancer Models Representation)
   * [EPISODE](Episode)
   * [EPISODE_EVENT](Episode_event)
   * [MEASUREMENT](Measurement)
