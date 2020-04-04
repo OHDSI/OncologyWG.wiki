@@ -29,7 +29,11 @@ ETL instructions are available here: [Oncology ETL](https://github.com/OHDSI/Onc
 //ADD Details
 
 ### **Representation of Disease and Treatment Episodes**
-Clinically and analytically relevant representation of cancer diagnoses, treatments, and outcomes requires data abstraction. Examples include first disease occurrence, remission, progression, stable disease, treatment regimen and treatment cycle.
+Clinically and analytically relevant representation of cancer diagnoses, treatments, and outcomes requires data abstraction. Examples include 'Disease First Occurrence', 'Disease Recurrence', 'Treatment Regimen, and Treatment Cycle'.
+
+
+
+Disease Remission
 
 ![CancerRepresentation](https://user-images.githubusercontent.com/57408355/76054020-354b6a00-5f3d-11ea-8107-ec3ce45370f0.png)
 
