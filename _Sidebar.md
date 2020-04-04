@@ -9,10 +9,10 @@
 
 Data Model
   * [Cancer Models Representation](Cancer-Models-Representation)
-  * [EPISODE](Episode)
-  * [EPISODE_EVENT](Episode_event)
-  * [measurement](Measurement)
-  * [CONCEPT_NUMERIC](Concept_Numeric)
+  * [EPISODE](EPISODE)
+  * [EPISODE_EVENT](EPISODE_EVENT)
+  * [MEASURMENT](MEASURMENT)
+  * [CONCEPT_NUMERIC](CONCPET_NUMERIC)
 
 Vocabularies
  - [ICD-O](ICD-O)
