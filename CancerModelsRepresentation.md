@@ -20,9 +20,6 @@ The **Cancer Diagnostic Model in the OMOP vocabulary** is comprised of:
 
 ![CancerDxOMOPexample](https://user-images.githubusercontent.com/57408355/76053666-f8cb3e80-5f3b-11ea-895a-f4375686b43f.png)
 
-
-ETL instructions are available here: [Oncology ETL](https://github.com/OHDSI/OncologyWG/wiki/ETL)
-
 ***
 
 ### **Representation of Cancer Treatments**
