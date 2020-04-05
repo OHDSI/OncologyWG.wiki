@@ -18,9 +18,10 @@ episode_source_concept_id|No|integer|A foreign key to an Episode Concept that re
 
 No.| Convention Description|
 ------------------|--------------------------|
-1|Some episodes may not have links to any underlying clinical events. For such episodes, the EPISODE_EVENT table is not populated.|
-2|Valid Episode Concepts belong to the 'Episode' domain.|
-3|A EPISODE can be delivered at regular intervals, cycles or fractions.  The relationship between a disease episode and treatment episodes can be represented by the self-referencing foreign key column EPISODE.episode_parent_id.|
-4|  The parent-child relationship between a treatment episode and its constituent treatment cycles can be represented by the self-referencing foreign key column EPISODE.episode_parent_id. |
+1|Valid Episode Concepts belong to the 'Episode' domain.|
+2|A EPISODE can be delivered at regular intervals, cycles or fractions.  The relationship between a disease episode and treatment episodes can be represented by the self-referencing foreign key column EPISODE.episode_parent_id.|
+3|  The parent-child relationship between a treatment episode and its constituent treatment cycles can be represented by the self-referencing foreign key column EPISODE.episode_parent_id. |
+4|Some episodes may not have links to any underlying clinical events. For such episodes, the EPISODE_EVENT table is not populated.|
+
 
 
