@@ -17,7 +17,7 @@ episode_source_concept_id|No|integer|A foreign key to an Episode Concept that re
 *Conventions*
 No.| Convention Description|
 ------------------|--------------------------|
-1|Some episodes may not have links to the underlying events. For such episodes, the EPISODE_EVENT table is not populated.|
+1|Some episodes may not have links to any underlying clinical events. For such episodes, the EPISODE_EVENT table is not populated.|
 
 
 
