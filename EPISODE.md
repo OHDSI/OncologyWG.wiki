@@ -14,7 +14,7 @@ episode_type_concept_id|Yes|integer|A foreign key to the predefined Concept iden
 episode_source_value|No|varchar(50)|The source code for the Episdoe as it appears in the source data. This code is mapped to a Standard Condition Concept in the Standardized Vocabularies and the original code is stored here for reference.
 episode_source_concept_id|No|integer|A foreign key to an Episode Concept that refers to the code used in the source.
 
-## Conventions
+### Conventions
 
 No.| Convention Description|
 ------------------|--------------------------|
