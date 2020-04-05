@@ -19,8 +19,7 @@ episode_source_concept_id|No|integer|A foreign key to an Episode Concept that re
 No.| Convention Description|
 ------------------|--------------------------|
 1|Valid Episode Concepts belong to the 'Episode' domain.|
-2|Standard Episode Concepts are categorized by concept class:
-</br>
+2|Standard Episode Concepts are categorized by concept class:</br>
 <ul>
 <li>Disease Episode
   <ul>
