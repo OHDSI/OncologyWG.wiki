@@ -19,21 +19,19 @@ episode_source_concept_id|No|integer|A foreign key to an Episode Concept that re
 No.| Convention Description|
 ------------------|--------------------------|
 1|Valid Episode Concepts belong to the 'Episode' domain.|
-1|Standard Visit Concepts are defined hierarchically, rolling up into 12 top concepts:
-    581478 "Ambulance Visit"
-    38004193 "Case Management Visit"
-    262 "Emergency Room and Inpatient Visit"
-    9203 "Emergency Room Visit"
-    581476 "Home Visit"
-    38004311 "Inpatient Hospice"
-    9201 "Inpatient Visit"
-    32036 "Laboratory Visit"
-    42898160 "Non-hospital institution Visit"
-    9202 "Outpatient Visit"
-Note that there is a combined "ER and Inpatient Visit" because it is close to impossible to separate the two in many EHR system.|
-2|The relationship between a disease episode and treatment episodes can be represented by the self-referencing foreign key column EPISODE.episode_parent_id.|
-3|A treatment EPISODE can be delivered at regular intervals, cycles or fractions.  The parent-child relationship between a treatment episode and its constituent treatment cycles can be represented by the self-referencing foreign key column EPISODE.episode_parent_id. |
-4|Some episodes may not have links to any underlying clinical events. For such episodes, the EPISODE_EVENT table is not populated.|
+2|Standard Episode Concepts are categorized by concept class:
+
+* Disease Episode
+ * 32528 "Disease First Occurrence"
+ * 32529 "Disease Recurrence"
+ * 32530 "Disease Remission"
+ * 32677 "Disease Progression"
+* Treatment Episode
+ * 32531 "Treatment Regimen"
+ * 32532 "Treatment Cycle"|
+3|The relationship between a disease episode and treatment episodes can be represented by the self-referencing foreign key column EPISODE.episode_parent_id.|
+4|A treatment EPISODE can be delivered at regular intervals, cycles or fractions.  The parent-child relationship between a treatment episode and its constituent treatment cycles can be represented by the self-referencing foreign key column EPISODE.episode_parent_id. |
+5|Some episodes may not have links to any underlying clinical events. For such episodes, the EPISODE_EVENT table is not populated.|
 
 
 
