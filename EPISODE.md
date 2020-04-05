@@ -20,7 +20,6 @@ No.| Convention Description|
 ------------------|--------------------------|
 1|Valid Episode Concepts belong to the 'Episode' domain.|
 1|Standard Visit Concepts are defined hierarchically, rolling up into 12 top concepts:
-
     581478 "Ambulance Visit"
     38004193 "Case Management Visit"
     262 "Emergency Room and Inpatient Visit"
@@ -31,7 +30,6 @@ No.| Convention Description|
     32036 "Laboratory Visit"
     42898160 "Non-hospital institution Visit"
     9202 "Outpatient Visit"
-
 Note that there is a combined "ER and Inpatient Visit" because it is close to impossible to separate the two in many EHR system.|
 2|The relationship between a disease episode and treatment episodes can be represented by the self-referencing foreign key column EPISODE.episode_parent_id.|
 3|A treatment EPISODE can be delivered at regular intervals, cycles or fractions.  The parent-child relationship between a treatment episode and its constituent treatment cycles can be represented by the self-referencing foreign key column EPISODE.episode_parent_id. |
