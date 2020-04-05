@@ -1,4 +1,4 @@
-The EPISODE table aggregates lower-level clinical events (VISIT_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, DEVICE_EXPOSURE) into a higher-level abstraction representing clinically and analytically relevant disease phases/outcomes and treatments.  The [EPISODE_EVENT](https://github.com/OHDSI/OncologyWG/wiki/EPISODE_EVENT) table connects qualifying clinical events (VISIT_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, DEVICE_EXPOSURE) to the appropriate EPISODE entry.  A EPISODE can be delivered at regular intervals, cycles or fractions.  The relationship between a disease episode and treatment episodes can be represented by the self-referencing foreign key column EPISODE.episode_parent_id.  The parent-child relationship between a treatment episode and its constituent treatment cycles can be represented by the self-referencing foreign key column EPISODE.episode_parent_id. 
+The EPISODE table aggregates lower-level clinical events (VISIT_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, DEVICE_EXPOSURE) into a higher-level abstraction representing clinically and analytically relevant disease phases/outcomes and treatments.  The [EPISODE_EVENT](https://github.com/OHDSI/OncologyWG/wiki/EPISODE_EVENT) table connects qualifying clinical events (VISIT_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, DEVICE_EXPOSURE) to the appropriate EPISODE entry. 
 
 Field Name| Required| Datatype| Field Description
 :------------------|:--------------------------|:------------|:--------------------
@@ -13,3 +13,14 @@ episode_object_concept_id|Yes|integer|A foreign key that refers to a concept ide
 episode_type_concept_id|Yes|integer|A foreign key to the predefined Concept identifier in the Standardized Vocabularies reflecting the source data from which the Episode was recorded, the level of standardization, and the type of occurrence. These belong to the 'Episode Type' vocabulary.
 episode_source_value|No|varchar(50)|The source code for the Episdoe as it appears in the source data. This code is mapped to a Standard Condition Concept in the Standardized Vocabularies and the original code is stored here for reference.
 episode_source_concept_id|No|integer|A foreign key to an Episode Concept that refers to the code used in the source.
+
+
+No.| Convention Description|
+------------------|--------------------------|
+1|Yes|
+
+
+**Conventions**
+* Some episodes may not have links to the underlying events. For such episodes, the EPISODE_EVENT table is not populated.
+
+ A EPISODE can be delivered at regular intervals, cycles or fractions.  The relationship between a disease episode and treatment episodes can be represented by the self-referencing foreign key column EPISODE.episode_parent_id.  The parent-child relationship between a treatment episode and its constituent treatment cycles can be represented by the self-referencing foreign key column EPISODE.episode_parent_id. 
