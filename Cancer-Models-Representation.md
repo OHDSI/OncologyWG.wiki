@@ -1,9 +1,9 @@
 ### Representation of Cancer Diagnosis
 
 The **Cancer Diagnostic Model in the OMOP vocabulary** is comprised of:
-* **Cancer diagnosis** (condition), a combination of histology (morphology) and topography (anatomic site). 
-* **Diagnostic schema**, a group of cancer diagnoses with similar diagnostic features.
-* **Diagnostic modifiers**, a set of diagnostic features that define a group of cancer diagnoses. These include stage, grade, laterality, genomic biomarkers, and other attributes. 
+* **Cancer diagnosis:**: (condition), a combination of histology (morphology) and topography (anatomic site). 
+* **Diagnostic schema**: a group of cancer diagnoses with similar diagnostic features.
+* **Diagnostic modifiers**: a set of diagnostic features that define a group of cancer diagnoses. These include stage, grade, laterality, genomic biomarkers, and other attributes. 
 
 ![CancerRepresenation](https://user-images.githubusercontent.com/57408355/76053847-9c1c5380-5f3c-11ea-8ac2-4efbcc4ee66e.png)
 
