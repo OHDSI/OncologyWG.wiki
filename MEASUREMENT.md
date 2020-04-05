@@ -23,5 +23,5 @@ Field|Required|Type|Description
 |measurement_source_concept_id|Yes|integer|A foreign key to a Concept in the Standard Vocabularies that refers to the code used in the source.|
 |unit_source_value|No|varchar(50)|The source code for the unit as it appears in the source data. This code is mapped to a standard unit concept in the Standardized Vocabularies and the original code is stored here for reference.|
 |value_source_value|No|varchar(50)|The source value associated with the content of the value_as_number or value_as_concept_id as stored in the source data.|
-|modifier_of_event_id|No|bigint|A foreign key to the record this measurement modifies|
-|modifier_of_field_concept_id|No|integer|The concept id for the field which modifier_of_event_id references|
+|modifier_of_event_id|No|bigint|A foreign key identifier to the event (e.g. condition, procedure, episode) record for which the modifier is recorded.|
+|modifier_of_field_concept_id|No|integer|The concept representing the table field concept that contains the value of the event id for which the modifier is recorded (e.g. Condition_Occurrence.condition_occurre nce_id).|
