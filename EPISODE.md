@@ -14,13 +14,12 @@ episode_type_concept_id|Yes|integer|A foreign key to the predefined Concept iden
 episode_source_value|No|varchar(50)|The source code for the Episdoe as it appears in the source data. This code is mapped to a Standard Condition Concept in the Standardized Vocabularies and the original code is stored here for reference.
 episode_source_concept_id|No|integer|A foreign key to an Episode Concept that refers to the code used in the source.
 
-
+*Conventions*
 No.| Convention Description|
 ------------------|--------------------------|
-1|Yes|
+1|Some episodes may not have links to the underlying events. For such episodes, the EPISODE_EVENT table is not populated.|
 
 
-**Conventions**
-* Some episodes may not have links to the underlying events. For such episodes, the EPISODE_EVENT table is not populated.
+
 
  A EPISODE can be delivered at regular intervals, cycles or fractions.  The relationship between a disease episode and treatment episodes can be represented by the self-referencing foreign key column EPISODE.episode_parent_id.  The parent-child relationship between a treatment episode and its constituent treatment cycles can be represented by the self-referencing foreign key column EPISODE.episode_parent_id. 
