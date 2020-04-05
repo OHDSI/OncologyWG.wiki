@@ -19,22 +19,7 @@ episode_source_concept_id|No|integer|A foreign key to an Episode Concept that re
 No.| Convention Description|
 ------------------|--------------------------|
 1|Valid Episode Concepts belong to the 'Episode' domain.|
-2|Standard Episode Concepts are categorized by concept class:<br>
-<ul>
-<li>Disease Episode
-  <ul>
-    <li>32528 "Disease First Occurrence"</li>
-    <li>32529 "Disease Recurrence"</li>
-    <li>32530 "Disease Remission"</li>
-    <li>32677 "Disease Progression"</li>
-  </ul>
-</li>
-<li>Treatment Episode
-  <ul>
-    <li>32531 "Treatment Regimen"</li>
-    <li>32532 "Treatment Cycle"</li>
-  </ul>
-</ul>|
+2|Standard Episode Concepts are categorized by concept class:<br><ul><li>Disease Episode<ul><li>32528 "Disease First Occurrence"</li><li>32529 "Disease Recurrence"</li><li>32530 "Disease Remission"</li><li>32677 "Disease Progression"</li></ul></li><li>Treatment Episode<ul><li>32531 "Treatment Regimen"</li><li>32532 "Treatment Cycle"</li></ul></ul>|
 3|The relationship between a disease episode and treatment episodes can be represented by the self-referencing foreign key column EPISODE.episode_parent_id.|
 4|A treatment EPISODE can be delivered at regular intervals, cycles or fractions.  The parent-child relationship between a treatment episode and its constituent treatment cycles can be represented by the self-referencing foreign key column EPISODE.episode_parent_id. |
 5|Some episodes may not have links to any underlying clinical events. For such episodes, the EPISODE_EVENT table is not populated.|
