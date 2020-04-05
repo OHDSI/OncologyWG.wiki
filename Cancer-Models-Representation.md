@@ -23,7 +23,10 @@ The **Cancer Diagnostic Model in the OMOP vocabulary** is comprised of:
 ***
 
 ### **Representation of Cancer Treatments**
-//ADD Details
+
+The **Cancer Treatment Model in the OMOP vocabulary** is comprised of:
+* **Cancer treatments** (procedure or regimen), higher-level concepts that raise above the transactional and observational details of treatment planning, treatment delivery, and treatment payment.  Treatment concepts attempt to capture the overall modality of therapeutic and diagnostic interventions.  
+* **Treatment modifiers**, a set of features that refine the description of the treatment. These include: the number of fractions, anatomical targe and the total dose in cGy for Radiation Therapy treatment; the extent of resection, surgical margins, and the number of regional lymph nodes examined.
 
 ### **Representation of Disease and Treatment Episodes**
 Clinically and analytically relevant representation of cancer diagnoses, treatments, and outcomes requires data abstraction. Examples include 'Disease First Occurrence', 'Disease Recurrence', 'Disease Remission', 'Disease Progression', 'Treatment Regimen, and 'Treatment Cycle'.
