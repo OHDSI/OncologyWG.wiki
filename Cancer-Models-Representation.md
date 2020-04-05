@@ -26,7 +26,7 @@ The **Cancer Diagnostic Model in the OMOP vocabulary** is comprised of:
 //ADD Details
 
 ### **Representation of Disease and Treatment Episodes**
-Clinically and analytically relevant representation of cancer diagnoses, treatments, and outcomes requires data abstraction. Examples include 'Disease First Occurrence', 'Disease Recurrence', 'Treatment Regimen, and 'Treatment Cycle'.
+Clinically and analytically relevant representation of cancer diagnoses, treatments, and outcomes requires data abstraction. Examples include 'Disease First Occurrence', 'Disease Recurrence', 'Disease Progression', 'Treatment Regimen, and 'Treatment Cycle'.
 
 
 
