@@ -42,7 +42,7 @@ Disease Remission
 ![trtEpisode](https://user-images.githubusercontent.com/57408355/76054102-82c7d700-5f3d-11ea-988b-82fec7919989.png)
 
 * **Episode modifiers**
-Episode modifiers are very similar to condition and procedure modifiers. For example, ‘First disease occurrence’ of ‘Carcinoma of breast’ will have stage, grade, and other attributes of the ‘Carcinoma of breast’. However, these will be clean modifiers.
+Episode modifiers are very similar to condition and procedure modifiers. For example, ‘First disease occurrence’ of ‘Carcinoma of breast’ will have stage, grade, and other attributes of the ‘Carcinoma of breast’.
  
 * **Connection between episodes and lower level events** (e.g. conditions, procedures, drugs) are represented in the linking Episode_Event table. In this table: event_id contains value of the respective lower level event (e.g. condition_occurrence_id) and ;episode_event_field_concept_id field contains concept for the corresponding field (e.g. concept ID 1147127 for ‘condition_occurrence_id field’).
 
@@ -50,7 +50,7 @@ Episode modifiers are very similar to condition and procedure modifiers. For exa
 
 * **Episode derivation** may be accomplished by
   * Direct extraction from the source data (e.g. first disease occurrence extracted from Tumor Registry)  
-  * Algorithmic derivation from the lower level events (e.g. conditions, procedures, drugs) post ETL into OMOP CDM
+  * Algorithmic derivation from the lower-level events (e.g. conditions, procedures, drugs) post ETL into OMOP CDM
 
 //TO DO Link to Extraction of First Disease Occurrence and First Treatment Course from Tumor Registry
 
