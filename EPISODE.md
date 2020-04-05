@@ -19,8 +19,7 @@ episode_source_concept_id|No|integer|A foreign key to an Episode Concept that re
 No.| Convention Description|
 ------------------|--------------------------|
 1|Valid Episode Concepts belong to the 'Episode' domain.|
-1|
-Standard Visit Concepts are defined hierarchically, rolling up into 12 top concepts:
+1|Standard Visit Concepts are defined hierarchically, rolling up into 12 top concepts:
 
     581478 "Ambulance Visit"
     38004193 "Case Management Visit"
