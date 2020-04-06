@@ -39,9 +39,9 @@ The [OHDSI Oncology Development subgroup](https://github.com/OHDSI/OncologyWG/wi
 * Mapping of ICDO-3 site and histology and diagnosis dates present in NAACCR data to insert low-level cancer diagnoses into the CONDITION_OCCURRENCE table and 'Disease First Occurrence' disease episodes into the EPISODE table.
 * Mapping of NAACCR staging and prognostic factors present in NAACCR data to insert low-level diagnostic modifiers into the MEASUREMENT table and episode modifiers into the MEASUREMENT table for the 'Disease First Occurrence' disease episodes it inserts into the EPISODE table.
 * Mapping of NAACCR treatment variables and treatment dates present in NAACCR data to insert low-level treatments into the PROCEDURE_OCCURRENCE and DRUG_EXPOSURE tables and 'Treatment Regimen' treatment episodes into the EPISODE table.  For surgical and radiation therapy treatments, the script places NAACCR item code values into the EPISODE.episode_object_concept_id column.  For drug treatments, the script places into the EPISODE.episode_object_concept_id column mappings from non-standard NAACCR items code values to Hemonc.org 'Modality' concepts:
- * 35803401 Chemotherapy
- * 35803410 Immunotherapy
- * 35803407 Hormonotherapy
+  * 35803401 Chemotherapy
+  * 35803410 Immunotherapy
+  * 35803407 Hormonotherapy
 
 #### Requirements
 1. OHDSI CDM v5.31 instaled | [link](https://github.com/OHDSI/CommonDataModel/releases/tag/v5.3.1)
