@@ -57,7 +57,7 @@ The [OHDSI Oncology Development Subgroup](https://github.com/OHDSI/OncologyWG/wi
 #### Populate the NAACCR_DATA_POINTS Input Format
 The NAACCR data dictionary format is natively a flat or pivoted format.  NAACCR data is not normally stored in an EAV structure.  NAACCR data is normally available to ETL developers in either the native NAACCR fixed-width file format or in a custom relational structure determined by local tumor registry software.  Currently, the OHDSI Oncology Development Subgroup supports two methods to convert and populate the NAACCR_DATA_POINTS input format from native NAACCR data.
 1. Transforming the NAACCR fixed-width flat-file format.
-    - The OHDSI Oncology Development Subgroup has developed an R package to parse NAACCR flat-file format v15-18 and ingest it into your database.  See [here](https://github.com/OHDSI/OncologyWG/tree/master/NaaccrParser) for the package and instructions.
+    - The OHDSI Oncology Development Subgroup has developed an R package to parse NAACCR flat-file format v15-18 and ingest it into the NAACCR_DATA_POINTS input format.  See [here](https://github.com/OHDSI/OncologyWG/tree/master/NaaccrParser) for the package and instructions.
 2. Transforming the relational model of Elekta METRIQ (the most popular tumor registry software).
     -  Contact the co-lead of the OHDSI Oncology Development Subgroup Michael Gurley [m-gurley@northwestern.edu](mailto:m-gurley@northwestern.edu) to receive access to the Elekta METRIQ transformation script. The OHDSI Oncology Development Subgroup cannot open source Elekta METRIQ transformation script because the script references Elekta METRIQ's proprietary data model.
 
