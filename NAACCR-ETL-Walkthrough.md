@@ -30,6 +30,10 @@ The NAACCR data dictionary format is a question/answer or entity/attribute/value
 * De novo definition of data points.
 * Sourcing of data points from existing standard bodies: cancer diagnosis (site/histology) from [ICDO-3 via WHO](https://www.who.int/classifications/icd/adaptations/oncology/en/); staging variables and values from [AJCC](https://cancerstaging.org/Pages/default.aspx).
 
+The NAACCR data dictionary format and its source ICDO-3 vocabulary have been ingested into the OMOP vocabulary.  See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR) for details of how the  NAACCR dictionary format was ingested into the OMOP vocabulary tables.
+See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR) for details of how the ICDO-3 vocabulary was ingested into the OMOP vocabulary tables.
+
+
 
 #### Requirements
 1. OHDSI CDM v5.31 instaled | [link](https://github.com/OHDSI/CommonDataModel/releases/tag/v5.3.1)
