@@ -34,13 +34,14 @@ The NAACCR data dictionary format and the source ICDO-3 vocabulary have been ing
 See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR) for details of how the ICDO-3 vocabulary has been ingested into the OMOP vocabulary tables.  Presently, only the source AJCC Staging Edition 7 vocabulary has been ingested into the OMOP vocabulary tables.  The OHDSI vocabulary team is working with AJCC to cover AJCC Edition 8 and prior editions.
 
 ### NAACCR ETL
-The [OHDSI Oncology Development subgroup](https://github.com/OHDSI/OncologyWG/wiki#subgroups--meeting-schedule) has created a standardized ETL to ingest NAACCR data dictionary into the Oncology CDM Extension.  The ETL is a SQL script that assumes your NAACCR data dictionary data has been transformed into a common entity/attribute/value input format.  The SQL script uses the common NAACCR data dictionary input format in conjunction with the ICDO-3, NAACCR, and Hemonc.org vocabularies to perform the following tasks:
+The [OHDSI Oncology Development subgroup](https://github.com/OHDSI/OncologyWG/wiki#subgroups--meeting-schedule) has created a standardized ETL to ingest NAACCR data into the Oncology CDM Extension.  The ETL is a SQL script that assumes your NAACCR data has been transformed into a common entity/attribute/value input format.  The SQL script uses the common NAACCR data dictionary input format in conjunction with the ICDO-3, NAACCR, and Hemonc.org vocabularies within the OMOP vocabulary table to perform the following tasks:
 
-* Mapping of ICDO-3 site and histology to insert low-level conditions in the CONDITION_OCCURRENCE table and 'Disease First Occurrence' disease episodes in the EPISODE table.
-* Mapping of 
-
- SQL to allow it to be translated via the [SqlRender](https://github.com/OHDSI/SqlRender) OHDSI package. 
-
+* Mapping of ICDO-3 site and histology and diagnosis dates present in NAACCR data to insert low-level cancer diagnoses into the CONDITION_OCCURRENCE table and 'Disease First Occurrence' disease episodes into the EPISODE table.
+* Mapping of NAACCR staging and prognostic factors present in NAACCR data to insert low-level diagnostic modifiers into the MEASUREMENT table and episode modifiers into the MEASUREMENT table for the 'Disease First Occurrence' disease episodes it inserts into the EPISODE table.
+* Mapping of NAACCR treatment variables and treatment dates present in NAACCR data to insert low-level treatments into the PROCEDURE_OCCURRENCE and DRUG_EXPOSURE tables and 'Treatment Regimen' treatment episodes into the EPISODE table.  For surgical and radiation therapy treatments, the script places NAACCR item code values into the EPISODE.episode_object_concept_id column.  For drug treatments, the script places into the EPISODE.episode_object_concept_id column mappings from non-standard NAACCR items code values to Hemonc.org 'Modality' concepts:
+ * 35803401 Chemotherapy
+ * 35803410 Immunotherapy
+ * 35803407 Hormonotherapy
 
 #### Requirements
 1. OHDSI CDM v5.31 instaled | [link](https://github.com/OHDSI/CommonDataModel/releases/tag/v5.3.1)
