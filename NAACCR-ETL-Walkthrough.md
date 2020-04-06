@@ -39,7 +39,7 @@ The Hemonc.org oncology drug regimen ontology has been ingested into the OMOP vo
 * See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:HemOnc) for details of how the  Hemonc.org oncology drug regimen ontology has been ingested into the OMOP vocabulary tables.
 
 ### NAACCR ETL
-The [OHDSI Oncology Development subgroup](https://github.com/OHDSI/OncologyWG/wiki#subgroups--meeting-schedule) has created a standardized ETL to ingest NAACCR data into the Oncology CDM Extension.  The ETL is a SQL script that assumes your NAACCR data has been transformed into a common EAV input format.  The SQL script uses the common NAACCR data dictionary input format in conjunction with the ICDO-3, NAACCR, and Hemonc.org vocabularies within the OMOP vocabulary tables to perform the following tasks:
+The [OHDSI Oncology Development Subgroup](https://github.com/OHDSI/OncologyWG/wiki#subgroups--meeting-schedule) has created a standardized ETL to ingest NAACCR data into the Oncology CDM Extension.  The ETL is a SQL script that assumes your NAACCR data has been transformed into a common EAV input format.  The SQL script uses the common NAACCR data dictionary input format in conjunction with the ICDO-3, NAACCR, and Hemonc.org vocabularies within the OMOP vocabulary tables to perform the following tasks:
 
 * Mapping of ICDO-3 site and histology and diagnosis dates present in NAACCR data to insert low-level cancer diagnoses into the CONDITION_OCCURRENCE table and 'Disease First Occurrence' disease episodes into the EPISODE table.
 * Mapping of NAACCR staging and prognostic factors present in NAACCR data to insert low-level diagnostic modifiers into the MEASUREMENT table pointing to the CONDITION_OCCURRENCE table and episode modifiers into the MEASUREMENT table pointing to the 'Disease First Occurrence' disease episode it inserts into the EPISODE table.
@@ -54,19 +54,12 @@ The [OHDSI Oncology Development subgroup](https://github.com/OHDSI/OncologyWG/wi
 2. Install the common NAACCR data dictionary input format: NAACCR_DATA_POINTS. See DDL [here](https://github.com/OHDSI/OncologyWG/blob/master/etl/naaccr_etl_input_format_ddl.sql). 
 3. Install an ancillary provenance table to aid data quality checks: CDM_SOURCE_PROVENANCE.  See DDL [here](https://github.com/OHDSI/OncologyWG/blob/master/etl/cdm_source_provenance.sql)
 
-#### Populate the NAACCR_DATA_POINTS input format
-The NAACCR data dictionary format is natively a flat or pivoted format.  NAACCR data is not normally stored in EAV structure.  Normally, it is available to ETL developers in either the native NAACCR fixed-width 
-
-Currently, there are two supported methods to populate the NAACCR_DATA_POINTS table:
-1. Using NAACCR fixed-width flat file format as source
-    - We've provided an R package to parse NAACCR v15-18 and ingest it into your database | [link](https://github.com/OHDSI/OncologyWG/tree/master/NaaccrParser)
-2. Using EHR data
-    - (TODO) If using METRIQ data model, contact Michael Gurley to pursue get access... (?)
-
-
-####  Format source data
-// TODO : description (or link to) of two step process, eav / naaccr_data_points usage, etc
-
+#### Populate the NAACCR_DATA_POINTS Input Format
+The NAACCR data dictionary format is natively a flat or pivoted format.  NAACCR data is not normally stored in an EAV structure.  NAACCR data is normally available to ETL developers in either the native NAACCR fixed-width file format or in a custom relational structure determined by local tumor registry software.  Currently, the OHDSI Oncology Development Subgroup supports two methods to convert and populate the NAACCR_DATA_POINTS input format from native NAACCR data.
+1. Transforming the NAACCR fixed-width flat-file format.
+    - The OHDSI Oncology Development Subgroup has developed an R package to parse NAACCR flat-file format v15-18 and ingest it into your database.  See [here](https://github.com/OHDSI/OncologyWG/tree/master/NaaccrParser) for the package and instructions.
+2. Transforming the relational model of Elekta METRIQ (the most popular tumor registry software).
+    -  Contact the co-lead of the OHDSI Oncology Development Subgroup Michael Gurley [m-gurley@northwestern.edu](mailto:m-gurley@northwestern.edu) to receive access to the Elekta METRIQ transformation script. The OHDSI Oncology Development Subgroup cannot open source Elekta METRIQ transformation script because the script references Elekta METRIQ's proprietary data model.
 
 #### SQL ETL
 // TODO: short description 
