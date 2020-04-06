@@ -26,12 +26,14 @@ Vocabularies
 
 NAACCR ETL
 
+ [NAACCR ETL Walkthrough](ETL-Walkthrough#Walkthrough)
+
  Crosswalk to OMOP
   * [Clinical Events](naaccr-crosswalk#Crosswalk-between-NAACCR-and-OMOP)
   * [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
   * [Treatment Episodes](TreatmentEpisodes)
   
- [ETL Walkthrough](ETL-Walkthrough#Walkthrough)
+ 
 
 
 ### [Analysis](Analysis)
