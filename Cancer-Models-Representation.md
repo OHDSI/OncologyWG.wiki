@@ -27,7 +27,7 @@ The **Cancer Diagnostic Model in the OMOP vocabulary** is comprised of:
 The **Cancer Treatment Model in the OMOP vocabulary** is comprised of:
 * **Cancer treatments**: a higher-level procedure or regimen concept that raises above the transactional and observational details of treatment planning, treatment delivery, and treatment billing.  Cancer treatment concepts attempt to capture the overall modality of a therapeutic or diagnostic intervention.  
 * **Treatment modifiers**: a set of features that refine the description of a cancer treatment. These include: 
-'Number of Fractions', 'Radiation Primary Treatment Volume', 'Total Dose' and other attributes of a radiation therapy treatment.
+'Number of Fractions', 'Radiation Primary Treatment Volume', 'Total Dose' and other attributes of a radiation therapy treatment; 'Lymph nodes examined', 'Surgical Margins' and other attributes of a surgery.
 
 
 the number of fractions, anatomical target and the total dose in cGy for a radiation therapy treatment; the extent of resection, surgical margins, and the number of regional lymph nodes examined for a surgical treatment.
