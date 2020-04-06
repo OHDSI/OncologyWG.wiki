@@ -28,6 +28,12 @@ The **Cancer Treatment Model in the OMOP vocabulary** is comprised of:
 * **Cancer treatments**: a higher-level procedure or regimen concept that raises above the transactional and observational details of treatment planning, treatment delivery, and treatment payment.  Cancer treatment concepts attempt to capture the overall modality of a therapeutic or diagnostic intervention.  
 * **Treatment modifiers**: a set of features that refine the description of a cancer treatment. These include: the number of fractions, anatomical target and the total dose in cGy for a radiation therapy treatment; the extent of resection, surgical margins, and the number of regional lymph nodes examined for a surgical treatment.
 
+
+### **Cancer Diagnosis representation in the OMOP CDM:**
+
+* **Cancer diagnosis** is stored in the CONDITION_OCCURRENCE table.
+* **Diagnostic modifiers** are stored in the MEASUREMENT table. They are explicitly linked to the cancer diagnosis record in the CONDITION_OCCURRENCE via the columns MEASUREMENT.modifier_of_event_id and MEASUREMENT.modifier_of_field_concept_id: MEASUREMENT.modifier_of_event_id contains value of the respective condition_occurrence_id. MEASUREMENT.modifier_of_field_concept_id contains the concept for the condition_occurrence_id field (1147127).
+
 ### **Representation of Disease and Treatment Episodes**
 Clinically and analytically relevant representation of cancer diagnoses, treatments, and outcomes requires data abstraction. Examples include 'Disease First Occurrence', 'Disease Recurrence', 'Disease Remission', 'Disease Progression', 'Treatment Regimen, and 'Treatment Cycle'.
 
