@@ -15,7 +15,7 @@
 * Treatment-1st Course
 * Follow-up/Recurrence/Death
 
-NAACR data is generally considered a gold-standard source for the following areas:
+NAACCR data is generally considered a gold-standard source for the following areas:
 
 * Fine-grained first occurrence cancer diagnosis date and characterization via the collection of ICDO-3 site/histology. 
 * Detailed staging and prognostic factors (clinical and pathological TNM Staging, grade, lymphatic invasion, biomarkers, and other data points) curated from oncology progress notes and pathology reports that are not normally discretely captured in EHRs and or claims databases.
