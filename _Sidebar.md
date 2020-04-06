@@ -23,11 +23,10 @@ Vocabularies
  - [Nebraska Lexicon](https://github.com/OHDSI/OncologyWG/wiki/Nebraska-Lexicon)
 
 ### ETL
-
  * [Populating the OMOP Oncology Extension](Populating-the-OMOP-Oncology-Extension)
- ** NACCR ETL
-   *** [NAACCR ETL Walkthrough](ETL-Walkthrough#Walkthrough) 
-   *** Crosswalk to OMOP
+   ** NACCR ETL
+     *** [NAACCR ETL Walkthrough](ETL-Walkthrough#Walkthrough) 
+     *** Crosswalk to OMOP
        **** [Clinical Events](naaccr-crosswalk#Crosswalk-between-NAACCR-and-OMOP)
        **** [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
        **** [Treatment Episodes](TreatmentEpisodes)
