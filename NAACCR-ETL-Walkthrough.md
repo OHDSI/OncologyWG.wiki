@@ -34,7 +34,7 @@ The NAACCR data dictionary format and the source ICDO-3 vocabulary have been ing
 See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR) for details of how the ICDO-3 vocabulary has been ingested into the OMOP vocabulary tables.  Presently, only the source AJCC Staging Edition 7 vocabulary has been ingested into the OMOP vocabulary tables.  The OHDSI vocabulary team is working with AJCC to cover AJCC Edition 8 and possibly prior editions.
 
 ### NAACCR ETL
-The [OHDSI Oncology Development subgroup](https://github.com/OHDSI/OncologyWG/wiki#subgroups--meeting-schedule) created a standardized ETL to ingest NAACCR data dictionary into the Oncology CDM Extension.
+The [OHDSI Oncology Development subgroup](https://github.com/OHDSI/OncologyWG/wiki#subgroups--meeting-schedule) has created a standardized ETL to ingest NAACCR data dictionary into the Oncology CDM Extension.
 
 
 #### Requirements
