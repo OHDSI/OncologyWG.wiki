@@ -32,7 +32,7 @@ The **Cancer Treatment Model in the OMOP vocabulary** is comprised of:
 
 ### **Cancer Treatment representation in the OMOP CDM**
 
-* **Cancer treatment** is stored in the PROCEDURE_OCCURRENCE table.
+* **Cancer treatment** is stored in the PROCEDURE_OCCURRENCE and EPISODE table.
 * **Treatment modifiers** are stored in the MEASUREMENT table. They are explicitly linked to the cancer treatment record in PROCEDURE_OCCURRENCE via the columns MEASUREMENT.modifier_of_event_id and MEASUREMENT.modifier_of_field_concept_id: MEASUREMENT.modifier_of_event_id contains value of the respective procedure_occurrence_id. MEASUREMENT.modifier_of_field_concept_id contains the concept for the procedure_occurrence_id field (1147084).
 
 ***
@@ -44,8 +44,8 @@ Clinically and analytically relevant representation of cancer diagnoses, treatme
 
 **Disease and treatment episodes** are represented in the EPISODE table.  [See the definition of the EPISODE table here.](https://github.com/OHDSI/OncologyWG/wiki/Episode)
 
-***
-//Detailed explanation of concepts, parent episode, episode number.
+** The relationship between a disease episode and treatment episodes can be represented by the self-referencing foreign key column EPISODE.episode_parent_id.|
+** A treatment EPISODE can be delivered at regular intervals, cycles or fractions.  The parent-child relationship between a treatment episode and its constituent treatment cycles can be represented by the self-referencing foreign key column EPISODE.episode_parent_id. |
 
 ![trtEpisode](https://user-images.githubusercontent.com/57408355/76054102-82c7d700-5f3d-11ea-988b-82fec7919989.png)
 
