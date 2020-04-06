@@ -25,7 +25,7 @@ Vocabularies
 ### ETL
  * [Populating the OMOP Oncology Extension](Populating-the-OMOP-Oncology-Extension)
  * NAACCR Tumor Registry
-   * [Walkthrough](ETL-Walkthrough#Walkthrough) 
+   * [Walkthrough](NAACCR-ETL-Walkthrough) 
     * [Clinical Events](naaccr-crosswalk#Crosswalk-between-NAACCR-and-OMOP)
     * [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
     * [Treatment Episodes](NAACCR-Treatment-Episodes)
