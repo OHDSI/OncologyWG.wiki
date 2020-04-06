@@ -48,7 +48,7 @@ The [OHDSI Oncology Development Subgroup](https://github.com/OHDSI/OncologyWG/wi
   * 35803410 Immunotherapy
   * 35803407 Hormonotherapy
 * Mapping of NAACCR treatment attribute variables present in NAACCR data to insert low-level treatment modifiers into the MEASUREMENT table pointing to the PROCEDURE_OCCURENECE table and episode modifiers into the MEASUREMENT table pointing to the 'Treatment Regimen' treatment episodes it inserts into the EPISODE table.
-* Inserting persons into the PERSON table if no such person_id exists PERSON table.  The ETL will also insert an entry in the OBSERVATION_PERIOD table based on survival variables present in the NAACCR data.  This is to help support the strategy of ETLing data into the Oncology CDM Extension tables in a satellite OMOP CDM instance and merging the data into a main OMOP CDM instance.
+* Inserting persons into the PERSON table if no such person_id exists in the PERSON table.  The ETL will also insert an entry in the OBSERVATION_PERIOD table based on survival variables present in the NAACCR data.  This is to help support the strategy of ETLing data into the Oncology CDM Extension tables in a satellite OMOP CDM instance and merging the data into a main OMOP CDM instance.
 * Inserting a date entry in the DEATH table if the death variable present in the NAACCR data indicates that the patient is deceased.  If prior information in the DEATH table conflicts with death data present in the NAACCR data the ETL refrains from updating the DEATH table.  
 * Updates the OBSERVATION_PERIOD.observation_period_start_date and OBSERVATION_PERIOD.observation_period_end_date for patients that have survival variables present in the NAACCR data that indicate longer survival.
 
