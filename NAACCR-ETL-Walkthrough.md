@@ -10,7 +10,7 @@
 
 The NAACCR data dictionary format is a question/answer or entity/attribute/value format that mixes:
 * De novo definition of data points.
-* Sourcing of data points from existing standard bodies: cancer diagnosis (site/histolgoy) from ([ICDO-3 from WHO](https://www.who.int/classifications/icd/adaptations/oncology/en/); staging variables and values from [AJCC](https://cancerstaging.org/Pages/default.aspx),
+* Sourcing of data points from existing standard bodies: cancer diagnosis (site/histolgoy) from ([ICDO-3 from WHO](https://www.who.int/classifications/icd/adaptations/oncology/en/); staging variables and values from [AJCC](https://cancerstaging.org/Pages/default.aspx).
 
 
 #### Requirements
