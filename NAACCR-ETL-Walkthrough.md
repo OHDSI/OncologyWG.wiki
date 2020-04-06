@@ -49,21 +49,24 @@ The [OHDSI Oncology Development subgroup](https://github.com/OHDSI/OncologyWG/wi
   * 35803407 Hormonotherapy
 * Mapping of NAACCR treatment attribute variables present in NAACCR data to insert low-level treatment modifiers into the MEASUREMENT table pointing to the PROCEDURE_OCCURENECE table and episode modifiers into the MEASUREMENT table pointing to the 'Treatment Regimen' treatment episodes it inserts into the EPISODE table.
 
+#### NAACCR ETL Installation
+1. Install the Oncology CDM Extension.  See [here](https://github.com/OHDSI/OncologyWG/wiki/Oncology-CDM-Extension-Installation).
+2. Install the common NAACCR data dictionary input format: NAACCR_DATA_POINTS. See DDL [here](https://github.com/OHDSI/OncologyWG/blob/master/etl/naaccr_etl_input_format_ddl.sql). 
+3. Install an ancillary provenance table to aid data quality checks: CDM_SOURCE_PROVENANCE.  See DDL [here](https://github.com/OHDSI/OncologyWG/blob/master/etl/cdm_source_provenance.sql)
 
-#### Requirements
-1. OHDSI CDM v5.31 instaled | [link](https://github.com/OHDSI/CommonDataModel/releases/tag/v5.3.1)
-2. Oncology Module CDM Extension installed | [link](https://github.com/OHDSI/OncologyWG/wiki/CDM-Extension)
-####  Prepare database
-1. Create NAACCR_DATA_POINTS table | [link](https://github.com/OHDSI/OncologyWG/blob/master/etl/naaccr_etl_input_format_ddl.sql)
-2. Create CDM_SOURCE_PROVENANCE table | [link](https://github.com/OHDSI/OncologyWG/blob/master/etl/cdm_source_provenance.sql)
-####  Format source data
-// TODO : description (or link to) of two step process, eav / naaccr_data_points usage, etc
+#### Populate the NAACCR_DATA_POINTS input format
+The NAACCR data dictionary format is natively a flat or pivoted format.  NAACCR data is not normally stored in EAV structure.  Normally, it is available to ETL developers in either the native NAACCR fixed-width 
 
-Currently there are two supported methods:
+Currently, there are two supported methods to populate the NAACCR_DATA_POINTS table:
 1. Using NAACCR fixed-width flat file format as source
     - We've provided an R package to parse NAACCR v15-18 and ingest it into your database | [link](https://github.com/OHDSI/OncologyWG/tree/master/NaaccrParser)
 2. Using EHR data
     - (TODO) If using METRIQ data model, contact Michael Gurley to pursue get access... (?)
+
+
+####  Format source data
+// TODO : description (or link to) of two step process, eav / naaccr_data_points usage, etc
+
 
 #### SQL ETL
 // TODO: short description 
