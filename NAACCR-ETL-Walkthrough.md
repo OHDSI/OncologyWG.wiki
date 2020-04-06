@@ -51,8 +51,12 @@ The [OHDSI Oncology Development Subgroup](https://github.com/OHDSI/OncologyWG/wi
 
 #### NAACCR ETL Installation
 1. Install the Oncology CDM Extension.  See [here](https://github.com/OHDSI/OncologyWG/wiki/Oncology-CDM-Extension-Installation).
-2. Install the common NAACCR data dictionary input format: NAACCR_DATA_POINTS. See DDL [here](https://github.com/OHDSI/OncologyWG/blob/master/etl/naaccr_etl_input_format_ddl.sql). 
-3. Install an ancillary provenance table to aid data quality checks: CDM_SOURCE_PROVENANCE.  See DDL [here](https://github.com/OHDSI/OncologyWG/blob/master/etl/cdm_source_provenance.sql)
+2. Install the common NAACCR data dictionary input format: NAACCR_DATA_POINTS. 
+[See NAACCR_DATA_POINTS DDL here.](https://github.com/OHDSI/OncologyWG/tree/master/etl)
+
+See DDL [here](https://github.com/OHDSI/OncologyWG/blob/master/etl/naaccr_etl_input_format_ddl.sql). 
+3. Install an ancillary provenance table to aid data quality checks: CDM_SOURCE_PROVENANCE.
+[See CDM_SOURCE_PROVENANCE DDL here.](https://github.com/OHDSI/OncologyWG/blob/master/etl/cdm_source_provenance.sql)
 
 #### Populate the NAACCR_DATA_POINTS Input Format
 The NAACCR data dictionary format is natively a flat or pivoted format.  NAACCR data is not normally stored in an EAV structure.  NAACCR data is normally available to ETL developers in either the native NAACCR fixed-width file format or in a custom relational structure determined by local tumor registry software.  Currently, the OHDSI Oncology Development Subgroup supports two methods to convert and populate the NAACCR_DATA_POINTS input format from native NAACCR data.  
