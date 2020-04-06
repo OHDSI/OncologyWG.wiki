@@ -31,7 +31,7 @@ Vocabularies
     * [Treatment Episodes](NAACCR-Treatment-Episodes)
     * [Survival and Death](NAACCR-Survival-and-Death)
  * EHR and Claims 
-   * [Treatment Episode Regimens Derivation](TreatmentEpisodes)
+   * [Treatment Episodes (Regimen Derivation)](TreatmentEpisodes)
   
 ### [Analysis](Analysis)
 
