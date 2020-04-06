@@ -28,7 +28,8 @@ Vocabularies
    * [Walkthrough](ETL-Walkthrough#Walkthrough) 
     * [Clinical Events](naaccr-crosswalk#Crosswalk-between-NAACCR-and-OMOP)
     * [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
-    * [Treatment Episodes](TreatmentEpisodes)
+    * [Treatment Episodes](NAACCR-Treatment-Episodes)
+    * [Death ans Survival](NAACCR-Death-and-Survival)
  * EHR and Claims 
    * [Treatment Episode Regimens Derivation](TreatmentEpisodes)
   
