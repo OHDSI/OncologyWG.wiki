@@ -33,7 +33,7 @@ The NAACCR data dictionary format is a question/answer or entity/attribute/value
 The NAACCR data dictionary format and the source ICDO-3 vocabulary have been ingested into the OMOP vocabulary.  
 * See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR) for details of how the  NAACCR dictionary format has been ingested into the OMOP vocabulary tables.
 * See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR) for details of how the ICDO-3 vocabulary has been ingested into the OMOP vocabulary tables.
-*Presently, only the source AJCC Staging Edition 7 vocabulary has been ingested into the OMOP vocabulary tables.  The OHDSI vocabulary team is working with AJCC to cover AJCC Edition 8 and prior editions.
+* Presently, only the source AJCC Staging Edition 7 vocabulary has been ingested into the OMOP vocabulary tables.  The OHDSI vocabulary team is working with AJCC to cover AJCC Edition 8 and prior editions.
 * The Hemonc.org oncology drug regimen ontology has been ingested into the OMOP vocabulary.  Some treatment NAACCR item coded values need to be mapped Hemongo.org 'Modality' concepts. 
 See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:HemOnc) for details of how the  Hemonc.org oncology drug regimen ontology has been ingested into the OMOP vocabulary tables.
 
