@@ -45,7 +45,7 @@ Clinically and analytically relevant representation of cancer diagnoses, treatme
 * **Disease and treatment episodes** are represented in the EPISODE table.  [See the definition of the EPISODE table here.](https://github.com/OHDSI/OncologyWG/wiki/Episode)
 * Standard Episode Concepts are categorized by concept class:
   * Disease Episode
-    * "Disease First Occurrence"
+    * 32528 "Disease First Occurrence"
     * 32529 "Disease Recurrence"
     * 32530 "Disease Remission"
     * 32677 "Disease Progression"
