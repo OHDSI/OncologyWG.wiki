@@ -1,6 +1,12 @@
 ### NAACCR Data Dictionary
 
-[NAACCR (North American Association of Central Cancer Registries)](https://www.naaccr.org/) is the organization that governs the [data dictionary](http://datadictionary.naaccr.org/) format that is used to standardize the encoding and transmission of tumor registry data in the United States.  The NAACCR data dictionary format most importantly covers the following areas:
+[NAACCR (North American Association of Central Cancer Registries)](https://www.naaccr.org/) is the organization that governs the [data dictionary](http://datadictionary.naaccr.org/) format that is used to standardize the encoding and transmission of tumor registry data in the United States.  The NAACCR data dictionary standard is used by multiple tumor registry aggregators:
+
+* [Surveillance, Epidemiology, and End Results (SEER)](https://seer.cancer.gov/)
+* [National Cancer Database from the American College of Surgeons](https://www.facs.org/quality-programs/cancer/ncdb)
+* Individual state tumor registry governing bodies.
+
+ The NAACCR data dictionary format most importantly covers the following areas:
 
 * Demographics
 * Cancer Identification 
