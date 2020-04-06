@@ -35,6 +35,8 @@ The **Cancer Treatment Model in the OMOP vocabulary** is comprised of:
 * **Cancer diagnosis** is stored in the CONDITION_OCCURRENCE table.
 * **Diagnostic modifiers** are stored in the MEASUREMENT table. They are explicitly linked to the cancer diagnosis record in the CONDITION_OCCURRENCE via the columns MEASUREMENT.modifier_of_event_id and MEASUREMENT.modifier_of_field_concept_id: MEASUREMENT.modifier_of_event_id contains value of the respective condition_occurrence_id. MEASUREMENT.modifier_of_field_concept_id contains the concept for the condition_occurrence_id field (1147127).
 
+***
+
 ### **Representation of Disease and Treatment Episodes**
 Clinically and analytically relevant representation of cancer diagnoses, treatments, and outcomes requires data abstraction. Examples include 'Disease First Occurrence', 'Disease Recurrence', 'Disease Remission', 'Disease Progression', 'Treatment Regimen, and 'Treatment Cycle'.
 
