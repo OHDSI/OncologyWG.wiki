@@ -24,7 +24,7 @@ NAACCR data is generally considered a gold-standard source for the following are
 
 NAACCR data is generally considered to be a valuable but not gold-standard source for the following area:
 
-* Disease outcomes: 'Disease Remission', 'Disease Recurrence', 'Disease Progression', and 'Disease Metastasis'.
+* **Disease outcomes**: 'Disease Remission', 'Disease Recurrence', 'Disease Progression', and 'Disease Metastasis'.
 
 The NAACCR data dictionary format is a question/answer or entity/attribute/value format that mixes:
 * De novo definition of data points.
