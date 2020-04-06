@@ -29,7 +29,7 @@ Vocabularies
     * [Clinical Events](naaccr-crosswalk#Crosswalk-between-NAACCR-and-OMOP)
     * [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
     * [Treatment Episodes](NAACCR-Treatment-Episodes)
-    * [Death ans Survival](NAACCR-Death-and-Survival)
+    * [Survival and Death](NAACCR-Survival-and-Death)
  * EHR and Claims 
    * [Treatment Episode Regimens Derivation](TreatmentEpisodes)
   
