@@ -9,8 +9,8 @@
 * Follow-up/Recurrence/Death
 
 The NAACCR data dictionary format is a question/answer or entity/attribute/value format that mixes:
-* De novo definition of data points across demographics, diagnosis, treatment and followup.
-* Sourcing of standards from other bodies ([ICDO-3 from WHO](https://www.who.int/classifications/icd/adaptations/oncology/en/) for cancer diagnosis and staging variables and values from [AJCC](https://cancerstaging.org/Pages/default.aspx)
+* De novo definition of data points.
+* Sourcing of data points from existing standard bodies: cancer diagnosis (site/histolgoy) from ([ICDO-3 from WHO](https://www.who.int/classifications/icd/adaptations/oncology/en/); staging variables and values from [AJCC](https://cancerstaging.org/Pages/default.aspx),
 
 
 #### Requirements
