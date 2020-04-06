@@ -24,7 +24,8 @@ Vocabularies
 
 ### ETL
  * [Populating the OMOP Oncology Extension](Populating-the-OMOP-Oncology-Extension)
-   * NACCR ETL
+ * NACCR ETL
+   * [NAACCR ETL Walkthrough](ETL-Walkthrough#Walkthrough) 
   
 ### [Analysis](Analysis)
 
