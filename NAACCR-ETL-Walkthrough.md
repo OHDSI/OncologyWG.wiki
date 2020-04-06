@@ -1,6 +1,7 @@
 ### NAACCR Data Dictionary
 
-[NAACCR (North American Association of Central Cancer Registries)](https://www.naaccr.org/) is the organization that governs the [data dictionary](http://datadictionary.naaccr.org/) format that is used to standardize the encoding and transmission of tumor registry data in the United States.  The NAACCR data dictionary standard is used by multiple tumor registry aggregators:
+[NAACCR (North American Association of Central Cancer Registries)](https://www.naaccr.org/) is the organization that governs the [data dictionary](http://datadictionary.naaccr.org/) format that is used to standardize the encoding and transmission of tumor registry data in the United States.  All healthcare facilities in the United States that diagnose or treat cancer patients are mandated to track and collect cancer data and submit it in the NAACCR data dictionary format for all first-course diagnosed/treated primary tumors.
+  The NAACCR data dictionary standard is used by multiple tumor registry aggregators:
 
 * [Surveillance, Epidemiology, and End Results (SEER)](https://seer.cancer.gov/)
 * [National Cancer Database from the American College of Surgeons](https://www.facs.org/quality-programs/cancer/ncdb)
@@ -14,11 +15,21 @@
 * Treatment-1st Course
 * Follow-up/Recurrence/Death
 
+NAACR data is generally considered a gold-standard source for the following areas:
+
+* Fine-grained first occurrence cancer diagnosis date and characterization via the collection of ICDO-3 site/histology. 
+* Detailed staging and prognostic factors (clinical and pathological TNM Staging, grade, lymphatic invasion, biomarkers, and other data points) curated from oncology progress notes and pathology reports that are not normally discretely captured in EHRs and or claims databases.
+* First-course treatment overall modality and high-value treatment modifiers.
+* Death and Survival.
+
+NAACCR data is generally considered to be a valuable but not gold-standard source for the following area:
+
+* Disease outcomes like 'Disease Remission', 'Disease Recurrence', 'Disease Progression', and 'Disease Metastasis'.
+
 The NAACCR data dictionary format is a question/answer or entity/attribute/value format that mixes:
 * De novo definition of data points.
 * Sourcing of data points from existing standard bodies: cancer diagnosis (site/histology) from [ICDO-3 via WHO](https://www.who.int/classifications/icd/adaptations/oncology/en/); staging variables and values from [AJCC](https://cancerstaging.org/Pages/default.aspx).
 
-All healthcare facilities with the United States that diagnose or treat cancer patients are mandated to track and collect cancer data and submit it in the NAACCR data dictionary format.
 
 #### Requirements
 1. OHDSI CDM v5.31 instaled | [link](https://github.com/OHDSI/CommonDataModel/releases/tag/v5.3.1)
