@@ -18,6 +18,7 @@ The NAACCR data dictionary format is a question/answer or entity/attribute/value
 * De novo definition of data points.
 * Sourcing of data points from existing standard bodies: cancer diagnosis (site/histology) from [ICDO-3 via WHO](https://www.who.int/classifications/icd/adaptations/oncology/en/); staging variables and values from [AJCC](https://cancerstaging.org/Pages/default.aspx).
 
+All healthcare facilities with the United States that diagnose or treat cancer patients are mandated to track and collect cancer data and submit it in the NAACCR data dictionary format.
 
 #### Requirements
 1. OHDSI CDM v5.31 instaled | [link](https://github.com/OHDSI/CommonDataModel/releases/tag/v5.3.1)
