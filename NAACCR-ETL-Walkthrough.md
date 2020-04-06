@@ -1,7 +1,17 @@
-
 ### Walkthrough
 
-[NAACCR (North American Association of Central Cancer Registries)](https://www.naaccr.org/) is the organization that governs the [data dictionary](http://datadictionary.naaccr.org/) format that is used to standardize the encoding and transmission of tumor registry data in the United States.  The NAACCR data dictionary format is a question/answer or entity/attribute/value format that mixes sourcing of standards from other bodies ([ICDO-3 from WHO](https://www.who.int/classifications/icd/adaptations/oncology/en/) for cancer diagnosis and staging variables and values from [AJCC](https://cancerstaging.org/Pages/default.aspx).
+[NAACCR (North American Association of Central Cancer Registries)](https://www.naaccr.org/) is the organization that governs the [data dictionary](http://datadictionary.naaccr.org/) format that is used to standardize the encoding and transmission of tumor registry data in the United States.  The NAACCR data dictionary format most importantly covers the following areas:
+
+* Demographics
+* Cancer Identification 
+* Stage/Prognostic Factors
+* Treatment-1st Course
+* Follow-up/Recurrence/Death
+
+The NAACCR data dictionary format is a question/answer or entity/attribute/value format that mixes:
+* De novo definition of data points across demographics, diagnosis, treatment and followup.
+* Sourcing of standards from other bodies ([ICDO-3 from WHO](https://www.who.int/classifications/icd/adaptations/oncology/en/) for cancer diagnosis and staging variables and values from [AJCC](https://cancerstaging.org/Pages/default.aspx)
+
 
 #### Requirements
 1. OHDSI CDM v5.31 instaled | [link](https://github.com/OHDSI/CommonDataModel/releases/tag/v5.3.1)
