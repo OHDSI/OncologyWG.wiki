@@ -50,8 +50,8 @@ Clinically and analytically relevant representation of cancer diagnoses, treatme
 ![trtEpisode](https://user-images.githubusercontent.com/57408355/76054102-82c7d700-5f3d-11ea-988b-82fec7919989.png)
 
 * **Episode modifiers**
-Episode modifiers are very similar to condition and procedure modifiers. For example, ‘First disease occurrence’ of ‘Carcinoma of breast’ will have stage, grade, and other attributes of the ‘Carcinoma of breast’.
- 
+Episode modifiers are very similar to condition and procedure modifiers. For example, a ‘Disease First Occurrence’ of ‘Carcinoma of breast’ can have stage, grade, and other attributes of the ‘Carcinoma of breast’.  A 'Treatment Regimen' of 'External beam, NOS' can have 'Number of Fractions', 'Radiation Primary Treatment Volume', 'Total Dose' and other attributes of 'External beam, NOS'.
+
 * **Connection between episodes and lower-level events** (e.g. conditions, procedures, drugs) are represented in the linking Episode_Event table. In this table: event_id contains value of the respective lower level event (e.g. condition_occurrence_id) and ;episode_event_field_concept_id field contains concept for the corresponding field (e.g. concept ID 1147127 for ‘condition_occurrence_id field’).
 
 ![EpisodeLowerlever](https://user-images.githubusercontent.com/57408355/76054164-c0c4fb00-5f3d-11ea-9a36-b873ed92cb94.png)
