@@ -32,7 +32,7 @@ The **Cancer Treatment Model in the OMOP vocabulary** is comprised of:
 
 ### **Cancer Treatment representation in the OMOP CDM**
 
-* **Cancer treatmt** is stored in the PROCEDURE_OCCURRENCE table.
+* **Cancer treatment** is stored in the PROCEDURE_OCCURRENCE table.
 * **Treatment modifiers** are stored in the MEASUREMENT table. They are explicitly linked to the cancer treatment record in PROCEDURE_OCCURRENCE via the columns MEASUREMENT.modifier_of_event_id and MEASUREMENT.modifier_of_field_concept_id: MEASUREMENT.modifier_of_event_id contains value of the respective procedure_occurrence_id. MEASUREMENT.modifier_of_field_concept_id contains the concept for the procedure_occurrence_id field (1147084).
 
 ***
