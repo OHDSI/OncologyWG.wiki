@@ -30,7 +30,7 @@ Vocabularies
     * [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
     * [Treatment Episodes](TreatmentEpisodes)
  * EHR and Claims 
-   * [Treatment Episodes Regimen Derivation](TreatmentEpisodes)
+   * [Treatment Episode Regimens Derivation](TreatmentEpisodes)
   
 ### [Analysis](Analysis)
 
