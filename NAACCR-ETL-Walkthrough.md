@@ -26,7 +26,7 @@ NAACCR data is generally considered to be a valuable but not gold-standard sourc
 
 * **Disease outcomes**: 'Disease Remission', 'Disease Recurrence', 'Disease Progression', and 'Disease Metastasis'.
 
-The NAACCR data dictionary format is a question/answer or entity/attribute/value format that mixes:
+The NAACCR data dictionary format is a question/answer or EAV format that mixes:
 * De novo definition of data points.
 * Sourcing of data points from existing standard bodies: cancer diagnosis (site/histology) from [ICDO-3 via WHO](https://www.who.int/classifications/icd/adaptations/oncology/en/); staging variables and values from [AJCC](https://cancerstaging.org/Pages/default.aspx).
 
@@ -39,7 +39,7 @@ The Hemonc.org oncology drug regimen ontology has been ingested into the OMOP vo
 * See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:HemOnc) for details of how the  Hemonc.org oncology drug regimen ontology has been ingested into the OMOP vocabulary tables.
 
 ### NAACCR ETL
-The [OHDSI Oncology Development subgroup](https://github.com/OHDSI/OncologyWG/wiki#subgroups--meeting-schedule) has created a standardized ETL to ingest NAACCR data into the Oncology CDM Extension.  The ETL is a SQL script that assumes your NAACCR data has been transformed into a common entity/attribute/value input format.  The SQL script uses the common NAACCR data dictionary input format in conjunction with the ICDO-3, NAACCR, and Hemonc.org vocabularies within the OMOP vocabulary tables to perform the following tasks:
+The [OHDSI Oncology Development subgroup](https://github.com/OHDSI/OncologyWG/wiki#subgroups--meeting-schedule) has created a standardized ETL to ingest NAACCR data into the Oncology CDM Extension.  The ETL is a SQL script that assumes your NAACCR data has been transformed into a common EAV input format.  The SQL script uses the common NAACCR data dictionary input format in conjunction with the ICDO-3, NAACCR, and Hemonc.org vocabularies within the OMOP vocabulary tables to perform the following tasks:
 
 * Mapping of ICDO-3 site and histology and diagnosis dates present in NAACCR data to insert low-level cancer diagnoses into the CONDITION_OCCURRENCE table and 'Disease First Occurrence' disease episodes into the EPISODE table.
 * Mapping of NAACCR staging and prognostic factors present in NAACCR data to insert low-level diagnostic modifiers into the MEASUREMENT table pointing to the CONDITION_OCCURRENCE table and episode modifiers into the MEASUREMENT table pointing to the 'Disease First Occurrence' disease episode it inserts into the EPISODE table.
