@@ -47,7 +47,7 @@ The [OHDSI Oncology Development subgroup](https://github.com/OHDSI/OncologyWG/wi
   * 35803401 Chemotherapy
   * 35803410 Immunotherapy
   * 35803407 Hormonotherapy
-* Mapping of NAACCR treatment attribute variables present in NAACCR data to insert low-level treatment modifiers into the MEASUREMENT table pointing to the PROCEDURE_OCCURENECE table and episode modifiers into the MEASUREMENT table for the 'Treatment Regimen' treatment episodes it inserts into the EPISODE table.
+* Mapping of NAACCR treatment attribute variables present in NAACCR data to insert low-level treatment modifiers into the MEASUREMENT table pointing to the PROCEDURE_OCCURENECE table and episode modifiers into the MEASUREMENT table pointing to the 'Treatment Regimen' treatment episodes it inserts into the EPISODE table.
 
 
 #### Requirements
