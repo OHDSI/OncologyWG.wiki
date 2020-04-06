@@ -58,9 +58,9 @@ The [OHDSI Oncology Development Subgroup](https://github.com/OHDSI/OncologyWG/wi
 The NAACCR data dictionary format is natively a flat or pivoted format.  NAACCR data is not normally stored in an EAV structure.  NAACCR data is normally available to ETL developers in either the native NAACCR fixed-width file format or in a custom relational structure determined by local tumor registry software.  Currently, the OHDSI Oncology Development Subgroup supports two methods to convert and populate the NAACCR_DATA_POINTS input format from native NAACCR data.  
 
 1. The OHDSI Oncology Development Subgroup has developed an R package to parse NAACCR flat-file format v15-18 and ingest it into the NAACCR_DATA_POINTS input format. 
- 1. See [here](https://github.com/OHDSI/OncologyWG/tree/master/NaaccrParser) for the package and instructions.
+    1. See [here](https://github.com/OHDSI/OncologyWG/tree/master/NaaccrParser) for the package and instructions.
 1. Transforming the relational model of Elekta METRIQ (the most popular tumor registry software).
- 1. Contact the co-lead of the OHDSI Oncology Development Subgroup Michael Gurley [m-gurley@northwestern.edu](mailto:m-gurley@northwestern.edu) to receive access to the Elekta METRIQ transformation script. The OHDSI Oncology Development Subgroup cannot open source Elekta METRIQ transformation script because the script references Elekta METRIQ's proprietary data model.
+   1. Contact the co-lead of the OHDSI Oncology Development Subgroup Michael Gurley [m-gurley@northwestern.edu](mailto:m-gurley@northwestern.edu) to receive access to the Elekta METRIQ transformation script. The OHDSI Oncology Development Subgroup cannot open source Elekta METRIQ transformation script because the script references Elekta METRIQ's proprietary data model.
 
 All methods of transforming the NAACCR data to the NAACCR_DATA_POINTS input format will need to include a method to populate the NAACCR_DATA_POINTS.person_id column.  Normally, this will be done by mapping NAACCR item [2300'Medical Record Number' ](http://datadictionary.naaccr.org/?c=10#2300) to a medical record number in a local EHR or Enterprise Master Patient Index (EMPI). 
 
