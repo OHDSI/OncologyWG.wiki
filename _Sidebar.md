@@ -27,7 +27,7 @@ Vocabularies
  * NAACCR Tumor Registry
    * [Walkthrough](NAACCR-ETL-Walkthrough) 
     * [Clinical Events](naaccr-crosswalk#Crosswalk-between-NAACCR-and-OMOP)
-    * [Disease Episodes](DiseaseEpisodes#Derivation-of-Disease-Episodes)
+    * [Disease Episodes](NAACCR-Disease-Episodes)
     * [Treatment Episodes](NAACCR-Treatment-Episodes)
     * [Survival and Death](NAACCR-Survival-and-Death)
  * EHR and Claims 
