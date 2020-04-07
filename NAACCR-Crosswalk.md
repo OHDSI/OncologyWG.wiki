@@ -34,7 +34,7 @@
 
       i.	**condition_person_ID** -> **measurement_person_ID**
  
-      ii.	**condition_recurrence_ID** -> **modifier_of_event_id**
+      ii.	**condition_occurrence_ID** -> **modifier_of_event_id**
     
       iii.	and **‘1147127’** that is a concept for _'condition_occurrence.condition_occurrence_id'_ -> **modifier_field_concept_id**
 
