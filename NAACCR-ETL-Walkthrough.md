@@ -55,9 +55,7 @@ The [OHDSI Oncology Development Subgroup](https://github.com/OHDSI/OncologyWG/wi
 #### NAACCR ETL Installation
 1. Install the Oncology CDM Extension.  See [here](https://github.com/OHDSI/OncologyWG/wiki/Oncology-CDM-Extension-Installation).
 2. Install the common NAACCR data dictionary input format: NAACCR_DATA_POINTS. 
-[See NAACCR_DATA_POINTS DDL here.](https://github.com/OHDSI/OncologyWG/tree/master/etl)
-
-See DDL [here](https://github.com/OHDSI/OncologyWG/blob/master/etl/naaccr_etl_input_format_ddl.sql). 
+[See NAACCR_DATA_POINTS DDL here.](https://github.com/OHDSI/OncologyWG/blob/master/etl/naaccr_etl_input_format_ddl.sql). 
 3. Install an ancillary provenance table to aid data quality checks: CDM_SOURCE_PROVENANCE.
 [See CDM_SOURCE_PROVENANCE DDL here.](https://github.com/OHDSI/OncologyWG/blob/master/etl/cdm_source_provenance.sql)
 
