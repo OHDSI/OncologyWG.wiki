@@ -32,7 +32,7 @@ Vocabularies
  * EHR and Claims 
    * [Treatment Episodes (Regimen Derivation)](TreatmentEpisodes)
   
-### [Use Cases](Use-Cases)
+### [Use Cases](Use-Case-Repository)
 ### [Analysis](Analysis)
 
 ### [Data Quality](Data-Quality)
