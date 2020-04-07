@@ -1,8 +1,8 @@
 ### Derivation of Episodes
-Episodes are clinically and analytically relevant episodes of disease and treatment. Examples include first disease occurrence, remission, progression, stable disease, treatment course, treatment cycle, treatment regimen. Disease and treatment episodes are represented in the Episode table (link to the table). If known, connection between disease/treatment episodes and lower level events (conditions, procedures, drugs) can be stored in the Episode_Event table (link to the table). More details are available here: https://github.com/OHDSI/OncologyWG/wiki/CancerModelsRepresentation.
+Episodes are clinically and analytically relevant episodes of disease and treatment. Examples include first 'Disease Fkirst Ocurrence', 'Disease Remission', 'Disease Progression', stable disease,  treatment cycle, treatment regimen. Disease and treatment episodes are represented in the Episode table (link to the table). If known, connection between disease/treatment episodes and lower level events (conditions, procedures, drugs) can be stored in the Episode_Event table (link to the table). More details are available here: https://github.com/OHDSI/OncologyWG/wiki/CancerModelsRepresentation.
 
 Episodes can be derived algorithmically pre- or post-ETL or extracted from the source data directly (e.g. Tumor Registry). Currently available is post-ETL derivation of first disease occurrence and first treatment and algorithmic derivation of chemotherapy regimens from individual medication records. They are described in this section.
-We seek data scientists and developers to develop advanced tools for derivation of disease and treatment episodes and outcomes from lower level events.
+We seek data scientists and developers to develop advanced tools for derivation of disease and treatment episodes and outcomes from lower-level events.
 
 ### Derivation of Disease Episodes
 Derivation of the first disease occurrence depends on the data source. The algorithm described below is for post-ETL derivation from the US Tumor Registries given that the first occurrence is explicitly marked as such. 
