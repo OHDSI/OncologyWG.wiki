@@ -1,7 +1,8 @@
 ### NAACCR Data Dictionary
 
-[NAACCR (North American Association of Central Cancer Registries)](https://www.naaccr.org/) is the organization that governs the [data dictionary](http://datadictionary.naaccr.org/) format that is used to standardize the encoding and transmission of tumor registry data in the United States.  All healthcare facilities in the United States that diagnose or treat cancer patients are mandated to track and collect cancer data and submit it in the NAACCR data dictionary format for all first-course diagnosed/treated primary tumors.
-  The NAACCR data dictionary standard is used by multiple tumor registry aggregators:
+North American Association of Central Cancer Registries [(NAACCR)](https://www.naaccr.org/) is the organization that governs [the format](http://datadictionary.naaccr.org/) that is used to standardize the encoding and transmission of tumor registry data in the United States.  All healthcare facilities in the United States that diagnose or treat cancer patients are mandated to track and collect cancer data and submit it in the NAACCR data dictionary format for all first-course diagnosed/treated primary tumors.
+  
+The NAACCR data dictionary standard is used by multiple tumor registry aggregators:
 
 * [Surveillance, Epidemiology, and End Results (SEER)](https://seer.cancer.gov/)
 * [National Cancer Database from the American College of Surgeons](https://www.facs.org/quality-programs/cancer/ncdb)
@@ -54,24 +55,25 @@ The [OHDSI Oncology Development Subgroup](https://github.com/OHDSI/OncologyWG/wi
 * Updates the OBSERVATION_PERIOD.observation_period_start_date and OBSERVATION_PERIOD.observation_period_end_date for patients that have survival variables present in the NAACCR data that indicate longer survival.
 
 #### NAACCR ETL Installation
-1. Install the Oncology CDM Extension.  See [here](https://github.com/OHDSI/OncologyWG/wiki/Oncology-CDM-Extension-Installation).
-2. Install the common NAACCR data dictionary input format: NAACCR_DATA_POINTS. 
-[See NAACCR_DATA_POINTS DDL here.](https://github.com/OHDSI/OncologyWG/blob/master/etl/naaccr_etl_input_format_ddl.sql). 
+1. Install the Oncology CDM Extension.  See [here](https://github.com/OHDSI/OncologyWG/wiki/Oncology-CDM-Extension-Installation)
+2. Install the common NAACCR data dictionary input format: NAACCR_DATA_POINTS.  
+See NAACCR_DATA_POINTS DDL [here](https://github.com/OHDSI/OncologyWG/blob/master/etl/naaccr_etl_input_format_ddl.sql) 
 3. Install an ancillary provenance table to aid data quality checks: CDM_SOURCE_PROVENANCE.
-[See CDM_SOURCE_PROVENANCE DDL here.](https://github.com/OHDSI/OncologyWG/blob/master/etl/cdm_source_provenance.sql)
+See CDM_SOURCE_PROVENANCE DDL [here](https://github.com/OHDSI/OncologyWG/blob/master/etl/cdm_source_provenance.sql)
 
 #### Populate the NAACCR_DATA_POINTS Input Format
-The NAACCR data dictionary format is natively a flat or pivoted format.  NAACCR data is not normally stored in an EAV structure.  NAACCR data is normally available to ETL developers in either the native NAACCR fixed-width file format or in a custom relational structure determined by local tumor registry software.  Currently, the OHDSI Oncology Development Subgroup supports two methods to convert and populate the NAACCR_DATA_POINTS input format from native NAACCR data.  
+The NAACCR data is natively a flat or pivoted format, typically available to ETL developers in either the native NAACCR fixed-width file format or in a custom relational structure determined by local tumor registry software. 
 
-1. The OHDSI Oncology Development Subgroup has developed an R package to parse NAACCR flat-file format v15-18 and ingest it into the NAACCR_DATA_POINTS input format. 
-    1. See [here](https://github.com/OHDSI/OncologyWG/tree/master/NaaccrParser) for the package and instructions.
-1. The OHDSI Oncology Development Subgroup has developed a script to transform the relational model of Elekta METRIQ (the most popular tumor registry software).
-   1. Contact the co-lead of the OHDSI Oncology Development Subgroup Michael Gurley [m-gurley@northwestern.edu](mailto:m-gurley@northwestern.edu) to receive access to the Elekta METRIQ transformation script. The OHDSI Oncology Development Subgroup cannot open source Elekta METRIQ transformation script because the script references Elekta METRIQ's proprietary data model.
+Currently the OHDSI Oncology Development Subgroup supports two methods to convert and populate the NAACCR_DATA_POINTS input format from native NAACCR data.  
 
-All methods of transforming the NAACCR data to the NAACCR_DATA_POINTS input format will need to include a method to populate the NAACCR_DATA_POINTS.person_id column.  Normally, this will be done by mapping NAACCR item [2300'Medical Record Number' ](http://datadictionary.naaccr.org/?c=10#2300) to a medical record number in a local EHR or Enterprise Master Patient Index (EMPI). 
+1. An R package to parse the native NAACCR flat-file format (v15-18) and ingest it into the NAACCR_DATA_POINTS input format. The package and execution instructions can be found [here](https://github.com/OHDSI/OncologyWG/tree/master/NaaccrParser). 
+1. An SQL script to transform the relational model of Elekta METRIQ (the most popular tumor registry software). As this script references Elkta METRIQ's proprietary data model, it cannot be shared as open source. For more information contact [Michael Gurley](mailto:m-gurley@northwestern.edu), a co-lead of the OHDSI Development Subgroup.
+  
+
+All methods of transforming the NAACCR data to the NAACCR_DATA_POINTS input format will need to include a method to populate the NAACCR_DATA_POINTS.person_id column.  Normally, this will be done by mapping NAACCR item [2300 -'Medical Record Number' ](http://datadictionary.naaccr.org/?c=10#2300) to a medical record number in a local EHR or Enterprise Master Patient Index (EMPI). The aforementioned R package contains a function to populate the person identifier which assumes a database table exists that maps MRN to person_id. 
 
 #### Executing the NAACCR ETL SQL
-The NAACCR ETL SQL has been written in vanilla SQL to help facilitate it being run on multiple different database platforms.  Currently, the OHDSI Oncology Development Subgroup uses the [SQLRender](https://github.com/OHDSI/SqlRender) OHDSI package to translate the NAACCR ETL to the four supported database platforms (PostgreSQL, Sql Server, Oracle, and Redshift).  The NAACCR ETL SQL is wrapped in a database transaction to support the complete rollback of data changes.  Grab the NAACCR SQL ETL from the [OncologyWG](https://github.com/OHDSI/OncologyWG) Github repository. Find the SQL script relevant to your database platform (PostgreSQL, Sql Server, Oracle and Redshift).  [See NAACCR SQL ETL folder here.](https://github.com/OHDSI/OncologyWG/tree/master/etl)
+The NAACCR ETL SQL has been written in vanilla SQL to facilitate it being run on multiple different database platforms.  Currently, the OHDSI Oncology Development Subgroup uses the [SQLRender](https://github.com/OHDSI/SqlRender) OHDSI package to translate the NAACCR ETL to the four supported database platforms (PostgreSQL, Sql Server, Oracle, and Redshift).  The NAACCR ETL SQL is wrapped in a database transaction to support the complete rollback of data changes.  To execute, grab the NAACCR SQL ETL from the [OncologyWG](https://github.com/OHDSI/OncologyWG/etl) Github repository. Find the SQL script relevant to your database platform (PostgreSQL, Sql Server, Oracle and Redshift).  [See NAACCR SQL ETL folder here.](https://github.com/OHDSI/OncologyWG/tree/master/etl)
 
 #### NAACCR ETL SQL Unit Testing
-The NAACCR ETL SQL has a full-coverage unit test suite.  [See here to inspect the NAACCR ETL's unit tests.](https://github.com/OHDSI/OncologyWG/blob/master/etl/naaccr-etl/spec/lib/naaccr_etl_spec.rb). The NAACCR ETL SQL uses a dummy Ruby on Rails application to set up a unit testing environment.  If you would like to help develop the NAACCR SQL ETL by making pull requests and writing unit tests to cover your changes, please read the instructions for setting up the unit testing environment locally.  [See here instructions for setting up the NAACCR ETL unit testig environment.](https://github.com/OHDSI/OncologyWG/tree/master/etl/naaccr-etl)
+The NAACCR ETL SQL has a full-coverage unit test suite.  [See here to inspect the NAACCR ETL's unit tests.](https://github.com/OHDSI/OncologyWG/blob/master/etl/naaccr-etl/spec/lib/naaccr_etl_spec.rb). The NAACCR ETL SQL uses a dummy Ruby on Rails application to set up a unit testing environment.  If you would like to help develop the NAACCR SQL ETL by making pull requests and writing unit tests to cover your changes, please read the instructions for setting up the unit testing environment locally.  [See here instructions for setting up the NAACCR ETL unit testing environment.](https://github.com/OHDSI/OncologyWG/tree/master/etl/naaccr-etl)
