@@ -1,9 +1,8 @@
 <table>
  <tr>
-  <td>Name of your organization</td>
-  <td>Contact information</td> 
-  <td>Data Source</td>
- <td>Issue #</td>
- <td>Status</td>
+  <td>Category</td>
+  <td>Use Cases</td> 
+  <td>Data Partner</td>
+  <td>Status</td>
  </tr>
 </table>
