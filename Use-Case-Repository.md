@@ -42,4 +42,71 @@
   <td></td>
  </tr>
 
+
+
+
+
+ <tr>
+  <td>Other</td>
+  <td>Variations in outcomes of bladder cancer with and w/o liver metastases (Asia)</td> 
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>Ascertain uptake of newer tests (genetic,biomarkers)</td> 
+  <td></td>
+  <td></td>
+ </tr>
+
+
+ <tr>
+  <td>Treatments (drug)</td>
+  <td>Identify treatment regimens</td> 
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>Compare tumor registry chemo with identified chemo regimens</td> 
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>Validate identified chemo regimens against Beacon</td> 
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>Compare uptake of newer medications vs. older medications</td> 
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>Number of medications taken daily by a cancer patient</td> 
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>Speed of drug administrations and the risk of allergic reaction/rejection</td> 
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>Reducing time of administration</td> 
+  <td></td>
+  <td></td>
+ </tr>
+ <tr>
+  <td></td>
+  <td>Comparative effectiveness of adhering to the administration rules vs deviations</td> 
+  <td></td>
+  <td></td>
+ </tr>
+
 </table>
