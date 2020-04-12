@@ -6,6 +6,10 @@ Here are the links to the Oncology Workshop slides.
 
 [OHDSI Introduction](https://github.com/OHDSI/OncologyWG/blob/master/documentation/EHDEN_Analytical_Use_Cases.pdf)
 
+Here is a link to the recording
+
+[Recording](https://zoom.us/rec/share/pvZeaO_Z9mNLEo2QtXDGRKc6R4rJX6a82yFLrPcMxU4xjKN9NUzVx9brh1Lmb9Lq?startTime=1586256918000)
+
 
 
 
