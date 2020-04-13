@@ -7,7 +7,7 @@
  </tr>
  <tr>
   <td>Diagnosis broken into metastatic</td>
-  <td>survival from diagnosis</td> 
+  <td>Survival from diagnosis</td> 
   <td>Tufts/North Western</td>
   <td>Complete</td>
  </tr>
