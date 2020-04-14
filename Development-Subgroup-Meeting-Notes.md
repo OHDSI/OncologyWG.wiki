@@ -4,8 +4,8 @@ Key discussion points:
 
 1)	Two follow-up questions based on EU Oncology workshop
 
-1.	Versioning the CDM extension -> Once integrated with OMOP the Oncology Extension will follow the same versioning as OMOP.
-2.	Versioning of ETL and algorithm -> Plan is to start versioning the ETL code, algorithm and analytical package code in the GitHub repository. The latest version of the algorithm needs to be made available in the GitHub repository as well.
+      1.	Versioning the CDM extension -> Once integrated with OMOP the Oncology Extension will follow the same versioning as OMOP.
+      2.	Versioning of ETL and algorithm -> Plan is to start versioning the ETL code, algorithm and analytical package code in the GitHub repository. The latest version of the algorithm needs to be made available in the GitHub repository as well.
 
 
 2)	Task for Robert M -> Building on the drug regimen algorithm to derive temporal patters. 
