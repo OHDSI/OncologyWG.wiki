@@ -12,19 +12,25 @@ Key discussion points:
 3)	Other derivation tasks -> 
 
       a.	Deriving temporal with Surgery and Radiation
+
       b.	Deriving the temporal pattern used for disease recurrence and progression
 
 4)	Modelling tasks -> 
           a.	Modelling for disease recurrence needs to happen before the derivation of episodes for temporal patterns.
+
           b.	The modeling group needs to help us decide if the metastasis information needs to be included as 
 Measurement of Disease First Occurrence or it should be a separate Disease Episode entry that is then linked it to the first episode (for the first occurrence).  
+
           c.	Issue #123 relates to the above -> Determine modelling support for the representation of other 'Disease Episodes' beyond 'Disease First Occurrence'.
 
 
 5)	Dealing with duplicate data -> 
+
         a.	Same person has multiple records for same tumours with different demographic information. (ETL breaks) How should we decide which to use when creating episodes? Not do this in ETL. Create some data quality checks in the NAACCR import and have people address it there. Create checks on the NAACCR data points table to indicate if there is data that when inserted could cause a problem. Run data against the check and let the data owner figure out how to address it with their source data. 
+
         b.	Same person has 2 diagnosis on the same date for the same tumour (ETL does not break). Options considered, 
                (1) Pick one without any intelligence (2) Determining which is a complete record (3) Do not handle in the ETL but do it in the script that prepares the data.
+
         c.	Same person has multiple records with different tumours (ETL does not break). No action needed.
 
 
