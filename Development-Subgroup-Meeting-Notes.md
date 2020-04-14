@@ -16,6 +16,7 @@ Key discussion points:
       b.	Deriving the temporal pattern used for disease recurrence and progression
 
 4)	Modelling tasks -> 
+
           a.	Modelling for disease recurrence needs to happen before the derivation of episodes for temporal patterns.
 
           b.	The modeling group needs to help us decide if the metastasis information needs to be included as 
