@@ -1,3 +1,47 @@
+** Genomic meeting 4/14/2020 **
+
+Violetta shared statistics of ClinVar:
+
+1)	A pie chart was plotted that represented a break-down of % of variant types. SNP (single nucleotide polymorphisms) was sound to be of highest prevalence in the data and it’s important to focus on presenting this information accurately.
+
+2)	Concepts from ClinVar with empty f_name (HGVS expression) – Concepts related to the variant type ‘Deletion’ have the most % of empty f_name values followed by the variant type ‘Duplication’. Linking these concepts to other vocabularies is challenging without the HGVS expression. For the 1st version, recommendation we can ignore these.
+
+3)	Other problems 
+
+     a)	There are instances where records have the same chromosome location have different HGVS expression highlighting the fact that we need to identify variants using DNA and protein sequencing where possible. 
+
+     b)	603 distinct HGVS expressions were duplicated (have type ‘copy number gain’ and ‘copy number loss’). This could be because these were added at different times by different submitters. For the 1st version, recommendation we can ignore these.
+
+     c)	40 distinct HGVS expressions were duplicated (have different ‘alleleid’ but same HGVS expression). For the 1st version, recommendation we can ignore these.
+
+Kee Yuan Ngiam shared use cases as below:
+
+1) A discovery/translation tool building bi-direction GWAS (Genome-Wide Association Studies) to pheWAS (phenome-wide association study) to query associated genomes and associated phenotype outcomes using a single model
+
+2) Clinical pharma genomics as a discovery device. There is a need to harmonize variants that are identified so the idea is to use what the OHDSI community is building.
+ 
+Additional information on GA4GH:
+
+https://vr-spec.readthedocs.io/en/1.0/index.html
+https://github.com/ga4gh/vr-spec
+https://github.com/cancervariants/varlex
+https://github.com/acoffman
+https://www.biorxiv.org/content/10.1101/366856v2.full.pdf
+https://github.com/ohsu-comp-bio/g2p-aggregator
+
+We could download the harmonized variables in a machine-readable format. They have taken variant databases and identified commonalities and normalization.
+
+One suggestion is to just use our approach with the HGVS comparisons instead of adopting GA4GH approach. It seems like they have mappings only for a small # of variants. 
+
+Next steps with the GA4GH:
+
+1) Need to figure out how GA4GH overlaps with what we have done in our proposal. Do a compare and contrast between adopting their approach and sticking with our approach.
+
+2) Invite Allen if needed from VICC to discuss the GA4GH approach and questions. 
+
+
+
+
 ** Genomic Meeting Notes – 3/24/2020 **
 
 Below is a link to the presentation that Ron Miller from IQVIA gave:
