@@ -23,7 +23,7 @@ Vocabularies
  - [ClinVar](ClinVar)
  - [Nebraska Lexicon](https://github.com/OHDSI/OncologyWG/wiki/Nebraska-Lexicon)
 
-### Mapping of Genomic Data
+### Genomic Data Model
 
 OMOP Model
   - [Mapping of Genomic Data to MEASUREMENT Table](Mapping-of-Genomic-Data)
