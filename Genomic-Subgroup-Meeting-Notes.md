@@ -42,7 +42,7 @@ Next steps with the GA4GH:
 
 
 
-**** Genomic Meeting Notes – 3/24/2020 ****
+# Genomic Meeting Notes – 3/24/2020
 
 Below is a link to the presentation that Ron Miller from IQVIA gave:
 
@@ -51,7 +51,7 @@ https://zoom.us/rec/share/-etxcrby5nFJU6vMw0jda6IRQL3cT6a813Mf-vBZzEgj3HiyuSPxzL
 
 
 
-**** Genomic Meeting Notes – 3/17/2020 ****
+# Genomic Meeting Notes – 3/17/2020 
 
 
 **Seojeong presented the changes to the OMOP Model based on previous discussions. The 2 topics she covered are as below:**
