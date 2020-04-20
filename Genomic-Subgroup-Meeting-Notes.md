@@ -1,4 +1,4 @@
-**** Genomic meeting 4/14/2020 ****
+# Genomic meeting 4/14/2020
 
 Violetta shared statistics of ClinVar:
 
