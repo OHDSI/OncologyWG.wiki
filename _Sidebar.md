@@ -13,6 +13,7 @@ Data Model
   * [EPISODE_EVENT](EPISODE_EVENT)
   * [MEASUREMENT](MEASUREMENT)
   * [CONCEPT_NUMERIC](CONCEPT_NUMERIC)
+  
 
 Vocabularies
  - [ICD-O](ICD-O)
@@ -21,6 +22,13 @@ Vocabularies
  - [_CAP_](CAP)
  - [ClinVar](ClinVar)
  - [Nebraska Lexicon](https://github.com/OHDSI/OncologyWG/wiki/Nebraska-Lexicon)
+
+### Mapping of Genomic Data
+
+OMOP Model
+  - [Mapping of Genomic Data to MEASUREMENT Table](Mapping-of-Genomic-Data)
+
+
 
 ### ETL
  * [Populating the OMOP Oncology Extension](Populating-the-OMOP-Oncology-Extension)
