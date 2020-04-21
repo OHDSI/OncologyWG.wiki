@@ -23,10 +23,15 @@ Kee Yuan Ngiam shared use cases as below:
 Additional information on GA4GH:
 
 https://vr-spec.readthedocs.io/en/1.0/index.html
+
 https://github.com/ga4gh/vr-spec
+
 https://github.com/cancervariants/varlex
+
 https://github.com/acoffman
+
 https://www.biorxiv.org/content/10.1101/366856v2.full.pdf
+
 https://github.com/ohsu-comp-bio/g2p-aggregator
 
 We could download the harmonized variables in a machine-readable format. They have taken variant databases and identified commonalities and normalization.
