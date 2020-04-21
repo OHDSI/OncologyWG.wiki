@@ -34,6 +34,9 @@ https://www.biorxiv.org/content/10.1101/366856v2.full.pdf
 
 https://github.com/ohsu-comp-bio/g2p-aggregator
 
+https://vicc-metakb.readthedocs.io/en/latest/index.html
+
+
 We could download the harmonized variables in a machine-readable format. They have taken variant databases and identified commonalities and normalization.
 
 One suggestion is to just use our approach with the HGVS comparisons instead of adopting GA4GH approach. It seems like they have mappings only for a small # of variants. 
