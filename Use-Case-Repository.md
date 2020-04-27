@@ -21,7 +21,7 @@
   <td></td>
   <td>Survival and time to treatment</td> 
   <td></td>
-  <td></td>
+  <td>Next</td>
  </tr>
  <tr>
   <td></td>
@@ -63,32 +63,32 @@
  <tr>
   <td>Treatments (drug)</td>
   <td>Identify treatment regimens</td> 
-  <td></td>
-  <td></td>
+  <td>Tufts/North Western/Columbia/MSK</td>
+  <td>In-Progress</td>
  </tr>
  <tr>
   <td></td>
   <td>Compare tumor registry chemo with identified chemo regimens</td> 
-  <td></td>
-  <td></td>
+  <td>??Marked as complete on OHDSI ?</td>
+  <td>??</td>
  </tr>
  <tr>
   <td></td>
   <td>Validate identified chemo regimens against Beacon</td> 
-  <td></td>
-  <td></td>
+  <td>??Marked as complete on OHDSI ?</td>
+  <td>??</td>
  </tr>
  <tr>
   <td></td>
   <td>Compare uptake of newer medications vs. older medications</td> 
   <td></td>
-  <td></td>
+  <td>Next</td>
  </tr>
  <tr>
   <td></td>
   <td>Number of medications taken daily by a cancer patient</td> 
   <td></td>
-  <td></td>
+  <td>Next</td>
  </tr>
  <tr>
   <td></td>
@@ -112,7 +112,7 @@
   <td>Disease progression</td>
   <td>Invite PPRISSM?</td> 
   <td></td>
-  <td></td>
+  <td>Next</td>
  </tr>
  <tr>
   <td></td>
