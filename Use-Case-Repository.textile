@@ -7,55 +7,44 @@
   <td>Status</td>
  </tr>
  <tr>
-  <td>Diagnosis broken into metastatic</td>
-  <td>Survival from diagnosis</td> 
-  <td></td>
+  <td>Characterization</td>
+  <td>Diagnosis broken into metastatic</td> 
+  <td>Survival from diagnosis</td>
   <td>Tufts/North Western</td>
   <td>"Complete":https://github.com/OHDSI/OncologyWG/wiki/Results</td>
  </tr>
  <tr>
   <td></td>
-  <td>Time from diagnosis to treatment</td> 
-<td></td>
+  <td></td> 
+<td>Time from diagnosis to treatment</td>
   <td>Tufts/North Western</td>
 <td></td>  
 <td>"Complete":https://github.com/OHDSI/OncologyWG/wiki/Results</td>
  </tr>
  <tr>
   <td></td>
-  <td>Survival and time to treatment</td> 
-<td></td>
+  <td></td> 
+<td>Survival and time to treatment</td>
   <td></td>
   <td>Next</td>
  </tr>
  <tr>
   <td></td>
-  <td>Time from screening to diagnosis </td> 
-<td></td>  
+  <td> </td> 
+<td>Time from screening to diagnosis</td>  
 <td></td>
   <td></td>
  </tr>
  <tr>
   <td></td>
-  <td>Time from symptoms/initial primary care visit to diagnosis</td> 
-<td></td>  
-<td></td>
-  <td></td>
- </tr>
- <tr>
-  <td></td>
-  <td>QOC metrics</td> 
-<td></td>  
+  <td></td> 
+<td>Time from symptoms/initial primary care visit to diagnosis</td>  
 <td></td>
   <td></td>
  </tr>
 
-
-
-
-
  <tr>
-  <td>Characterization</td>
+  <td></td>
   <td>"Variations in outcomes of bladder cancer with and w/o liver metastases":https://github.com/OHDSI/OncologyWG/blob/master/documentation/Observational%20Study%20Protocol%20Bladder%20OHDSI%20V3.pdf</td> 
 <td></td>  
 <td>Tufts/North Western/Columbia/MSK</td>
