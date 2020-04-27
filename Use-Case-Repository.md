@@ -48,9 +48,9 @@
 
  <tr>
   <td>Other</td>
-  <td>Variations in outcomes of bladder cancer with and w/o liver metastases (Asia)</td> 
-  <td></td>
-  <td></td>
+  <td>Variations in outcomes of bladder cancer with and w/o liver metastases</td> 
+  <td>Tufts/North Western/Columbia/MSK</td>
+  <td>In-Progress</td>
  </tr>
  <tr>
   <td></td>
