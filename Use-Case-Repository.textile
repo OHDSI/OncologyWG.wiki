@@ -130,7 +130,7 @@
   <td></td>
  </tr>
  <tr>
-  <td>Genomic</td>
+  <td>Characterization (Genomic)</td>
   <td>Identify patients with aberration in a pathway. Essentially comes down to listing genes in the pathway. Uniquely identify the aberration</td> 
 <td></td>  
 <td></td>
