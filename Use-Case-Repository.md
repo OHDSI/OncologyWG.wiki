@@ -9,13 +9,13 @@
   <td>Diagnosis broken into metastatic</td>
   <td>Survival from diagnosis</td> 
   <td>Tufts/North Western</td>
-  <td>Complete</td>
+  <td>[Complete](https://github.com/OHDSI/OncologyWG/wiki/Results)</td>
  </tr>
  <tr>
   <td></td>
   <td>Time from diagnosis to treatment</td> 
   <td>Tufts/North Western</td>
-  <td>Complete</td>
+  <td>[Complete](https://github.com/OHDSI/OncologyWG/wiki/Results)</td>
  </tr>
  <tr>
   <td></td>
