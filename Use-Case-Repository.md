@@ -108,9 +108,6 @@
   <td></td>
   <td></td>
  </tr>
-
-
-
  <tr>
   <td>Disease progression</td>
   <td>Invite PPRISSM?</td> 
@@ -125,12 +122,12 @@
  </tr>
  <tr>
   <td>Genomic</td>
-  <td>Give me all patients with aberration in a pathway. Essentially comes down to listing genes in the pathway. Uniquely identify the aberration</td> 
+  <td>Identify patients with aberration in a pathway. Essentially comes down to listing genes in the pathway. Uniquely identify the aberration</td> 
   <td></td>
   <td></td>
  </tr>
   <td></td>
-  <td>Give me all patients with aberrations that has been observed in XYZ cancer</td> 
+  <td>Identify patients with aberrations that has been observed in XYZ cancer</td> 
   <td></td>
   <td></td>
  </tr>
