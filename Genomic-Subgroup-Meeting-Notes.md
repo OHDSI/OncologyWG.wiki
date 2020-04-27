@@ -1,3 +1,38 @@
+# Genomic Meeting Notes 4/21/2020
+
+## Latest version of the Genomic Model is now available on the WIKI page under the link below:
+
+https://github.com/OHDSI/OncologyWG/wiki/Mapping-of-Genomic-Data
+
+## Roadmap discussion (Use case execution) -> 
+
+1)	For the next steps, the plan is to execute an existing use case from MMRF (Shaadi) that has already been run on source data. This will allow us to validate that the study can be accomplished using the new Genomic Model and Vocabulary.
+
+2)	Shaadi has 2 sets of data (1) Whole genomic (2) Gene Panel data sets which have EHR data.
+
+3)	Meeting has been setup with Steve from MMRF for 4/29 to discuss the scope of the OHDSI Genomic Model POC effort. 
+
+4)	We need to understand how many data points we need to test the model. What are the requirement of the modeling team with regards to the format and mechanism to share the data? 
+
+5)	One use case Shaadi brought up was adding marker – insertion/deletion of IGLs (IGL translocation is a high-risk marker). Marker detection for high risk patients. At a future point, Shaadi will find out from research team what questions they are asking but we can use an already published study to cross validate using OMOP.
+
+## Vocabulary discussion -> 
+
+1)	Denys found that VICC’s approach is similar to the OHDSI teams approach with regards to handling Genomic data. They take their attributes and translate them to their own model. They are trying to build a data model. 
+
+2)	With our approach we are not adding tables for location or allielID. 
+
+3)	We need to figure out whether there is a way to take information they have in their tables and vocabularize it. 
+
+4)	We need to decide what are the pieces of information we want. For example, do we need a concept for the Ref ID, Allelid etc. 
+
+5)	Denys will provide a summary of the attributes they put in their tables. Make a recommendation if we need all of them and a proposal of how to incorporate it in the vocabulary.
+
+6)	As a 1st version, we may end up with our approach that includes non-human readable Concept names which are longer than we would like. 
+
+7)	We also want to look at their meta knowledgebase and see how they harmonize the different knowledgebases.
+
+
 # Genomic meeting 4/14/2020
 
 Violetta shared statistics of ClinVar:
