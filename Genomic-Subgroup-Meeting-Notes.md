@@ -1,10 +1,10 @@
 # Genomic Meeting Notes 4/21/2020
 
-## Latest version of the Genomic Model is now available on the WIKI page under the link below:
+### Latest version of the Genomic Model is now available on the WIKI page under the link below:
 
 https://github.com/OHDSI/OncologyWG/wiki/Mapping-of-Genomic-Data
 
-## Roadmap discussion (Use case execution) -> 
+### Roadmap discussion (Use case execution) -> 
 
 1)	For the next steps, the plan is to execute an existing use case from MMRF (Shaadi) that has already been run on source data. This will allow us to validate that the study can be accomplished using the new Genomic Model and Vocabulary.
 
@@ -16,7 +16,7 @@ https://github.com/OHDSI/OncologyWG/wiki/Mapping-of-Genomic-Data
 
 5)	One use case Shaadi brought up was adding marker – insertion/deletion of IGLs (IGL translocation is a high-risk marker). Marker detection for high risk patients. At a future point, Shaadi will find out from research team what questions they are asking but we can use an already published study to cross validate using OMOP.
 
-## Vocabulary discussion -> 
+### Vocabulary discussion -> 
 
 1)	Denys found that VICC’s approach is similar to the OHDSI teams approach with regards to handling Genomic data. They take their attributes and translate them to their own model. They are trying to build a data model. 
 
