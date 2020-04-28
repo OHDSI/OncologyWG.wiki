@@ -28,9 +28,9 @@
 
 3) Mik presented CAP mapping borrowed from Nebraska Lexicon for Breast Cancer. Link to the high-level presentation can be found on the wiki page under
 
-https://github.com/OHDSI/OncologyWG/wiki/CAP
+   https://github.com/OHDSI/OncologyWG/wiki/CAP
 
-Direct mapping only exists for invasive carcinoma
+   Direct mapping only exists for invasive carcinoma
 
 
 ## Meeting Notes - 3/12/2020
