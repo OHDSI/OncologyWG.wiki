@@ -2,26 +2,27 @@
 
 1) Standard concepts for highest levels of treatment episodes (Systemic therapies (e.g. chemo, immunotherapy), Radiotherapy, and Surgery)
 
-Episode Concept will remain the same, either ‘Disease Episodes’ (Disease First Occurrence, Disease Recurrence, Disease Progression, Disease Remission, Treatment Regimen, Treatment Cycle, Episode of Care) or ‘Treatment Regimen’. 
+    Episode Concept will remain the same, either ‘Disease Episodes’ (Disease First Occurrence, Disease Recurrence, Disease Progression, Disease Remission, Treatment Regimen, Treatment Cycle, Episode of Care) or ‘Treatment Regimen’. 
 
-We want to create standard concepts for Surgery and Radiation Therapy (List below) and put them in Episode_Object_Concept_ID. 
+    We want to create standard concepts for Surgery and Radiation Therapy (List below) and put them in Episode_Object_Concept_ID. 
 
-For Standard concepts for highest levels of treatment episode objects, we might consider using Hemoc.org (See below).  These are already being used for Immunotherapy, Endocrine/Homonetherapy and Chemotherapy.  
+    For Standard concepts for highest levels of treatment episode objects, we might consider using Hemoc.org (See below).  These are already being used for Immunotherapy, Endocrine/Homonetherapy and Chemotherapy.  
 
-Below is a version from the CCC19 Registry (Hemonc.org). These high-level concepts need to be included. These high-level concepts can be parents of the NAACCR concepts (For now, Surgery and Radiation). 
+    Below is a version from the CCC19 Registry (Hemonc.org). These high-level concepts need to be included. These high-level concepts can be parents of the NAACCR concepts (For now, Surgery and Radiation). 
 
-685, Cytotoxic chemotherapy (Hemonc.org for Chemotherapy)
-694, Immunotherapy
-58229, Targeted therapy
-691, Endocrine therapy
-695, Radiotherapy
-14051, Surgery (Already in Athena as non-standard concept so we want these to become Standard Concept and then make it parent of all NAACCR Surgery concepts)
-45186, Transplant/Cellular therapy
-45215, Intravesicular therapy (e.g., BCG)
+    685, Cytotoxic chemotherapy (Hemonc.org for Chemotherapy)
+    694, Immunotherapy
+    58229, Targeted therapy
+    691, Endocrine therapy
+    695, Radiotherapy
+    14051, Surgery (Already in Athena as non-standard concept so we want these to become Standard Concept and then make it 
+    parent of all NAACCR Surgery concepts)
+    45186, Transplant/Cellular therapy
+    45215, Intravesicular therapy (e.g., BCG)
 
-Dima found that some of the above concepts do exist in SNOMED. Dima will evaluate to make sure that there are no duplicates and if SNOMED concepts already exist then we'll sue SNOMED otherwise use Hemonc. If they already exist in SNOMED then we could use SNOMED instead of Hemonc. Focus should be on high level and if there are good SNOMED values then we can make those the parent for the NAACCR concepts. We don’t have Targeted Therapy (High level) already so we bring this and map to Hemonc (58229, Targeted therapy). 
+    Dima found that some of the above concepts do exist in SNOMED. Dima will evaluate to make sure that there are no duplicates and if SNOMED concepts already exist then we'll sue SNOMED otherwise use Hemonc. If they already exist in SNOMED then we could use SNOMED instead of Hemonc. Focus should be on high level and if there are good SNOMED values then we can make those the parent for the NAACCR concepts. We don’t have Targeted Therapy (High level) already so we bring this and map to Hemonc (58229, Targeted therapy). 
 
-Dima will present the final assessment and proposal to the team in the next meeting along with suggestion on the domains these high-level concepts will belong to.  
+    Dima will present the final assessment and proposal to the team in the next meeting along with suggestion on the domains these high-level concepts will belong to.  
 
 2) Treatment Code list for the Cancer COVID study was finalized including Drugs, Surgery and Radiation.
 
