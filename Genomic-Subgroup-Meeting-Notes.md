@@ -1,8 +1,8 @@
 ## Genomic Meeting Notes 4/28/2020
 
-1) ### Meeting scheduled with MMRF on Wed, 4/30 to introduce Steve to the Genomic project and discuss next steps with their contribution to the OHDSI Genomic efforts.
+### 1) Meeting scheduled with MMRF on Wed, 4/30 to introduce Steve to the Genomic project and discuss next steps with their contribution to the OHDSI Genomic efforts.
 
-2) Denys summarized his findings regarding VICC
+### 2) Denys summarized his findings regarding VICC
 
     a. What attributes are used to represent variant information?
         i. Interval, Sequence location, Sequence state, Allele, Variation
@@ -39,7 +39,7 @@
              https://www.biorxiv.org/content/10.1101/366856v2.full.pdf
              https://github.com/ohsu-comp-bio/g2p-aggregator
 
-3) Vocabulary next steps and timelines
+### 3) Vocabulary next steps and timelines
 
     i. Since MetaKB is a subset of ClinGen, one approach could be that we can import the MetaKB instead of ClinGen (Germline and Somatic) into our vocabulary. Allele can be made our standard and the others are the source.
 
