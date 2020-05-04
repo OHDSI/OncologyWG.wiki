@@ -1,3 +1,57 @@
+## Genomic Meeting Notes 4/28/2020
+
+1) ### Meeting scheduled with MMRF on Wed, 4/30 to introduce Steve to the Genomic project and discuss next steps with their contribution to the OHDSI Genomic efforts.
+
+2) Denys summarized his findings regarding VICC
+
+    a. What attributes are used to represent variant information?
+        i. Interval, Sequence location, Sequence state, Allele, Variation
+
+    b. How can we include these attributes into our vocabulary? 
+
+        i. Discussed both MetaKB and ClinGen which include data from various sources in a harmonized manner.
+
+        ii. CAR has 910 million alleles and counting from the following sources: dbSNP, ExAC, genomAD, myvariant.info (hg19 and hg38), COSMIC, ClinVar
+
+        iii. Small # of ClinVar as it is already present in dbSNP
+
+        iv. CAR can be searched for an Allele using -> HGVS, CAid (Allele Registry ID), ClinVar RCV ID (accession number describing a specific ClinVar submission), dbSNP ID, ExAC ID (hg19), gnomAD ID (hg19), MyVariant ID (hg19), HGNC Gene Symbol, Reference Sequence and position (reference sequence, start, stop), PMID, Any identifier.
+
+        v. MetaKB (clinical relevance) is much smaller than ClinGen (Germline and somatic)
+
+        vi. MetaKB has 12K aggregate interpretation covering 3400 are unique variants in 450 genes. This is a good amount of variation we can work with. This is a sub-portion of ClinGen.
+        	
+    c.	How did they harmonize their knowledge base (meta-knowledgebase)?
+
+        i. For ClinGen (CAR - ClinGen Allele Registry) Variants harvested from each knowledgebase were first evaluated for attributes specifying a precise genomic location, such as chromosome, start and end coordinates, variant allele, and an identifiable reference sequence.
+
+        ii. Variant names were queried against the Catalog of Somatic Mutations in Cancer (COSMIC)3v81 to infer these attributes in knowledgebases that did not provide them. 
+
+        iii. Custom rules were written to transform some types of variants without clear coordinates (e.g. amplifications) into gene coordinates. 
+
+        iv. All variants were then assembled into HGVS strings and submitted CAR (http://reg.clinicalgenome.org) to obtain distinct, cross-assembly allele identifiers.
+
+        v. MetaKB contains variant interpretation and the various attributes. MetaKB provides different identifier for different sources.
+
+        vi. CAR - > ClinGen Allele Registry (http://reg.clinicalgenome.org) is used to match variants across knowledgebases like ClinVar and CIVIC
+
+        vii. Below link has details on their process to aggregate data.
+             https://www.biorxiv.org/content/10.1101/366856v2.full.pdf
+             https://github.com/ohsu-comp-bio/g2p-aggregator
+
+3) Vocabulary next steps and timelines
+
+    i. Since MetaKB is a subset of ClinGen, one approach could be that we can import the MetaKB instead of ClinGen (Germline and Somatic) into our vocabulary. Allele can be made our standard and the others are the source.
+
+    ii.	We must look across the 2 knowledge bases and make sure MetaKB has a reasonable pool of variants and uses ClinGen for stable identifier then we can use MetaKB. 
+
+    iii. Denys will put MetaKB into our database. Check out if Cosmic and CIVIC are covered and what is the overall coverage. How often is their data updated? Verify the variants we are interested are in MetaKB.
+
+    iv.	MetaKB is open source so we can get the information to ingest. All we need is to get name and identifier Their data is aggregated from different sources. Per Denys, we might face a challenge with MetaKB as we need 1 identifier that links all sources. MetaKB provides different identifier for different sources. If we take their model, we may not be able to map it to our vocabulary.
+
+
+
+
 # Genomic Meeting Notes 4/21/2020
 
 ### Latest version of the Genomic Model is now available on the WIKI page under the link below:
