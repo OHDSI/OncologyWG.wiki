@@ -1,3 +1,67 @@
+## Meeting Notes - 4/30/2020
+
+### 1) Creating standard concepts for high Level treatments (Surgery and Radiotherapy) 
+    a.	Below are the Hemonc modalities shared by Rimma:
+       i.	Antibiotic therapy
+       ii.	Anticoagulation
+       iii.	Chemoimmunotherapy
+       iv.	Chemoradio immunotherapy
+       v.	Chemoradiotherapy
+       vi.	Chemotherapy
+       vii.	Growth factor therapy
+       viii.	Hormonotherapy
+       ix.	Immunosuppressive therapy
+       x.	Immunotherapy
+       xi.	Radioimmunotherapy
+       xii.	Radiotherapy
+       xiii.	Supportive therapy
+
+    b.	Some of these above can be rolled up to be parents of others
+
+    c.	To compare Hemonc.org to ATC, Michael took all Regimen from Hemonc.org and joined them to components/ingredients 
+        via concept_relationship and excluded relationship_id: cr1.relationship_id not in ('Has supportive med'), which 
+        left "Has antineoplastic", "Has immunosuppressor", "Has local therapy"
+
+        https://drive.google.com/drive/folders/19r_5uLezurJUSZJGArPaorDReyvARYPH?ths=true
+
+### Next Steps:
+     a.	Dima will create a Venn Diagram comparing ATC and Hemonc by Drug -> For the ones that don’t overlap, analysis 
+     needs to be done from a clinical review perspective on whether those concepts need to be included from Hemonc or ATC 
+     and why. There is a slight nuance to how the classification is done within Hemonc. Rimma will send the 2 files 
+    (Regimen by modalities and ingredient classification) to Dima.
+
+     b.	Talk to Jeremy and show him the hierarchy (Combine the modalities so it becomes a common hierarchy). Both Hemonc 
+     and ATC have classifications. Analysis of how they differ. We can go to Hemonc and say this is what ATC has done and 
+     it’s good so why don’t you do it this way. 
+
+     c.	Queries to compare the classification can be put on GitHub
+
+### 2)	Review CAP mapping for Breast Cancer
+     
+     a.	The Vocabulary team mapped CAP to standard concepts in OMOP (LOINC, NAACCR etc.). Used Nebraska Lexicon and their 
+     mapping to SNOMED Ext as target concepts. Other OMOP standard vocabularies were used to represent clinically relevant 
+     CAP entities. 
+
+     b.	Link to the CAP mapping issues and approaches with examples can be found in the link below:
+     https://docs.google.com/presentation/d/13H5aneGgeoJkIHRFkwJsGOw-Iz7SZk0gqkKDq7Grjis/edit#slide=id.g7535a59aa9_0_93
+
+     c.	Dima reviewed the issues encountered with the mapping with specific examples.
+          i.	Some concepts were not mapped. Some concepts were mapped to more generic concepts. 
+          ii.	For issues related to loss of context -> Looked at prostate and all other cancers and the decision on 
+          tumor size still needs to be made. 
+          iii.	Loss of hierarchy -> Approach with mapping to generic is incorrect. It’s not the right one so we lost the 
+          context. Joe stated that margin is not well modeled. Reports within the same institution are different and not 
+          standard. ERPR is also not very standard. CAP puts templates which are very hard to put in practice. The 
+          resolution is to create a new mapping type called ‘postponed’. 
+
+### Next Steps:
+   
+     a.	Team to review the mapping presentation (link above) and come prepared to ask questions in the next meeting
+     
+     b.	Dima to quantify, #s on how often we see these problems broken down by the categories. 
+
+
+
 ## Meeting Notes - 4/23/2020
 
 1) Standard concepts for highest levels of treatment episodes (Systemic therapies (e.g. chemo, immunotherapy), Radiotherapy, and Surgery)
