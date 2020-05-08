@@ -20,7 +20,7 @@ Vocabularies
  - [NAACCR](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR)
  - [HemOnc](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:HemOnc)
  - [_CAP_](CAP)
- - [Genomic Variants](ClinVar)
+ - [Genomic Variants]((https://github.com/OHDSI/OncologyWG/wiki/Genomic-Variants)
  - [Nebraska Lexicon](https://github.com/OHDSI/OncologyWG/wiki/Nebraska-Lexicon)
 
 
