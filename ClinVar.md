@@ -4,6 +4,8 @@
 
 [Issues with the Vocabulary](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Problems%20in%20genomic%20vocabularies%20data%20by%20vocabulary%20team.pptx)
 
+[Notes from meeting with Alex Wagner (GA4GH) - May 8th 2020](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Problems%20in%20genomic%20vocabularies%20data%20by%20vocabulary%20team.pptx)
+
 
 
 
