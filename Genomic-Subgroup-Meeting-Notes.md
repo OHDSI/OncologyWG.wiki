@@ -1,6 +1,6 @@
 ## Genomic meeting Notes 5/5/2020
 
-1) Update on meeting with MMRF to discuss next steps with their contribution to the OHDSI Genomic efforts
+### 1) Update on meeting with MMRF to discuss next steps with their contribution to the OHDSI Genomic efforts
 
     a. CoMMpass is in the public domain (NCBI dbGaP). URL is as below:
        https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000748.v1.p1
