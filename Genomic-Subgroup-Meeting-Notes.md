@@ -1,3 +1,32 @@
+## Genomic meeting Notes 5/5/2020
+
+1) Update on meeting with MMRF to discuss next steps with their contribution to the OHDSI Genomic efforts
+
+    a. CoMMpass is in the public domain (NCBI dbGaP). URL is as below:
+       https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000748.v1.p1
+       The Multiple Myeloma Research Foundation (MMRF) CoMMpass (Relating Clinical Outcomes in MM to Personal Assessment 
+       of Genetic Profile) trial (NCT01454297) is a longitudinal observation study of 1000 newly diagnosed myeloma 
+       patients receiving various standard approved treatments that aim at collecting tissue samples, genetic information, 
+       Quality of Life (QoL) and various disease and clinical outcomes over 10 years.
+
+    b. Arizona University’s local server is contracted to create CRO for MMRF. Phased project to move to this data from 
+       the CRO to the public domain. Every 6 months the CRO releases new version of the data to the public domain. Data 
+       can be downloaded from dbGap. Overall survival data points are present in the public domain and has all variables 
+       for Genomic data adoption. The older version of dataset has the same variables and format we need for our POC
+
+    c. Shaadi has 2 use cases that she will be sharing with us today. Provide background and details in the next meeting 
+       (slides to communicate the use cases).
+         i. Answered use case -> Impact of translocation of chromosomes 4 and 14 on prognosis of MM on disease 
+            progression. Impact on prognosis. 
+         ii.Unanswered use case -> Does the presence of absence of Q121 translocation or insertion of 1P (Chromosome 14) 
+            impact the prognosis of high-risk patients.
+
+     d. Christian to discuss funding of OMOP conversion with Steve (MMRF)
+
+
+
+
+
 ## Genomic Meeting Notes 4/28/2020
 
 ### 1) Meeting scheduled with MMRF on Wed, 4/30 to introduce Steve to the Genomic project and discuss next steps with their contribution to the OHDSI Genomic efforts.
