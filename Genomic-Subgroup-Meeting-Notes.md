@@ -22,6 +22,9 @@
             impact the prognosis of high-risk patients.
 
      d. Christian to discuss funding of OMOP conversion with Steve (MMRF)
+     e.	JAX has a database (Clinical knowledge base -> ckb). There is a public version of this (link below)
+        https://ckbhome.jax.org
+
 
 
 
