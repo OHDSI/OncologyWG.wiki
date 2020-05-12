@@ -11,12 +11,22 @@ c. NAACCR itself has date of diagnosis flag (391) which if black then there is a
 d. Typically, if there are any other dates like date of therapy, date of surgery then the diagnosis date can be inferred. The question arises when only tumor registry information is available and date information cannot be inferred. What do we do in such cases? How useful is this data at all? Should we have a convention in such cases? Rimma is investigating if a date can be inferred. 
 
 e. One suggestion is that only in cases where the date can be inferred will we place the record in the Observation table. Rimma will have more information next week to be able to answer contextual questions. The complete requirement in this case is as below:
+
    i. For the Condition Concepts, Conditions as observation_concept_id = “History Of” and value_as_concept_id = Condition Concept (ICDO3 combination). 
-   ii. For the tumor modifiers, they are already a combination of attribute value. May be some violations of conventions, like storing measurement concepts in the observation table. However, we can’t really say “History of” + “Grade” + “4” because we don’t have the fields in Observation.
+
+   ii. For the tumor modifiers, they are already a combination of attribute value. May be some violations of conventions, 
+   like storing measurement concepts in the observation table. However, we can’t really say “History of” + “Grade” + “4” 
+   because we don’t have the fields in Observation.
+
    iii.	Map all other modifiers the same way we are storing them in Measurement
-   iv.	Have connection between Condition and Modifier records in Observation the same way we have it in Measurement via observation_event_id and obs_event_field_concept_id
+
+   iv.	Have connection between Condition and Modifier records in Observation the same way we have it in Measurement via 
+   observation_event_id and obs_event_field_concept_id
+
    v.	Have observation date as the inferred date. 
+
    vi.	For Tumor measurements we don’t have a good way to identify them to map to Observation
+
    vii.	Mixing domains is a concern. Don’t know what can be done. Should we duplicate all the concepts.
 
 f. In cases where the date cannot be inferred, a suggestion may be to write logic to find the Condition Date. If MSK has NAACCR on top of EHR, find min Condition Date under ICDO in the Condition table using SNOMED codes. This could be the Diagnosis Date which is derived. This is where we could put the Concept Type ID = ‘derived’. This recommendation involves reconciliation between EHR and Tumor Registry. The Condition table will first have to be populated by EHR/Claims Conditions and then get to Tumor Registry and do the derivation. If there is no EHR data, then it’s a modeling question that needs to be address with the bigger modeling team. 
