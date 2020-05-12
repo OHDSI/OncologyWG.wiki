@@ -26,12 +26,14 @@ g. Another suggestion to explore is Qi recommendation to add additional type con
 h. An overall recommendation is to build/make available a MetaData with concepts about the trustworthiness that could be referenced when defining cohorts as a routine part of cohort definition. This would allow us to solve issues around aspects where certain people and events are less trust worthy so they can be treated differently. Recording such a metadata during ETL or after would be useful.
  
 ### 2) Update on studies
+
 a. Bladder Cancer study – MSK; Still working on study to incorporate the ICD codes for MSK. Henry has been working on additional requirements for this study.
+
 b. Colorectal Cancer study – Update. No action needed as this point. If Bayer wants a study built, they will need to fund the effort around building the cohort and study development. The OHDSI community will be engaged at the point where the study needs to be executed on our network of participants/data.
 
 ### 3) Create disease recurrence episode and link it to first episode from Tumor Registry #270 -> 
 
-The modeling group needs to help us decide if the metastasis information needs to be included as Measurement of Disease First Occurrence or it should be a separate Disease Episode entry that is then linked it to the first episode (for the first occurrence). Tumor Registry has a field that says recurrence occurred for this primary cancer diagnosis. Right now, we create Treatment Episodes that are child of first Disease Occurrence Episodes. The idea would be if you encounter Recurrence then you would make another entry in the Episode Table which would be the child of Disease First Occurrence. We do have a Disease Recurrence Episode Concept. In the Episode Object Concept, we would just repeat the Diagnosis from the Disease First Occurrence.
+Tumor Registry has a field that indicates recurrence occurred for this primary cancer diagnosis. Right now, we create Treatment Episodes that are child of first Disease Occurrence Episodes. The idea would be if you encounter Recurrence then you would make another entry in the Episode Table which would be the child of Disease First Occurrence. We do have a Disease Recurrence Episode Concept. In the Episode Object Concept, we would just repeat the Diagnosis from the Disease First Occurrence.
 
 ### 4) Derive surgery episodes #272 & Derive Radiotherapy episodes #271 ->  
 
