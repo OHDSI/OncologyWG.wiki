@@ -1,3 +1,40 @@
+## Development Meeting Notes 5/6/2020
+
+### 1) Discussion around a convention to address those diagnostic records that don’t have dates
+
+a. Background information -> In the MSK data, 30% of current patients (COVID cohort) who have diagnostic data in Tumor Registry have not been ETLed to OMOP because the current ETL script does not address those diagnostic records that don’t have dates. This could result in loss of information. 
+
+b. Tumor registries have a mandate on what’s reportable and what’s not, like benign neoplasm (Not mandated to report to the govt). Some hospital registries want to track all regardless even if they are benign. Don’t know if the 30% reported as not having dates fall in the non-reportable category. 
+
+c. NAACCR itself has date of diagnosis flag (391) which if black then there is a date if the value of this field is ‘12’ that means the date of diagnosis is unknown. NAACCR file format allows for diagnosis date to be empty. In these cases, where the NAACCR format has 12, it’s okay to put them in the observation table. 
+
+d. Typically, if there are any other dates like date of therapy, date of surgery then the diagnosis date can be inferred. The question arises when only tumor registry information is available and date information cannot be inferred. What do we do in such cases? How useful is this data at all? Should we have a convention in such cases? Rimma is investigating if a date can be inferred. 
+
+e. One suggestion is that only in cases where the date can be inferred will we place the record in the Observation table. Rimma will have more information next week to be able to answer contextual questions. The complete requirement in this case is as below:
+   i. For the Condition Concepts, Conditions as observation_concept_id = “History Of” and value_as_concept_id = Condition Concept (ICDO3 combination). 
+   ii. For the tumor modifiers, they are already a combination of attribute value. May be some violations of conventions, like storing measurement concepts in the observation table. However, we can’t really say “History of” + “Grade” + “4” because we don’t have the fields in Observation.
+   iii.	Map all other modifiers the same way we are storing them in Measurement
+   iv.	Have connection between Condition and Modifier records in Observation the same way we have it in Measurement via observation_event_id and obs_event_field_concept_id
+   v.	Have observation date as the inferred date. 
+   vi.	For Tumor measurements we don’t have a good way to identify them to map to Observation
+   vii.	Mixing domains is a concern. Don’t know what can be done. Should we duplicate all the concepts.
+
+f. In cases where the date cannot be inferred, a suggestion may be to write logic to find the Condition Date. If MSK has NAACCR on top of EHR, find min Condition Date under ICDO in the Condition table using SNOMED codes. This could be the Diagnosis Date which is derived. This is where we could put the Concept Type ID = ‘derived’. This recommendation involves reconciliation between EHR and Tumor Registry. The Condition table will first have to be populated by EHR/Claims Conditions and then get to Tumor Registry and do the derivation. If there is no EHR data, then it’s a modeling question that needs to be address with the bigger modeling team. 
+
+g. Another suggestion to explore is Qi recommendation to add additional type concept like “Date not known”? -> need to vet this with others. 
+
+h. An overall recommendation is to build/make available a MetaData with concepts about the trustworthiness that could be referenced when defining cohorts as a routine part of cohort definition. This would allow us to solve issues around aspects where certain people and events are less trust worthy so they can be treated differently. Recording such a metadata during ETL or after would be useful.
+ 
+### 2) Update on studies
+a. Bladder Cancer study – MSK; Still working on study to incorporate the ICD codes for MSK. Henry has been working on additional requirements for this study.
+b. Colorectal Cancer study – Update. No action needed as this point. If Bayer wants a study built, they will need to fund the effort around building the cohort and study development. The OHDSI community will be engaged at the point where the study needs to be executed on our network of participants/data.
+
+### 3) Create disease recurrence episode and link it to first episode from Tumor Registry #270 -> The modeling group needs to help us decide if the metastasis information needs to be included as Measurement of Disease First Occurrence or it should be a separate Disease Episode entry that is then linked it to the first episode (for the first occurrence). Tumor Registry has a field that says recurrence occurred for this primary cancer diagnosis. Right now, we create Treatment Episodes that are child of first Disease Occurrence Episodes. The idea would be if you encounter Recurrence then you would make another entry in the Episode Table which would be the child of Disease First Occurrence. We do have a Disease Recurrence Episode Concept. In the Episode Object Concept, we would just repeat the Diagnosis from the Disease First Occurrence.
+
+### 4) Derive surgery episodes #272 & Derive Radiotherapy episodes #271 ->  For Tumor Registry, we can use the Tumor Registry Concepts because OROT has these mapped from CPT to NAACCR Codes. We can use NAACCR codes to create Treatment Episodes. The OROT vocabulary gives us the ability to identify Surgery Code or Radiotherapy Codes based on the CPT code. If we use the OROT vocabulary, we could create Surgery or Radiation Episodes using the NAACCR Vocabulary from EHR or Claims data. MSK is trying to do this now for their COVID patients. Rimma will talk to Michael offline and discuss their approach for the derivation of Surgeries and Radiotherapy. 
+
+
+
 # Development Meeting 4/8/2020
 
 Key discussion points:
