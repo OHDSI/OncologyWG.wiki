@@ -27,8 +27,11 @@ exactly cancer targeted medications. Should be connected via 'Is a' relationship
 1. Define concepts that will go to the episode table that will represent the high-level information for Chemo, Radiation, Surgery, Immunotherapy, Targeted Therapy etc.
 
     a.	Chemo, Immuno and Endocrine are discussed above. 
+    
     b.	For Surgery, there is a SNOMED concept. 
+    
     c.	For Radiation Therapy, investigation is needed between SNOMED and HemonOnc.org. Comparison needs to be done (similar to the comparison between HemOnc.org and ATC) to choose best concepts for Radiation Therapy. The Radiation Concepts can also be obtained from the NCIT list below.
+    
     d.	For Targeted Therapy (does not exist in OMOP) -> Targeted Therapy drugs are spread across HemonOnc.org Chemo and ATC Antineoplastic. Ask Jeremy why he does not have a component class called Targeted Therapy. Seems like he’s mis-classifying things. One suggestion is to bring NCIT into OMOP and add OMOP Extension concepts like what was done for COVID concepts. Dima will run this by Christian for his agreement on the approach of bringing in NCIT.
 
 Concept	Semantic Type
