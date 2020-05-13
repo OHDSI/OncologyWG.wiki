@@ -1,3 +1,60 @@
+## Vocabulary Meeting Notes- 5/7/2020
+
+### For the task to collapse Hemonc.org and ATC into one classification, below are Dima’s findings:
+
+1. HemOnc 'Chemotherapy' category is relatively clean. Should be connected via 'Is a' relationship to ATC L01 'Antineoplastic', HemOnc ‘Immunotherapy' is relatively clean having 
+exactly cancer targeted medications. Should be connected via 'Is a' relationship to ATC L01 Antineoplastic
+
+2. 'HemOnc Endocrine' contains a lot of drugs that could be used in non-cancer treatment, for example 'Fluoxymesterone' is used for treatment of low testosterone levels in men, delayed puberty in boys, breast cancer in women, and anemia. The recommendation is that this category should be ignored. Instead, ATC L02 'ENDOCRINE THERAPY' should be used to define ENDOCRINE CANCER THERAPY ATC L03 IMMUNOSTIMULANTS and L04 IMMUNOSUPPRESSANTS categories contain the drugs which can be used in other than cancer conditions.
+3. Based on the above findings, below are the recommendations:
+    i. Chemotherapy -> concept_id =35807188 -> Hemonc chemotherapy
+    ii. Immunotherapy -> concept_id = 35807189 -> Hemonc Immunotherapeutic
+    iii. Endocrine -> concept_id = 21603812 -> ATC L02 ENDOCRINE THERAPY 35807188 (Hemonc chemotherapy) and 35807189 -> 
+         Hemonc 
+    iv.	Immunotherapeutic should be linked via 'Is a' to 21601387 (ATC 'Antineoplastic').
+    v.	Details on the comparison can be found in the link below ->
+        https://github.com/OHDSI/OncologyWG/blob/master/documentation/hemonc_vs_atc.xlsx
+
+
+### To create high level treatment concepts in order to produce episodes about the treatment for both detailed drug information and were we only have high level drug information from cancer registry sources, we need to: 
+
+1. Define concepts that will go to the episode table that will represent the high-level information for Chemo, Radiation, Surgery, Immunotherapy, Targeted Therapy etc.
+
+    a.	Chemo, Immuno and Endocrine are discussed above. 
+    b.	For Surgery, there is a SNOMED concept. 
+    c.	For Radiation Therapy, investigation is needed between SNOMED and HemonOnc.org. Comparison needs to be done (similar to the comparison between HemOnc.org and ATC) to choose best concepts for Radiation Therapy. The Radiation Concepts can also be obtained from the NCIT list below.
+    d.	For Targeted Therapy (does not exist in OMOP) -> Targeted Therapy drugs are spread across HemonOnc.org Chemo and ATC Antineoplastic. Ask Jeremy why he does not have a component class called Targeted Therapy. Seems like he’s mis-classifying things. One suggestion is to bring NCIT into OMOP and add OMOP Extension concepts like what was done for COVID concepts. Dima will run this by Christian for his agreement on the approach of bringing in NCIT.
+
+Concept	Semantic Type
+Targeted Therapy	Therapeutic or Preventive Procedure
+Targeted Molecular Therapy	Therapeutic or Preventive Procedure
+Targeted Fusion Protein Therapy	Therapeutic or Preventive Procedure
+Targeted Therapy Agent
+Targeted Fusion Protein Therapy	Therapeutic or Preventive Procedure
+Targeted Therapy Agent
+Targeted Fusion Protein Therapy	Therapeutic or Preventive Procedure
+Targeted Therapy Agent
+Targeted Fusion Protein Therapy	Therapeutic or Preventive Procedure
+Targeted Therapy Agent
+Targeted Fusion Protein Therapy	Therapeutic or Preventive Procedure
+Targeted Therapy Agent
+Targeted Fusion Protein Therapy	Therapeutic or Preventive Procedure
+Targeted Therapy Agent
+Radiotherapies, Targeted	Therapeutic or Preventive Procedure
+Targeted cancer therapy
+Radiotherapies, Targeted	Therapeutic or Preventive Procedure
+Targeted cancer therapy
+Targeted Protein Toxin Therapy	Therapeutic or Preventive Procedure
+Targeted radionuclide therapy	Therapeutic or Preventive Procedure
+
+
+### Once the high level concepts are added to the vocabulary, for concepts from Cancer Registry, it will directly map to top level concepts (defined above). Where there is no registry information and only Claims/EMR information is available, the task is to link existing drugs to the high-level concepts that we are creating, put them in hierarchy with the highest level as being what we have identified in #1 above.
+
+### Discuss the creation of new domain for Regimens (Jeremy’s). Dima suggested getting rid of ‘Regimen’ domain and assign the Regimes to the ‘Drug’ domain. Rimma does not think this will work because whatever is placed in ‘Drug’ domain has specific set of drug attributes which regimes don’t have. They don’t belong to the ‘Drug’ domain. This needs to be discussed further.
+
+
+
+
 ## Meeting Notes - 4/30/2020
 
 ### 1) Creating standard concepts for high Level treatments (Surgery and Radiotherapy) 
