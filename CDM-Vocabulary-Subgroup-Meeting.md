@@ -34,6 +34,10 @@ exactly cancer targeted medications. Should be connected via 'Is a' relationship
     
     d.	For Targeted Therapy (does not exist in OMOP) -> Targeted Therapy drugs are spread across HemonOnc.org Chemo and ATC Antineoplastic. Ask Jeremy why he does not have a component class called Targeted Therapy. Seems like he’s mis-classifying things. One suggestion is to bring NCIT into OMOP and add OMOP Extension concepts like what was done for COVID concepts. Dima will run this by Christian for his agreement on the approach of bringing in NCIT.
 
+<table>
+<tr><td>/<td></tr>
+</table>
+
 Concept	Semantic Type
 Targeted Therapy	Therapeutic or Preventive Procedure
 Targeted Molecular Therapy	Therapeutic or Preventive Procedure
