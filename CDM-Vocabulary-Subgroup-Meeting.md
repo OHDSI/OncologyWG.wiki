@@ -6,12 +6,18 @@
 exactly cancer targeted medications. Should be connected via 'Is a' relationship to ATC L01 Antineoplastic
 
 2. 'HemOnc Endocrine' contains a lot of drugs that could be used in non-cancer treatment, for example 'Fluoxymesterone' is used for treatment of low testosterone levels in men, delayed puberty in boys, breast cancer in women, and anemia. The recommendation is that this category should be ignored. Instead, ATC L02 'ENDOCRINE THERAPY' should be used to define ENDOCRINE CANCER THERAPY ATC L03 IMMUNOSTIMULANTS and L04 IMMUNOSUPPRESSANTS categories contain the drugs which can be used in other than cancer conditions.
+
 3. Based on the above findings, below are the recommendations:
+
     i. Chemotherapy -> concept_id =35807188 -> Hemonc chemotherapy
+
     ii. Immunotherapy -> concept_id = 35807189 -> Hemonc Immunotherapeutic
+
     iii. Endocrine -> concept_id = 21603812 -> ATC L02 ENDOCRINE THERAPY 35807188 (Hemonc chemotherapy) and 35807189 -> 
          Hemonc 
+
     iv.	Immunotherapeutic should be linked via 'Is a' to 21601387 (ATC 'Antineoplastic').
+
     v.	Details on the comparison can be found in the link below ->
         https://github.com/OHDSI/OncologyWG/blob/master/documentation/hemonc_vs_atc.xlsx
 
