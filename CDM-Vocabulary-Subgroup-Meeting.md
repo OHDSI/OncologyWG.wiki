@@ -38,7 +38,7 @@ exactly cancer targeted medications. Should be connected via 'Is a' relationship
 <tr><td>/<td></tr>
 </table>
 
-Concept	Semantic Type
+|Concept|	Semantic Type|
 Targeted Therapy	Therapeutic or Preventive Procedure
 Targeted Molecular Therapy	Therapeutic or Preventive Procedure
 Targeted Fusion Protein Therapy	Therapeutic or Preventive Procedure
