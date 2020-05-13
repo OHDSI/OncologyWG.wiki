@@ -35,31 +35,15 @@ exactly cancer targeted medications. Should be connected via 'Is a' relationship
     d.	For Targeted Therapy (does not exist in OMOP) -> Targeted Therapy drugs are spread across HemonOnc.org Chemo and ATC Antineoplastic. Ask Jeremy why he does not have a component class called Targeted Therapy. Seems like he’s mis-classifying things. One suggestion is to bring NCIT into OMOP and add OMOP Extension concepts like what was done for COVID concepts. Dima will run this by Christian for his agreement on the approach of bringing in NCIT.
 
 <table>
-<tr><td>/<td></tr>
+<tr><td>Concept</td><td>Concept</td></tr>
+<tr><td>Targeted Therapy</td><td>Therapeutic or Preventive Procedure</td></tr>
+<tr><td>Targeted Molecular Therapy</td><td>Therapeutic or Preventive Procedure</td></tr>
+<tr><td>Targeted Fusion Protein Therapy</td><td>Therapeutic or Preventive Procedure Targeted Therapy Agent</td></tr>
+<tr><td>Radiotherapies, Targeted</td><td>Therapeutic or Preventive Procedure Targeted cancer therapy</td></tr>
+<tr><td>Targeted Protein Toxin Therapy</td><td>Therapeutic or Preventive Procedure</td></tr>
+<tr><td>Targeted radionuclide therapy</td><td>Therapeutic or Preventive Procedure</td></tr>
 </table>
-
-|Concept|	Semantic Type|
-Targeted Therapy	Therapeutic or Preventive Procedure
-Targeted Molecular Therapy	Therapeutic or Preventive Procedure
-Targeted Fusion Protein Therapy	Therapeutic or Preventive Procedure
-Targeted Therapy Agent
-Targeted Fusion Protein Therapy	Therapeutic or Preventive Procedure
-Targeted Therapy Agent
-Targeted Fusion Protein Therapy	Therapeutic or Preventive Procedure
-Targeted Therapy Agent
-Targeted Fusion Protein Therapy	Therapeutic or Preventive Procedure
-Targeted Therapy Agent
-Targeted Fusion Protein Therapy	Therapeutic or Preventive Procedure
-Targeted Therapy Agent
-Targeted Fusion Protein Therapy	Therapeutic or Preventive Procedure
-Targeted Therapy Agent
-Radiotherapies, Targeted	Therapeutic or Preventive Procedure
-Targeted cancer therapy
-Radiotherapies, Targeted	Therapeutic or Preventive Procedure
-Targeted cancer therapy
-Targeted Protein Toxin Therapy	Therapeutic or Preventive Procedure
-Targeted radionuclide therapy	Therapeutic or Preventive Procedure
-
+	
 
 ### Once the high level concepts are added to the vocabulary, for concepts from Cancer Registry, it will directly map to top level concepts (defined above). Where there is no registry information and only Claims/EMR information is available, the task is to link existing drugs to the high-level concepts that we are creating, put them in hierarchy with the highest level as being what we have identified in #1 above.
 
