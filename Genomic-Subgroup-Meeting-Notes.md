@@ -1,3 +1,26 @@
+## Genomic meeting notes 5/12/2020
+
+### CoMMpass data from the public domain (NCBI dbGaP)
+     a.	Plan is to download this from the public domain. Need to work on storage of the data.
+     b. Christian is working on resource assignment for OMOP conversion of clinical data
+
+### MMRF Use Cases
+
+     a.	Answered use case -> What is the impact of translocation of chromosomes 4 and 14 on prognosis of Multiple Myeloma (disease progression) 
+
+     b.	Unanswered use case -> Does the presence of absence of Q121 translocation or insertion of 1P (Chromosome 14) impact the prognosis of high-risk patients.
+
+### Summary of our discussion with Alex from VICC
+
+     a.	Since the goal of the OHDSI Genomic efforts is to have a list of concepts, it was decided that metaKB is a good place to start. OHDSI Genomic WG to figure out what attributes are needed for our conceptual starting point. Based on the attributes, Alex will pull out the relevant data from metaKB, standardize it to the specification that is required by OHDSI and create a recurring flat file that we can grab. Coordinate on a repo to place this information. 
+
+    b.	If OHDSI gets new concepts, assuming they are in the cancer domain, OHDSI can provide these to CIVIC that has a curation interface. metaKB updates from CIVIC so it goes through the natural flow without manual intervention.
+
+### Vocabulary task based on discussion with Alex
+    a.	Dima walked through the attributes we will need for our conceptual starting point and provide this information to Alex. Alex will pull out the relevant data from metaKB, standardize it to the specification that is required by OHDSI and create a recurring flat file that we can grab. 
+    b. Genomic Subgroup team will review the attributes for completeness for the MVP before sending it to Alex.
+
+
 ## Genomic meeting Notes 5/5/2020
 
 ### 1) Update on meeting with MMRF to discuss next steps with their contribution to the OHDSI Genomic efforts
