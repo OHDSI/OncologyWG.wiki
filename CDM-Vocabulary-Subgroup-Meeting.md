@@ -1,21 +1,20 @@
 ## Vocabulary Meeting Notes - 5/14/2020
 
-1) To create high level treatment concepts (Chemo, Radiation, Surgery, Immunotherapy, Targeted Therapy etc) in order to produce episodes about the treatment
+1) To create high level treatment concepts (Chemo, Radiation, Surgery, Immunotherapy, Targeted Therapy etc) below are the mappings
 
-     a. The task to collapse Hemonc.org and ATC into one classification was complete. Below are the recommendations:
-           i. Chemotherapy -> concept_id =35807188 -> Hemonc chemotherapy
+           a. Chemotherapy -> concept_id =35807188 -> Hemonc chemotherapy
 
-           ii. Immunotherapy -> concept_id = 35807189 -> Hemonc Immunotherapeutic
+           b. Immunotherapy -> concept_id = 35807189 -> Hemonc Immunotherapeutic
 
-           iii. Endocrine -> concept_id = 21603812 -> ATC L02 ENDOCRINE THERAPY 
+           c. Endocrine -> concept_id = 21603812 -> ATC L02 ENDOCRINE THERAPY 
                                         35807188 -> Hemonc chemotherapy
                                         35807189 -> Hemonc 
 
-           iv. Immunotherapeutic should be linked via 'Is a' to 21601387 (ATC 'Antineoplastic'). Details on the comparison 
+           d. Immunotherapeutic should be linked via 'Is a' to 21601387 (ATC 'Antineoplastic'). Details on the comparison 
               can be found in the link https://github.com/OHDSI/OncologyWG/blob/master/documentation/hemonc_vs_atc.xlsx
 
-           v. For Surgery, there is a SNOMED concept. 
-           vi. For Radiation Therapy, Dima investigated SNOMED, HemonOnc.org and NCI. The Radiation Concepts from the NCIT 
+           e. For Surgery, there is a SNOMED concept. 
+           f. For Radiation Therapy, Dima investigated SNOMED, HemonOnc.org and NCI. The Radiation Concepts from the NCIT 
               list https://ncim.nci.nih.gov/ncimbrowser/ConceptReport.jsp?dictionary=NCI%20Metathesaurus&code=C0877346
                    
                    (1) There are no overlaps between SNOMED and HemOnc.org. HemOnc.org has regimens as descendants. SNOMED 
