@@ -1,3 +1,44 @@
+## Vocabulary Meeting Notes - 5/14/2020
+
+1) To create high level treatment concepts (Chemo, Radiation, Surgery, Immunotherapy, Targeted Therapy etc) in order to produce episodes about the treatment
+     a. The task to collapse Hemonc.org and ATC into one classification was complete. Below are the recommendations:
+           a. Chemotherapy -> concept_id =35807188 -> Hemonc chemotherapy
+
+           b. Immunotherapy -> concept_id = 35807189 -> Hemonc Immunotherapeutic
+
+           c. Endocrine -> concept_id = 21603812 -> ATC L02 ENDOCRINE THERAPY 
+                                        35807188 -> Hemonc chemotherapy
+                                        35807189 -> Hemonc 
+
+           d. Immunotherapeutic should be linked via 'Is a' to 21601387 (ATC 'Antineoplastic'). Details on the comparison 
+              can be found in the link https://github.com/OHDSI/OncologyWG/blob/master/documentation/hemonc_vs_atc.xlsx
+
+           e. For Surgery, there is a SNOMED concept. 
+           f. For Radiation Therapy, Dima investigated SNOMED, HemonOnc.org and NCI. The Radiation Concepts from the NCIT 
+              list https://ncim.nci.nih.gov/ncimbrowser/ConceptReport.jsp?dictionary=NCI%20Metathesaurus&code=C0877346
+                   1. There are no overlaps between SNOMED and HemOnc.org. HemOnc.org has regimens as descendants. SNOMED 
+                   represents vastly different list of concepts in terms of the semantic types/attributes like Oral 
+                   Therapy, Gama Therapy etc. 
+                   2. Essentially, HemOnc.org and SNOMED cannot be compared. For the high-level concepts for Radiation, 
+                   most of the concepts were found in SNOMED. SNOMED is larger but lacks the granularity we need in 
+                   oncology. Certain concepts are not represented well in SNOMED. With SNOMED, most of the granular 
+                   Radiation Therapy procedures are represented by CPT codes, there is no formal link between CPT and 
+                   SNOMED. This is a huge undertaking to do the linkage.
+                   3. In conclusion, for Radiation Therapy the hierarchy present in SNOMED and HemOnc.org are vastly 
+                   different.
+                   4. NCI does not have hierarchy. NCIT (OROT and Thoracic Society) has CPT to SEER classifications that 
+                   are used in the cancer domain and widely accepted. Using NCI will allow us to work with a well- 
+                   established classification system instead of creating our own. 
+                   5. For Diagnostic Representation SNOMED is a very good foundation. For Radiation Therapy procedures, we 
+                   need a well-defined classification system which NCI offers. 
+
+           g. For Targeted Therapy (does not exist in OMOP) -> Targeted Therapy drugs are spread across HemonOnc.org Chemo 
+           and ATC Antineoplastic. Ask Jeremy why he does not have a component class called Targeted Therapy. Seems like 
+           he’s mis-classifying things. Dima will review with Christian the suggestion to bring NCIT into OMOP and add 
+           OMOP Extension 
+
+2) For tumor diagnostic records that don’t have dates (MSK COVID patients) Rimma’s investigation concluded that the dates cannot be inferred from EHR data. Rimma will write up a proposal on how to model this and send it out for internal review before bringing it up with the Modeling team
+
 ## Vocabulary Meeting Notes- 5/7/2020
 
 ### For the task to collapse Hemonc.org and ATC into one classification, below are Dima’s findings:
