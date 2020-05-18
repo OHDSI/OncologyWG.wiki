@@ -8,24 +8,39 @@
 5. Data model for Oncology (Episodes and connection between cancer diagnosis and modifiers)
 
 ### Sync up on discussion/follow-up items with Jeremy and Donna 
-a. Long-term -> Any elements of CANMed that are valuable will be incorporated in Hemonc.org in the future. CANMed is the Drug part of OROT. It has the curation of cancer indication for organ. It has curation of 95% certainty of a cancer drug treatment, this is what HemOnc.org does not have. So far, we have manual curated drugs for active treatments. 
-b. Medium-term -> If Jeremy can provide a list of OncoTree mappings (Ontology system created by 3 institutions), Rimma can provide high level classification which can be mapped to SNOMED.
-c. Short-term -> Donna curate the list of ATC/ Hemonc.org agents is the best we can do. 
-d. Hemonc.org’s disease indications mapping to SNOMED, Jeremy explained that indications are done at a much higher level than diagnoses. Therefore, it does not make sense to map to ICDO -> Do we need anything from Jeremy? 
-e. Per Christian -> The steps in sequential order are as below:
-i. Get standard concepts for Genomic Aberrations (point mutations, insertions, deletions, and copy-number variations.)
-ii. Get standard concepts for Staging
-iii. Get standard concepts for Tumor Attributes
-iv. Map NAACR, CAP, AJCC into these
 
-f. OROT -> Surgery and Radiotherapy old version. Need new version from Valentina.
-g. Incorporate high group therapy mappings for Radiotherapy and Surgeries into OMOP vocabulary
-h. Definitions of active treatment by CCC19 (Treatment is active) -> 3 months prior to COVID diagnosis on cancer-directed drugs, radiotherapy, surgery, or BMT
-i. Definitions of Active/Non-Active Cancer -> Remission/No Evidence/Active Cancer Responding/ Active Cancer Stable/ Active Cancer Worsening/ Active Cancer Unknown 
-j. Inclusion of cancer diagnosis (Disease is active) -> 3 year back is too short, at least 5 years
+1. Long-term -> Any elements of CANMed that are valuable will be incorporated in Hemonc.org in the future. CANMed is the Drug part of OROT. It has the curation of cancer indication for organ. It has curation of 95% certainty of a cancer drug treatment, this is what HemOnc.org does not have. So far, we have manual curated drugs for active treatments. 
+
+2. Medium-term -> If Jeremy can provide a list of OncoTree mappings (Ontology system created by 3 institutions), Rimma can provide high level classification which can be mapped to SNOMED.
+
+3. Short-term -> Donna curate the list of ATC/ Hemonc.org agents is the best we can do. 
+
+4. Hemonc.org’s disease indications mapping to SNOMED, Jeremy explained that indications are done at a much higher level than diagnoses. Therefore, it does not make sense to map to ICDO -> Do we need anything from Jeremy? 
+
+5. Per Christian -> The steps in sequential order are as below:
+
+6. Get standard concepts for Genomic Aberrations (point mutations, insertions, deletions, and copy-number variations.)
+
+7. Get standard concepts for Staging
+
+8. Get standard concepts for Tumor Attributes
+
+9. Map NAACR, CAP, AJCC into these
+
+10. OROT -> Surgery and Radiotherapy old version. Need new version from Valentina.
+
+11. Incorporate high group therapy mappings for Radiotherapy and Surgeries into OMOP vocabulary
+
+12. Definitions of active treatment by CCC19 (Treatment is active) -> 3 months prior to COVID diagnosis on cancer-directed drugs, radiotherapy, surgery, or BMT
+
+13. Definitions of Active/Non-Active Cancer -> Remission/No Evidence/Active Cancer Responding/ Active Cancer Stable/ Active Cancer Worsening/ Active Cancer Unknown 
+
+14. Inclusion of cancer diagnosis (Disease is active) -> 3 year back is too short, at least 5 years
 
 ### Discuss Nebraska Lexicon funding and next steps to help them complete the mapping
-a.	On-hold for now since Nebraska Lexicon is busy with COVID issues
+
+1. On-hold for now since Nebraska Lexicon is busy with COVID issues
+
 ### Status on CAP license -> Christian to reach out for license. Has requested feedback from Mik and Michael on their assessment of mapping of histology. 
 
 
