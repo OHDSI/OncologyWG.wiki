@@ -1,4 +1,37 @@
-** Meeting Notes 2/4 **
+## Outreach Meeting Notes 5/5/2020
+
+### JCO CCI Special Edition Paper publication -> Rimma to setup meeting to discuss this further. Due in July.
+1. Background/Problem Statement (Challenges related to research across diff assets, there is no standard to get insight out of patients, review of different classification systems, how our Oncology harmonization efforts are going to be used by the OHDSI community to do open science research in accordance with what NIH- FAIR—Findable, Accessible, Interoperable, Reusable guidelines)
+2. Normalizing ICO-SNOMED
+3. Normalizing CAP in terms of classification
+4. Integrating NAACCR, challenges and next steps
+5. Data model for Oncology (Episodes and connection between cancer diagnosis and modifiers)
+
+### Sync up on discussion/follow-up items with Jeremy and Donna 
+a. Long-term -> Any elements of CANMed that are valuable will be incorporated in Hemonc.org in the future. CANMed is the Drug part of OROT. It has the curation of cancer indication for organ. It has curation of 95% certainty of a cancer drug treatment, this is what HemOnc.org does not have. So far, we have manual curated drugs for active treatments. 
+b. Medium-term -> If Jeremy can provide a list of OncoTree mappings (Ontology system created by 3 institutions), Rimma can provide high level classification which can be mapped to SNOMED.
+c. Short-term -> Donna curate the list of ATC/ Hemonc.org agents is the best we can do. 
+d. Hemonc.org’s disease indications mapping to SNOMED, Jeremy explained that indications are done at a much higher level than diagnoses. Therefore, it does not make sense to map to ICDO -> Do we need anything from Jeremy? 
+e. Per Christian -> The steps in sequential order are as below:
+i. Get standard concepts for Genomic Aberrations (point mutations, insertions, deletions, and copy-number variations.)
+ii. Get standard concepts for Staging
+iii. Get standard concepts for Tumor Attributes
+iv. Map NAACR, CAP, AJCC into these
+
+f. OROT -> Surgery and Radiotherapy old version. Need new version from Valentina.
+g. Incorporate high group therapy mappings for Radiotherapy and Surgeries into OMOP vocabulary
+h. Definitions of active treatment by CCC19 (Treatment is active) -> 3 months prior to COVID diagnosis on cancer-directed drugs, radiotherapy, surgery, or BMT
+i. Definitions of Active/Non-Active Cancer -> Remission/No Evidence/Active Cancer Responding/ Active Cancer Stable/ Active Cancer Worsening/ Active Cancer Unknown 
+j. Inclusion of cancer diagnosis (Disease is active) -> 3 year back is too short, at least 5 years
+
+### Discuss Nebraska Lexicon funding and next steps to help them complete the mapping
+a.	On-hold for now since Nebraska Lexicon is busy with COVID issues
+### Status on CAP license -> Christian to reach out for license. Has requested feedback from Mik and Michael on their assessment of mapping of histology. 
+
+
+
+
+## Meeting Notes 2/4
 
 1)	EU Oncology Workshop
 a.	First goal with the EU Oncology Workshop is to orient the participants towards an introduction of OHDSI. Benefits of a common data model and vocabulary. How can the CDM be leveraged in the Oncology space. 
