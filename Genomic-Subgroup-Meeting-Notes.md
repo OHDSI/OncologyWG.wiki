@@ -1,3 +1,42 @@
+## Genomic Meeting Notes 5/19/2020
+
+### Review attributes Denys provided for our conceptual starting point before sending this information to Alex. Alex will pull out the relevant data from metaKB, standardize it to the specification that is required by OHDSI and create a recurring flat file that we can grab. 
+    
+     1) There are additional fields that we may not need. For example, we probably don’t need the drugs. Group will review 
+     and provide feedback on google docs.
+     
+     2) How can we identify the unique ID? Is Alex going to give this to us? 
+     
+     3) We may consider providing Alex with high level description of what we want that way he can assist with what fields 
+     will be useful to us. 
+
+     4) Request from Alex to provide a CSV that has Allele ID, Common Name, Synonyms. Allele is at DNA level then we have 
+     the gene level. 
+     
+     5) Questions for Ales ->
+         
+         i. If column AC (Links) is the same value for similar variants like in case of row 7 and 8. 
+         
+         ii. If there is one item/variable in this link that we can chose to anchor similar variants even though they are 
+         from 2 different knowledge basis. Where is the common identifier? Is it the Allele ID? 
+         
+         iii. If 2 variants from 2 different knowledge-bases are the same, is it safe to assume that they have the same 
+         Allele ID.
+     
+      6) Need more examples from Denys especially for similar variants.
+
+### MMRF POC - Use Cases
+
+1) Answered use case -> What is the impact of translocation of chromosomes 4 and 14 on prognosis of Multiple Myeloma (disease progression) 
+
+2) Unanswered use case -> Does the presence of absence of Q121 translocation or insertion of 1P (Chromosome 14) impact the prognosis of high-risk patients.
+
+3) Time to progression can be obtained from the Clinical data; Public domain has genomic and clinical data; 2 tables in clinical data gives time to progression and extracting translocation. Clinical and genomic files are maintained in 2 diff tables. We don’t create cuts of data that we maintain. We achieve this using cohorts. There is a table called cohort that preserves the data needed for the study.
+
+4) Ask Lee Evans what the security level is on the OHDSI AWS cloud. Maybe we can do ETL with a subset of the data. 
+
+
+
 ## Genomic meeting notes 5/12/2020
 
 ### CoMMpass data from the public domain (NCBI dbGaP)
