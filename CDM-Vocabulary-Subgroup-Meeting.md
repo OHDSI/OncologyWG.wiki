@@ -6,13 +6,21 @@
 3. Michael and Rimma are writing a proposal to make it ready by next week. With explicit references and give it to the group for consideration. Domain experts have looked at the codes, take high level concepts used in multiple registries and mapped them together. This will be a hierarchy maintained by us and a bunch of domain experts and we will not depend on the changes that may happen with ATC, SNOMED which are not domain focused. This will include targeted therapy also. ASCO will be helpful. These will be propagated throughout so we should pay attention.
 4. The proposal will include the creation of new domain for Treatment Regimens (Jeremy’s). Drug vs Regimen
 5. Once the high-level concepts are added to the vocabulary ->
-> a. For concepts from Cancer Registry, it will directly map to top level concepts (defined above). 
-> b. Where there is no registry information and only Claims/EMR information is available, there is a task to link drugs to the high-level concepts that we are creating, put them in hierarchy with the highest level as being identified above.
+           > a. For concepts from Cancer Registry, it will directly map to top level concepts (defined above). 
+           > b. Where there is no registry information and only Claims/EMR information is available, there is a task to 
+           link drugs to the high-level concepts that we are creating, put them in hierarchy with the highest level as 
+           being identified above.
 ### Proposal to store radiology diagnosis report in OMOP CDM -> 
-> RadLex, a specialized radiology terminology, recommended by MSK Radiology Informatics is being evaluated. It is very comprehensive and covers every nuanced aspect of breast radiology. RadLex procedures are linked to LOINC (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6016707/). Other aspects of RadLex like anatomic site or finding are not linked to any standard terminology. MSK team is exploring it now and will make a proposal of incorporating it into OMOP vocabulary.
-> RadLex originated code exist in OMOP concpet_ids for measurement. The radiology procedures are stored in Procedure_Occurrence table. We need to standardize the concept_ids for radiology procedures, too.
-> Looking at RadLex vs SNOMED and running into high level vs low level granularity and how it projects to the real-world data. Not ready to give a proposal. Can give an overview around mid-July.
-https://forums.ohdsi.org/t/proposal-to-store-radiology-diagnosis-report-in-omop-cdm/8797
+           > RadLex, a specialized radiology terminology, recommended by MSK Radiology Informatics is being evaluated. It 
+           is very comprehensive and covers every nuanced aspect of breast radiology. RadLex procedures are linked to 
+           LOINC (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6016707/). Other aspects of RadLex like anatomic site or 
+           finding are not linked to any standard terminology. MSK team is exploring it now and will make a proposal of 
+           incorporating it into OMOP vocabulary.
+           > RadLex originated code exist in OMOP concpet_ids for measurement. The radiology procedures are stored in 
+           Procedure_Occurrence table. We need to standardize the concept_ids for radiology procedures, too.
+           > Looking at RadLex vs SNOMED and running into high level vs low level granularity and how it projects to the 
+           real-world data. Not ready to give a proposal. Can give an overview around mid-July.
+           https://forums.ohdsi.org/t/proposal-to-store-radiology-diagnosis-report-in-omop-cdm/8797
 
 ### Evaluation of NCI to close the Tumor Attributes gap -> We need to figure out what is in NCI, where is it coming from, is it good and fill the attributes. Dima will do an assessment of NCI and present to the team. 
 
