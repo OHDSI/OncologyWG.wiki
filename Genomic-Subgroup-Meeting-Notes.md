@@ -1,3 +1,19 @@
+## Genomic Meeting Notes 5/26/2020
+
+### Update on our request for the metaKB file inclusion from Alex
+
+1. Below is what we have requested from Alex
+   > i.	An ID (we create)
+   > ii. A source code (probably HGVS notation or a Variant Lexicon ID or a ClinGen ID, we don’t know yet)
+   > iii. A human readable and computer searchable description
+   > iv.  Some category of what it is, both in terms of type of mutation as well as granularity
+   > v.	 Links to the source of the information  
+
+2. Alex suggested we start with CIViC variants, as CIViC is one of the larger resources of the metaKB by variant count and they are fastest/easiest to work with. Alex is going to put together a table that he thinks makes sense given the above requirements, and we discuss on a call. Once we're happy with the table and strategy, he will expand it out to all the applicable metakb variants. 
+
+3. Possibly setup another follow-up meeting with Alex to discuss after our initial review of what we get from him
+
+
 ## Genomic Meeting Notes 5/19/2020
 
 ### Review attributes Denys provided for our conceptual starting point before sending this information to Alex. Alex will pull out the relevant data from metaKB, standardize it to the specification that is required by OHDSI and create a recurring flat file that we can grab. 
