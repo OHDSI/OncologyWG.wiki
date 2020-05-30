@@ -29,8 +29,11 @@
 9. A detailed presentation of the mapping can be found in the link below:
 https://github.com/OHDSI/OncologyWG/blob/master/documentation/GenomicVocabulariesMVP1.pptx
 10. Denys will start working on the preliminary code to map HGNC and metaKB to the OMOP Vocabulary.
-11. Peter has a software tool call Jannovar (A Java Library for Exome Annotation) that is a fast way of going from VCF to transcript annotations hooked up to diff databases. It adds annotation field to a VCF file. He will setup a demo going from the VCF file to the vocabulary once he receives the metaKB extract that Alex is going to provide.
-12. The high-level next steps are as follows:
+
+### On the topic of developing an ETL to convert VCF file into OMOP
+
+1. Peter has a software tool call Jannovar (A Java Library for Exome Annotation) that is a fast way of going from VCF to transcript annotations hooked up to diff databases. It adds annotation field to a VCF file. He will setup a demo going from the VCF file to the vocabulary once he receives the metaKB extract that Alex is going to provide.
+2. The high-level next steps are as follows:
      
      i.	Alex to produce the extract of metaKB
      
