@@ -17,6 +17,34 @@
 
 3. Possibly setup another follow-up meeting with Alex to discuss after our initial review of what we get from him
 
+### Denys walked us through the mapping of HGNC and metaKB to the OMOP Vocabulary
+1. Ingest HGNC as the gene ontology (this is based on the original plan). They provide human readable names which will be very useful. MetaKB gives us only abbreviation of genes and we need to have HGNC vocabulary as it will be useful to search the genes. We need to create relationship between Gene and Variant as they are present in metaKB and HGNC. 
+2. If HGNC source gives us other names, then we can put it in the Concept_Synonym table
+3. Concept_ID in the Concept table will be created by us
+4. Concept_name is from the definition field in metaKB
+5. Concept_class_id is from the biomarker_type field in metaKB
+6. The concept_synonym_name field in concept_synonym table will have the value from the fields hgvs or synonyms from the metaKB files
+7. The field entrez_d (present in HGNC and metaKB) will be used to link the HGNC record from the concept table to the metaKB record from the concept table
+8. The entrez_id can be mapped to concept_code in the concept table but since HGNC has its own hgnc_id, it’s being mapped to concept_code. This needs further discussion.
+9. A detailed presentation of the mapping can be found in the link below:
+https://github.com/OHDSI/OncologyWG/blob/master/documentation/GenomicVocabulariesMVP1.pptx
+10. Denys will start working on the preliminary code to map HGNC and metaKB to the OMOP Vocabulary.
+11. Peter has a software tool call Jannovar (A Java Library for Exome Annotation) that is a fast way of going from VCF to transcript annotations hooked up to diff databases. It adds annotation field to a VCF file. He will setup a demo going from the VCF file to the vocabulary once he receives the metaKB extract that Alex is going to provide.
+12. The high-level next steps are as follows:
+     
+     i.	Alex to produce the extract of metaKB
+     
+     ii. metaKB extract needs to be ingested into the CDM vocabulary
+     
+     iii. Peter’s application will query the OMOP Vocabulary to obtain the concept codes and low-level coordinates 
+     needed to inspect the VCF file 
+     
+     iv. The application will process the VCF file and the codes and produce an output in the csv format.
+     
+     v.	Input to Peter’s application will be a VCF and a feature list with identifiers, output is Person ID, Concept ID 
+     for the variant. This can then be provided to the public internet to help them with their input format.
+
+
 
 ## Genomic Meeting Notes 5/19/2020
 
