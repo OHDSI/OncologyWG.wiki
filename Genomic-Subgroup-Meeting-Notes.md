@@ -4,9 +4,13 @@
 
 1. Below is what we have requested from Alex
    > i.	An ID (we create)
+
    > ii. A source code (probably HGVS notation or a Variant Lexicon ID or a ClinGen ID, we don’t know yet)
+
    > iii. A human readable and computer searchable description
+
    > iv.  Some category of what it is, both in terms of type of mutation as well as granularity
+
    > v.	 Links to the source of the information  
 
 2. Alex suggested we start with CIViC variants, as CIViC is one of the larger resources of the metaKB by variant count and they are fastest/easiest to work with. Alex is going to put together a table that he thinks makes sense given the above requirements, and we discuss on a call. Once we're happy with the table and strategy, he will expand it out to all the applicable metakb variants. 
