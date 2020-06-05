@@ -1,3 +1,56 @@
+## Development Subgroup Agenda – 5/27/2020
+
+1) University of south wales in Sydney Australia is working on converting their registry to OMOP.
+    
+    a. UNSW has RADOnc and chemotherapy data within MOSAIQ that they will be mapping in its entirety to OMOP Oncology Model using Python to ETL the data.
+    
+    b.	UNSW is planning to include NPL in their extraction pipeline, and to automate some of the mapping generation from configuration files. Using NLP will be necessary to normalize Oncology data.
+    
+    c.	Per Michael, we want to move on to non-tumor registry sources like EHR and Claims.  Northwestern uses MOSAIQ for Radiation Oncology and pulls Radiation Therapy and Gamma Knife Surgery data from MOSAIQ.  Tufts also has MOSAIQ as a local source (more than just RadOnc). Preliminary work has begun at both Northwestern and Tufts to map MOSAIQ and both would be very interested in working on and help mapping MOSAIQ data.  MOSAIQ is pretty popular so having a generic ETL to pull it into the Oncology Extension would be great.  And being Python-based would not be a problem at all.
+    
+    d.	The CAP Cancer checklists ingestion into the OMOP vocabulary should be a boon to NLP efforts, giving a clear target for NLP operation over pathology reports.
+
+2) The Dutch Cancer Registry is making progress with conversion of their registry data to OMOP starting with the Person table. They are looking for use cases that will drive the tables they will tackle first. Michael suggested the below as starting points
+    a. First course diagnosis
+    b. First course treatment (only 1 treatment modality)
+
+3) Update on Drug Regimen Algorithm (Roadmap - Expansion of Drug Regimen algorithm)
+    a.	Anastasios and Henry (IQVIA) are working on improving precision of Chemo Regimen identification and the accuracy of packets. 
+    
+    b.	In addition, they are working on making the packets compatible with V6 and registry data. 
+    
+    c.	Henry is also working on building infrastructure to calculate treatments and cycles not only regimens but cycles for each regimen. Hoykan has also created cycles for his study. 
+    
+    d.	Creating additional package using gold standard phenotype library like cohort build functions and SQL code that can be translated in any dialect. 
+    
+    e.	There was a plan to create a framework around package development. Henry is creating a package that is compatible with the Gold Standards and with what Hoykun has developed. We need to be able to utilize both scripts using the framework.
+
+
+4) Update on studies
+    
+    a.	Bladder Cancer study – MSK; Still working on study to incorporate the ICD codes for MSK. Henry has been working on additional requirements for this study.
+
+5) Create disease Progression/Remission/Recurrence episode and link it to first episode from Tumor Registry #270 -> (Disease Episodes and Treatment Episodes – Regimens and Cycles)
+    
+    a.	Reviewed specification Qi documented to demonstrate the mapping of episodes beyond ‘Disease First Occurrence’ to OMOP tables
+    
+    b.	There is a vocabulary task https://github.com/OHDSI/OncologyWG/issues/123 to determine vocabulary support for episodes beyond ‘Disease First Occurrence’
+    c.	What is already complete:
+            i.	Some basic ingestion was done for Recurrence and Progression by adding values to the Episode domain. 
+           ii.	The only thing we are Instantiating from the naaccr ETL are the disease first occurrence entries.
+    d.	What needs to be done:
+           i.	We need to instantiate Recurrence Episodes and/or Progression (Remission is not available in NAACCR). For right now we can use what we have but a more formal job needs to be done by the vocabulary team
+          ii.	Eventually, this needs to be done from non-NAACCR data. NAACCR only has one disease Recurrence variable they track. (#4 or #2 only from NAACCR data) NAACCR is not a great source for subsequent Disease Recurrence and Progression.
+
+6) Derive surgery episodes #272 & Derive Radiotherapy episodes #271 from EHR->  If we use the OROT vocabulary, we could create Surgery or Radiation Episodes using the NAACCR Vocabulary from EHR or Claims data. MSK is trying to do this now for their COVID patients. Rimma will talk to Michael offline and discuss their approach for the derivation of Surgeries and Radiotherapy. 
+     
+     a.	Map low level procedure codes to high level treatment codes -> The idea is to have the NCCN compendium so we can move from lower level codes to the high-level codes that’s required by RedCap that are more registry like instead of HCPCS codes. 
+  
+     b.	The NCCN Compendium® contains authoritative, scientifically derived information designed to support decision-making about the appropriate use of drugs and biologics in patients with cancer. The NCCN Compendium is recognized by public and private insurers alike, including CMS and UnitedHealthcare as an authoritative reference for oncology coverage policy. 
+     
+     c.	Once the low-level codes are mapped to the high-level codes, derivation for non-drug therapies, like Surgery and Radiation (just like Anastasios’s derivation algorithm is doing for drug therapy) will be easy to implement.
+
+
 ## Development Meeting Notes 5/6/2020
 
 ### 1) Discussion around a convention to address those diagnostic records that don’t have dates
