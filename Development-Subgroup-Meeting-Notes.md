@@ -11,7 +11,9 @@
     d.	The CAP Cancer checklists ingestion into the OMOP vocabulary should be a boon to NLP efforts, giving a clear target for NLP operation over pathology reports.
 
 2) The Dutch Cancer Registry is making progress with conversion of their registry data to OMOP starting with the Person table. They are looking for use cases that will drive the tables they will tackle first. Michael suggested the below as starting points
+    
     a. First course diagnosis
+    
     b. First course treatment (only 1 treatment modality)
 
 3) Update on Drug Regimen Algorithm (Roadmap - Expansion of Drug Regimen algorithm)
@@ -35,11 +37,17 @@
     a.	Reviewed specification Qi documented to demonstrate the mapping of episodes beyond ‘Disease First Occurrence’ to OMOP tables
     
     b.	There is a vocabulary task https://github.com/OHDSI/OncologyWG/issues/123 to determine vocabulary support for episodes beyond ‘Disease First Occurrence’
+
     c.	What is already complete:
+
             i.	Some basic ingestion was done for Recurrence and Progression by adding values to the Episode domain. 
+
            ii.	The only thing we are Instantiating from the naaccr ETL are the disease first occurrence entries.
+
     d.	What needs to be done:
+
            i.	We need to instantiate Recurrence Episodes and/or Progression (Remission is not available in NAACCR). For right now we can use what we have but a more formal job needs to be done by the vocabulary team
+
           ii.	Eventually, this needs to be done from non-NAACCR data. NAACCR only has one disease Recurrence variable they track. (#4 or #2 only from NAACCR data) NAACCR is not a great source for subsequent Disease Recurrence and Progression.
 
 6) Derive surgery episodes #272 & Derive Radiotherapy episodes #271 from EHR->  If we use the OROT vocabulary, we could create Surgery or Radiation Episodes using the NAACCR Vocabulary from EHR or Claims data. MSK is trying to do this now for their COVID patients. Rimma will talk to Michael offline and discuss their approach for the derivation of Surgeries and Radiotherapy. 
