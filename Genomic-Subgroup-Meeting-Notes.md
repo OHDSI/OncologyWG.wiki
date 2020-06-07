@@ -1,3 +1,57 @@
+## Genomic Meeting Agenda – 6/2
+
+1) Progress/Update on set up a secure OHDSI AWS S3 bucket for MMRF CoMMPass data download from the public dbGAP domain.
+   
+     a.	Lee will create the OHDSI cloud S3 bucket and call it 'ohdsi-commpass' and create it in the US-EAST (N. Virginia) region. 
+   
+     b.	We need to provide the AWS account we will use to process the data so Lee can grant it read/write access to that S3 bucket. The AWS resources you use to process the data will need to be deployed in the same AWS region as the S3 bucket to avoid AWS intra-region transfer costs and to avoid AWS network data export costs. Uploading data to the S3 bucket from anywhere is free.
+   
+     c.	Who will provide the processing AWS resources? -> Christian working on a proposal for Steve which will include a request to fund for the AWS resources to perform the ETL job.
+   
+     d.	Link to download the data https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000748.v1.p1
+   
+     e.	How big are the files (Gigabytes/Terabytes)? Waiting on Shaadi to provide this information.
+   
+     f.	How long would you need the files to be stored? Waiting on Shaadi to provide this information.
+   
+     g.	How many files are involved? Waiting on Shaadi to provide this information.
+   
+     h.	Is there any way to automate the download if there are a large number of files?  Don’t know yet but for the time being we don’t expect to download more than the 1 time for the POC.
+
+2) Status on metaKB file inclusion from Alex -> in-progress
+     a.	Alex plans to have the metaKB extract to us by Friday of this week
+
+3) A detailed presentation of the mapping can be found in the link below: (The data being mapped is limited to Genes, Variants, Gene-Variant relationship, Synonyms for Genes and Variants)
+https://github.com/OHDSI/OncologyWG/blob/master/documentation/GenomicVocabulariesMVP1.pptx
+A few questions that came up in the meeting were as below:
+
+     i.	In slide 8, what is the difference between the columns ‘synonyms’, ‘hgvs’ and ‘hgvs_p_suffix’? And why is hgvs_p_suffix not mapped to anything? Per Christian, the hgvs_p_suffix field (any other representation we might get in the data) is only the suffix and is not a synonym of the whole aberration which is why we may not need to map it. 
+     
+     ii. Also, slide 8 has around more than 20 or so values in the columns ‘synonyms’ and ‘hgvs’. Slide 10 (concept_synonym table) only has 1 value from the ‘synonym’ column mapped and 1 ‘hgvs’ record is mapped. Is this for a reason or only because you were trying to demonstrate by showing 1 example?
+
+4) Genomic project next steps:
+
+     a.	Setup the AWS S3 bucket and processing environment
+     
+     b.	Download the CoMMPass data for processing
+     
+     c.	Odysseus team has the database capacity to store the metaKB extract from Alex in their environment
+
+     d.	Ingest metaKB extract into the CDM vocabulary
+
+     e.	Denys will start working on the preliminary code to map HGNC and metaKB to the OMOP Vocabulary
+
+     f.	Peter will setup a demo to show the mapping from the VCF file to the vocabulary. They have a software tool call Jannovar (A Java Library for Exome Annotation) that is a fast way of going from VCF to transcript annotations hooked up to diff databases. Tool adds annotation field to a VCF file. 
+        
+        i. Peter’s application will query the OMOP Vocabulary to obtain the concept codes and low-level coordinates needed to inspect the VCF file 
+        
+        ii. The application will process the VCF file and the codes and produce an output in the csv format.
+
+        iii.	Input to Peter’s application will be a VCF and a feature list with identifiers, output is Person ID, Concept ID for the variant. This can then be provided to the public internet to help them with their input format.
+
+5) Andrew asked about the edge cases that Peter mentioned where the strategy was going to be challenged. We had determined in the last meeting that this was okay cause we wanted to get the MVP out and would consider development in phases. Are we clear on where we are drawing the boundaries of what we want to accomplish with this run? Christian commented that we can let Peter tell us through his development and testing process where the application breaks down. We can then determine the needs of the MVP and various phases in the process.
+
+
 ## Genomic Meeting Notes 5/26/2020
 
 ### Update on our request for the metaKB file inclusion from Alex
