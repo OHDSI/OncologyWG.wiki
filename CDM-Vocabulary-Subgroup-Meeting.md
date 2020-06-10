@@ -1,3 +1,64 @@
+## Vocabulary Meeting Notes - 6/4/2020
+
+1) https://github.com/OHDSI/OncologyWG/issues/268 -> Full CAP vocabulary ingestion. 
+
+     a.	CAP will be in Athena tomorrow
+     b.	PIONEER needs help so we could consider doing Prostate mapping next. Christian will discuss funding
+     c.	Rimma will check on what the next priority is so we can decide which organ to map next
+     d.	Andrew has connections with the Allen Institute of Brian Science. They may have interest in cancer mapping and terminology work that we can ask about if they are willing to fund the effort
+
+2)	CAP Issues
+
+     a.	Variable names -> Dima put short names, this is related to the issue that was discussed with Christian that name does not represent the meaning. When Dima started to concatenate the hierarchy items then the length issue arose, so they had to cut the name somewhere in the middle. 
+     b.	Will we have a binding from the protocol to the anatomic sites that it’s for OR we won’t do that and there will always be one question that’s in the CAP checklist and we would use that to find what the bindings are for the anatomic site? For example, if the prostate checklist is only for ICDO3 sites that are prostate. Do we have protocol linked to organ? Need to know for each CAP protocol programmatically which list of tumor attributes is most appropriate for it -> Vocabulary team built some type of substitution, we can find the direct protocol for which variable a value belongs to. 
+     c.	For each protocol there are sites listed under the question of the site – Per Michael, sometimes there is sometimes there isn’t. In Breast, there are 2 parallel protocols (1) Pathology (2) Biomarkers, are these 2 identical for all protocols or are they completely disconnected? Dima confirmed that they are disconnected. Rimma asked about Breast Invasive Carcinoma that the Odysseus team has mapped for MSK. In these mappings for Breast Cancer, are there any indications of sites, how were those mapped and what were they mapped to?
+     d.	Manually map protocol to organ encoded in ICDO3 site since there are only 100. Reach out to Richard Morgan whether they have them and just have not given this to us. For protocols that have a question called tumor site you can steal it from there or for those that done, we can just manually do it. This will allow us to know what tumor attributes you should apply it to, if we have ICDO3 sites on hand
+
+
+3) NAACCR Issues Listen to 2:35
+     a.	https://github.com/OHDSI/OncologyWG/issues/234 -> fix missing leading zeros in the concept_codes for NAACCR values
+     b.	https://github.com/OHDSI/OncologyWG/issues/195 -> Add leading zeros for race
+     c.	https://github.com/OHDSI/OncologyWG/issues/138 -> Publish NAACCR vocabulary ingestion code
+
+4) https://github.com/OHDSI/OncologyWG/issues/287 NCI assessment to bridge tumor attributes gap
+     a.	Took NAACCR breast schema and assessed their representation in NCI. NAACCR has better representation. Will review with the team once full assessment is complete.
+     b.	CCDH NCIt terminology discussion 
+     c.	Melissa from the CD2H program is willing to help and will setup a meeting to discuss the terminologies further
+
+
+5) https://github.com/OHDSI/OncologyWG/issues/123 -> Vocabulary support for representation of other 'Disease Episodes' beyond 'Disease First Occurrence' like Recurrence, Progression, Stable Disease, Remission, End of life event
+     a.	http://datadictionary.naaccr.org/?c=10#1880 (NAACCR variables for recurrence) Already in Vocab, NAACCR has a long list of ways they encode recurrence. We need to map the NAACCR list to the high-level list. Do we have all the right disease episodes? Can we find (the below) them in a standardized vocabulary, so they are not OMOP generated? Rimma will provide guidance on how we should model disease episodes? We need to come up with a list of disease episodes that are complete and normalize it to a standard vocabulary (possibly SNOMED). Once we have the list of disease episodes, we then need to map NAACCR to whatever it is we choose. Rimma will talk to her investigators and look at PRISM (not allowed to share this yet). We can look at mCode. Rimma will take it on and solidify her thoughts on what needs to be instantiated in the vocabulary.
+http://datadictionary.naaccr.org/?c=10#1861 (Recurrence Date)
+     
+     b.	Ingest NAACCR recurrence values into OMOP – Done
+     
+     c.	Create mappings from these values to our standard 'Disease Episode' concepts. Below are the current standard disease episode:
+       •	Disease First Occurrence
+       •	Disease Recurrence (local vs metastatic)
+       •	Disease Remission
+       •	Disease Progression
+      We are missing the following:
+       •	'Disease Metastasis'
+       •	'Disease Relapse'
+     Further questions:
+       o	Need to define what the difference is between 'Disease Recurrence' and 'Disease Progression' -> Recurrence is a relapse you may have stable disease/progressive disease so there is a distinction. Its going to be a hierarchy so we have to give this a thought. 
+       o	Disease metastasis should be one of the disease episode concepts. We have a primary in whatever location, then primary metastases to something else. Then you create child diseases episodes of the primary episodes and make the episode object concept id used as component of the site to which it travelled.
+       o	We need something that says unknown. There is a lot of cases where we don’t know if it’s something that’s progressed? There is a term where they detect metastasis w/o knowing the origin of primary. 
+
+There may be cases where NAACCR has these variables ‘metastasis of lung’ where NAACCR is tracking where metastasis is present, where a primary is found. That’s not always how they happen. NAACCR variables are put in the measurement table, when NAACCR tells us that there is a metastasis identified at the time of primary, we modify the primary with metastasis diagnosis modifier, in this case it’s not a disease episode but a modifier of the primary. But in cases where years later after primary, then that should be a subsequent disease episode that has its own entry in the episode table as the child of the primary. Should we do this and how?
+      •	Rimma will investigate the 'Disease Episode' and see if we should source them from an authoritative source
+      •	Do the normal routine of looking in the SNOMED forest to map NAACCR Value to standard concepts. 
+
+6) Vocabulary support for ‘Response to Treatment’ ??
+
+7) https://github.com/OHDSI/OncologyWG/issues/49 -> High level treatment concepts (Surgery, Radiation, Targeted Therapy) -> Michael and Rimma are writing a proposal with explicit references for the group to review. 
+
+8) CAP Breast Cancer mapping issues identified by Michael -> Michael found that CAP Headers’ are not fully bound. Per Mik, CAP Headers were meant to be structural information. If we are not going to map them properly then we should not map them at all. It’s not important for the CAP Headers to be there. Michael uses them for joins to find actual variables. The use case is that having the section will be very useful for people doing NLP, so we should try to get the right. Example -> This for ETL on how people harvest data. Michael will write up an example. No action needed on the Vocabulary side.
+
+9) Proposal for handling Tumor Registry w/o dates -> Out for review
+
+
+
 ## Vocabulary Meeting Notes - 5/21/2020
 
 ### Create high level treatment concepts (Chemo, Radiation, Surgery, Immunotherapy, Targeted Therapy etc.) in order to produce episodes about the treatment. 
