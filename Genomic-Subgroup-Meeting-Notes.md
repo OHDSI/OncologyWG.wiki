@@ -1,4 +1,48 @@
-## Genomic Meeting Agenda – 6/2
+## Genomic Meeting Notes - 6/9 
+
+1) Progress/Update on set up a secure OHDSI AWS S3 bucket for MMRF CoMMPass data download from the public dbGAP domain.
+
+        a. Lee has created the OHDSI cloud S3 bucket and called it 'ohdsi-commpass' in the US-EAST (N. Virginia) region. 
+
+        b. Lee from OHDSI can provide the AWS account needed to process the data -> Lee asked if we have any technical requirements for the AWS computing resources we are requesting.
+
+        c. Meanwhile, Christian is working on a proposal for Steve (MMRF) and possibly funding request based on the proposal.
+	
+2) Status on metaKB file extract from Alex
+
+        a. Pushed out by another 2 weeks
+
+        b. In the meantime, Timur (Odysseus) will extract the XML files to load in our environment. We can use the 2 weeks to go through and do an assessment of the data based on the questions that have been brought up by Ron and Sarah. We can start doing an assessment of the size / frequency /impact of the issues. Also, evaluate the edge cases like if it’s not a simple SNP. Denys will report back next week.
+
+3) Discussed Deny’s presentation of the mapping of the Genes, Variants, Gene-Variant relationship, Synonyms for Genes and Variants
+https://github.com/OHDSI/OncologyWG/blob/master/documentation/GenomicVocabulariesMVP1.pptx
+A few questions that came up in the meeting were as below:
+
+     i.	In slide 8, what is the difference between the columns ‘synonyms’, ‘hgvs’ and ‘hgvs_p_suffix’? And why is hgvs_p_suffix not mapped to anything? 
+           1. Per Christian, the hgvs_p_suffix field (any other representation we might get in the data) is only the suffix and is not a synonym of the whole aberration which is why we may not need to map it. 
+           2. Not a full HGVS expression. The p. values are protein changes. So often different mutations can have the same protein change. So wont uniquely identify a variant. 
+           3. ‘hgvs_p_suffix’ only represent protein changes without exact location and some information is already in 'hgvs' so mapping it I won't be useful.
+           4. Some questions that we want to consider in the future are: what do we constitute identical, is it aberration at DNA level, at RNA level, is it Protein or Higher Level? We may have a slightly hierarchical world where there would be DNA, Protein, Genes etc. in the hierarchy. We want to see the xml and see what’s happening.
+
+     ii. Also, slide 8 has around more than 20 or so values in the columns ‘synonyms’ and ‘hgvs’. Slide 10 (concept_synonym table) only has 1 value from the ‘synonym’ column mapped and 1 ‘hgvs’ record is mapped. Is this for a reason or only because you were trying to demonstrate by showing 1 example? -> Yes, it was done to show as an example.
+
+     iii. There may be sequence data for both a matched normal and tumor sample.  How will this be handled? -> We are mapping only the variant currently. No sequence information. We need for each patient a collection of found variants. The fact that they have normal is irrelevant.
+
+     iv. Is the plan to Expand to novel variants -> Coding DNA sequence are not in Phase 1. The only thing represented in the vocabulary is the name of the variant. The goal is to have a measurement record, at the day the sample was taken. Everything gets thrown away. We have reference information and we have to think what we want to put in the ref information in order to parse vcf files we need more than just the names. There are already annotation pipelines that annotate vcf files and assign the known variants with the unique identifiers. As long as the unique identifiers, common names and syn are ingested, it should be straightforward and we would not need all the chromosome, underlying nucleoid change, details, genome builds. In the space of novel variant, then you will need all this information to the mapping and decide what to call the novel variants. 
+
+     v.	Ron Miller’s concerns
+If we extract all the values from the HGVS database and only rely on the gene name and the c. value (NUCLEOTIDE_CHANGE), we could run into some issues. For examples below is an example we came across within our review of the database:
+
+FNAME	SYMBOL	GENEID	VARIATIONID	ALLELEID	NUCLEOTIDE_EXPRESSSION	NUCLEOTIDE_CHANGE	PROTEIN_EXPRESSION
+hgvs4variation.txt	SUN1	23353	461641	457968	NM_001367676.1:c.1796C>T	c.1796C>T	NP_001354605.1:p.Ser599Leu
+hgvs4variation.txt	SUN1	23353	461642	57631	NM_001367675.1:c.1796C>T	c.1796C>T	NP_001354604.1:p.Thr599Met
+hgvs4variation.txt	SUN1	23353	461643	457970	NM_001367647.1:c.1796C>T	c.1796C>T	NP_001354576.1:p.Ala599Val
+hgvs4variation.txt	SUN1	23353	461643	457970	NM_001367668.1:c.1796C>T	c.1796C>T	NP_001354597.1:p.Ala599Val
+
+All the variants are the same gene (SUN1) and all of the variants can have the same c. value (c.1796C>T) depending on the specific transcript that is reference. Identical variant on the base pair level, but different protein translates. If you rely only on that, it is possible you could have issues for these variants -> In many cases this is a diff genomic change as well. From the g. or p. perspective it may be a diff amino acid. There is an approach that Ron has implemented that might be useful to look into. It happens infrequently now but as more variants are identified and cataloged by HGVS it may increase.
+Other question for using HGVS, it’s a very gene focused, RNA focused, expression focused as compared to vcf file which is just a catalog of all variation as it sits on a chromosome. Many times a vcf files does not have a corresponding hgvs value and the reason for this wouldn’t have the associated analysis to map it back to how its impacted within the RNA molecule to give you your c. value or protein to give a p.value. So, everything that’s in dbsnp that catalogs variation is in hgvs vs there is much more variants in a dbsnp database than is in the hgvs file. Hgvs uses landmarks of genes to identify stuff but they have only 1% of the gnome. There are other mutations within the regions called intrageneric regions that you cannot use hgvs nomenclature to identify that because we don’t have protein, RNA molecule etc
+
+## Genomic Meeting Notes – 6/2
 
 1) Progress/Update on set up a secure OHDSI AWS S3 bucket for MMRF CoMMPass data download from the public dbGAP domain.
    
