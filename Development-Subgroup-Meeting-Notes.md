@@ -15,7 +15,7 @@
 
 > With the drug regimens, there is a good library in Australia (hematology -> https://www.eviq.org.au/medical-oncology and medical oncology protocols -> https://www.eviq.org.au/haematology-and-bmt) Compare HemOnc.org drugs -> https://hemonc.org/wiki/Main_Page and the drug library from Australia to see if they line up and identify the gaps.
 
-**2. Create disease Progression/Remission/Recurrence episode #270 **
+2. **Create disease Progression/Remission/Recurrence episode #270**
 
 > What is already complete:
       a. Some basic ingestion was done for Recurrence and Progression by adding values to the Episode domain. 
