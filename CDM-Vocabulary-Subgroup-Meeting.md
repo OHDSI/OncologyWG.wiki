@@ -2,34 +2,54 @@
 
 1) https://github.com/OHDSI/OncologyWG/issues/268 -> Complete
 > CAP is in Athena; Need evaluation license to access CAP. Christian working on license with CAP
+
 > Next Steps:
+
 > > PIONEER needs help so we could consider doing Prostate mapping next. Per Christian, no funding is available -> They need the standards for their upcoming hackathon. We could do a provisional just for Prostate by creating concepts, reserving the concepts, handing it over to them. We only care about the standards so they can just take the UK specific codes and map it over. We don’t need to care about the source ingestion.
+
 > > Rimma will check on what the next priority is so we can decide which organ to map next
+
 > > Andrew has connections with the Allen Institute of Brian Science. They may have interest in cancer mapping and terminology work that we can ask about if they are willing to fund the effort
 
 2) https://github.com/OHDSI/OncologyWG/issues/11-> Add 'Registry' type concept to all domains - Complete - In the future if we need subtypes, we can add NAACCR, Norway etc.
 
 3) NAACCR Issues -> Dima will review his approach with Michael
+
 > https://github.com/OHDSI/OncologyWG/issues/234 -> fix missing leading zeros in the concept_codes for NAACCR values. Dima wants to investigate further with Michael and compare the concept_codes
+
 > https://github.com/OHDSI/OncologyWG/issues/195 -> Add leading zeros for race. 
+
 > https://github.com/OHDSI/OncologyWG/issues/138 -> Publish NAACCR vocabulary ingestion code
 
 4) CAP Issues
+
 > Variable names -> Dima put short names with ‘..’ at the end to indicate the name truncation, the full name will be in the concept_synonym 
+
 > Relationships between CAP Protocols and Organs -> We wanted to know for a CAP protocol what sites/histology it applied to.
+
      i.	Vlad found that the Protocol does not relate to organ/body site but to a disorder. 
+
      ii. Example 
 <Skin.Melanoma.Res.259_2.004.001.REL_sdcFDF> - Merkel Carcinoma, <Breast.DCIS.Res.211_3.001.011.REL_sdcFDF> - DCIS.
-     iii. We need to figure out a layer that is not anatomical, but something else (NAACCR calls it "schema"). We should compare how NAACCR, AJCC, SNOMED and ICDO (and maybe others like NCIt) do it. 
-     iv. Vlad’s recommendation is to build the relationships between a Protocol and a Disorder. 
-     v.	Dima’s suggestion, map it to SNOMED / ICDO (if there's no such a SNOMED concept)
-     vi. Christian’s suggestions, classification used in clinical settings may be a mixture of histology and anatomy (Which is how NAACCR schemas and AJCC chapters organized). We have the combo ICDO histology/anatomy. We should see how it all fits.
-     vii. Vlad shared his spreadsheet, where for each CAP protocol, the equivalent representation in NAACCR and SNOMED were captured. ‘concept_code’ fields have protocols that were created during the time of ingestion of CAP, linked protocols to existing NAACCR Schemas. The goal is to pick a standard to link the CAP Protocol with the disorder. In general, NAACCR schemas can cover most CAP protocols. The left overs (22) are not covered due to multiple schemas existing in NAACCR. Example, Skin Merkel. CAP is more general in some cases while in some others NAACCR is more general.
-viii.	If we identify SNOMED as the standard, then we are good. But in SNOMED we cannot identify a level in the hierarchy which we want to call schema. We hope that we can, with some fixing get snomed to be the master hierarchy, we can put cap under it.
-     x.	We could either ask SNOMED to fix or add SNOMED extension. Michael’s suggestion is to not consider NAACCR schemas and just use SNOMED hierarchy. 
-     ix. Next step -> Vlad to add AJCC to the list and highlight the ones that are problematic and then we can look at the whole picture. 
 
-5)	https://github.com/OHDSI/OncologyWG/issues/123 -> Vocabulary support for representation of other 'Disease Episodes' beyond 'Disease First Occurrence' like Recurrence, Progression, Stable Disease, Remission, End of life event
+     iii. We need to figure out a layer that is not anatomical, but something else (NAACCR calls it "schema"). We should compare how NAACCR, AJCC, SNOMED and ICDO (and maybe others like NCIt) do it. 
+
+     iv. Vlad’s recommendation is to build the relationships between a Protocol and a Disorder. 
+
+     v.	Dima’s suggestion, map it to SNOMED / ICDO (if there's no such a SNOMED concept)
+
+     vi. Christian’s suggestions, classification used in clinical settings may be a mixture of histology and anatomy (Which is how NAACCR schemas and AJCC chapters organized). We have the combo ICDO histology/anatomy. We should see how it all fits.
+
+     vii. Vlad shared his spreadsheet, where for each CAP protocol, the equivalent representation in NAACCR and SNOMED were captured. ‘concept_code’ fields have protocols that were created during the time of ingestion of CAP, linked protocols to existing NAACCR Schemas. The goal is to pick a standard to link the CAP Protocol with the disorder. In general, NAACCR schemas can cover most CAP protocols. The left overs (22) are not covered due to multiple schemas existing in NAACCR. Example, Skin Merkel. CAP is more general in some cases while in some others NAACCR is more general.
+
+   viii. If we identify SNOMED as the standard, then we are good. But in SNOMED we cannot identify a level in the hierarchy which we want to call schema. We hope that we can, with some fixing get snomed to be the master hierarchy, we can put cap under it.
+     
+    x. We could either ask SNOMED to fix or add SNOMED extension. Michael’s suggestion is to not consider NAACCR schemas and just use SNOMED hierarchy. 
+     
+    ix. Next step -> Vlad to add AJCC to the list and highlight the ones that are problematic and then we can look at the whole picture. 
+
+5) https://github.com/OHDSI/OncologyWG/issues/123 -> Vocabulary support for representation of other 'Disease Episodes' beyond 'Disease First Occurrence' like Recurrence, Progression, Stable Disease, Remission, End of life event
+
 > Below is the current standard ‘Disease Episodes’:
      •	Disease First Occurrence
      •	Disease Recurrence (local vs metastatic)
@@ -37,15 +57,19 @@ viii.	If we identify SNOMED as the standard, then we are good. But in SNOMED we 
      •	Disease Progression
 
 > Next Steps
+
       i. Rimma will come up with a list of ‘Disease Episodes’ that are complete and normalize it to a standard vocabulary (possibly SNOMED). 
+
       ii. Once we have the list of ‘Disease Episodes’, we then need to map NAACCR to the 'Disease Episodes'-> Rimma will talk to her investigators/look at PRISM/ mCode and solidify her thoughts on what needs to be instantiated in the vocabulary.
+
       iii. Other tasks/questions:
           *  'Disease Metastasis' -> Could be a child of progression. But local recurrence is not always a child of progression based on clinical practice. Metastasis is always progression.
           * 'Disease Relapse'?? -> Is this the same as Recurrence?
           * Need to define what the difference is between 'Disease Recurrence' and 'Disease Progression' 
           * We need something that says ‘Unknown’. There are a lot of cases where we don’t know if it’s something that’s progressed. There is a term where they detect metastasis w/o knowing the origin of primary. 
 
-6)	CAP Breast Cancer (CAP Header) mapping issues identified by Michael -> Resolved. 
+6) CAP Breast Cancer (CAP Header) mapping issues identified by Michael -> Resolved. 
+
 > Per Dima, there are links between CAP headers and closest attributes and attributes are related to each other like they are in CAP hierarchy. 'CAP parent item of' relationship can be used to get the lower level attributes.
 
 
