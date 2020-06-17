@@ -1,4 +1,33 @@
-## Development Subgroup Agenda – 5/27/2020
+## Development Subgroup Notes– 6/10/2020
+
+1. **EHR to OMOP Extension**
+> UNSW (South Wales) is working on converting their EHR data (MOSAIQ system) to OMOP. In the next phase, the plan is to bring in their registry data to OMOP.
+
+> UNSW has RADOnc and chemotherapy data within MOSAIQ that they will be mapping in its entirety to OMOP Oncology Model using Python to ETL the data.
+
+> UNSW is planning to include NPL in their extraction pipeline, and to automate some of the mapping generation from configuration files. 
+
+> The CAP Cancer checklists ingestion into the OMOP vocabulary should be a boon to NLP efforts, giving a clear target for NLP operation over pathology reports.
+
+> North Western uses MOSAIQ for Radiation Oncology and pulls Radiation Therapy and Gamma Knife Surgery data from MOSAIQ.  Tufts also has MOSAIQ as a local source (more than just RadOnc). Preliminary work has begun at both Northwestern and Tufts to map MOSAIQ.  MOSAIQ is popular so having a generic ETL to pull it into the Oncology Extension would be great.  
+
+> Tufts has done an ETL to convert MOSAIQ data to OMOP with the exception of Episode tables. Next step is to convert MOSAIQ to the OMOP extension. Tufts has tumor registry data in MOSAIQ as well. MOSAIQ is proprietary so we will have to keep this in a private repo. Need to confirm this with MOSAIQ and Michael may already have a script out there to convert MOSAIQ data to OMOP. Need to make sure we don’t breach the MOSAIQ contract. Michael and Robert will check with the organization Electra on what their terms of contract are with regards to sharing data dictionary information etc. Possibly can open source an abstraction of the data model without referencing it directly. 
+
+> With the drug regimens, there is a good library in Australia (hematology -> https://www.eviq.org.au/medical-oncology and medical oncology protocols -> https://www.eviq.org.au/haematology-and-bmt) Compare HemOnc.org drugs -> https://hemonc.org/wiki/Main_Page and the drug library from Australia to see if they line up and identify the gaps.
+
+**2. Create disease Progression/Remission/Recurrence episode #270 **
+
+> What is already complete:
+      a. Some basic ingestion was done for Recurrence and Progression by adding values to the Episode domain. 
+      b. The only thing being instantiated from the NAACCR ETL are the disease first occurrence entries.
+
+> What needs to be done:
+      a. We need to instantiate ‘Recurrence Episodes’ and/or ‘Progression’.
+      b. Eventually, this needs to be done from non-NAACCR data. NAACCR only has one disease Recurrence variable they track. NAACCR is not a great source for subsequent Disease Recurrence and Progression.
+      c. Do we have a standard way of capturing recurrence and progression in MOSAIQ from a clinical perspective? Nasreen found that Drs were filling Recurrence in different ways. She will reach out to users to see how Recurrence is being captured to make sure the capture is standardized. Tried to find good definitions of Recurrence, Progression which was very hard to find which made it difficult to standardize.
+
+
+## Development Subgroup Notes– 5/27/2020
 
 1) University of south wales in Sydney Australia is working on converting their registry to OMOP.
     
