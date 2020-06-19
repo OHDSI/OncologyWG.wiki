@@ -1,37 +1,37 @@
 ## Genomic Meeting Notes – 6/16
 
 1) Progress/Update on set up a secure OHDSI AWS S3 bucket for MMRF CoMMPass data download from the public dbGAP domain.
-    a.	Lee has created the OHDSI cloud S3 bucket and called it 'ohdsi-commpass' in the US-EAST (N. Virginia) region. 
-    b.	Lee from OHDSI can provide the AWS account needed to process the data
-    c.  Shilpa is working through the dbGaP approval process to get access to the MMRF vcf files
-    d.	Meanwhile, Christian is working on a proposal for Steve (MMRF) and possibly funding request based on the proposal.
+    (a)	Lee has created the OHDSI cloud S3 bucket and called it 'ohdsi-commpass' in the US-EAST (N. Virginia) region. 
+    (b)	Lee from OHDSI can provide the AWS account needed to process the data
+    (c)  Shilpa is working through the dbGaP approval process to get access to the MMRF vcf files
+    (d)	Meanwhile, Christian is working on a proposal for Steve (MMRF) and possibly funding request based on the proposal.
 	
 
 2) Status on metaKB file extract from Alex
-    a.	While we wait for Alex to give us the extract of the metaKB, waiting for Timur to download the XML files.
+    (a)	While we wait for Alex to give us the extract of the metaKB, waiting for Timur to download the XML files.
 
 3) App to convert VCF file to csv using CIVIC
 
-    a.	Peter is written a Java program that is like snpf, that parses through a civic file that lists the variants with the metadata (can also do the annotations which is simple to do), takes a vcf file as input, looks for variants that are identical and prints out the data. Peter will make it easy for other people to run w/o setting anything up. The idea behind the parser application is for it to become a universal ETL for sites that have a vcf or slightly modified to work at different institutions.
+    (a)	Peter is written a Java program that is like snpf, that parses through a civic file that lists the variants with the metadata (can also do the annotations which is simple to do), takes a vcf file as input, looks for variants that are identical and prints out the data. Peter will make it easy for other people to run w/o setting anything up. The idea behind the parser application is for it to become a universal ETL for sites that have a vcf or slightly modified to work at different institutions.
    
-    c.	Edge cases are not addressed. Some interesting mutations are difficult to express in vcf. For example, variable translocation from CML. The way translocation is represented in a vcf file varies because the community has not standardized it. To make this robust for a real study would require looking into edge cases. Does not make sense to worry about the 5% of the edge cases. For the 1st pass, if we’re talking about variants that are smaller than 25 nucleotides, it’s easy. If we’re talking about structural variants which might not be coming from the vcf because it’s not easy. These types of scenarios will be difficult. Its best to say, we’ll just get what’s in the vcf files and spike in new mutations and have that act as an integration test. 
+    (b)	Edge cases are not addressed. Some interesting mutations are difficult to express in vcf. For example, variable translocation from CML. The way translocation is represented in a vcf file varies because the community has not standardized it. To make this robust for a real study would require looking into edge cases. Does not make sense to worry about the 5% of the edge cases. For the 1st pass, if we’re talking about variants that are smaller than 25 nucleotides, it’s easy. If we’re talking about structural variants which might not be coming from the vcf because it’s not easy. These types of scenarios will be difficult. Its best to say, we’ll just get what’s in the vcf files and spike in new mutations and have that act as an integration test. 
 
-    f.	Peter suggested that if this is interesting, we try to get someone to test out the system and basically once we’re sure we can capture sufficient % of variants then we can extend it and make it a more official part of OMOP
+    (c)	Peter suggested that if this is interesting, we try to get someone to test out the system and basically once we’re sure we can capture sufficient % of variants then we can extend it and make it a more official part of OMOP
 
-    h.	What proportion of the difficult edge cases are important for the first pass? If we are talking about single nucleotide variants its easy, if we are talking about things like structural variants that we may want to have then might be 1-2 months.
+    (d)	What proportion of the difficult edge cases are important for the first pass? If we are talking about single nucleotide variants its easy, if we are talking about things like structural variants that we may want to have then might be 1-2 months.
 
-    i.	What input formats are we expecting? Vcf is going to be more or less standard at each center. 
+    (e)	What input formats are we expecting? Vcf is going to be more or less standard at each center. 
 
-    l.	For the 1st pass, we will focus on known variants, given an omop identifier, how much underlying key inform about each of the variants is represented in the omop tables.
+    (f)	For the 1st pass, we will focus on known variants, given an omop identifier, how much underlying key inform about each of the variants is represented in the omop tables.
 
-    m. Test the application on various vcf files. Below is a link to the app
+    (g) Test the application on various vcf files. Below is a link to the app
 https://github.com/pnrobinson/omopulator
 
-    o.	Some groups like the ‘phenopackets group’ might be interested in collaboration and possibly want to use OMOP.
+    (h)	Some groups like the ‘phenopackets group’ might be interested in collaboration and possibly want to use OMOP.
 
-    q.	Once we have the metaKB extract from Alex Peter will work on developing the app. If we don’t know what the target it then its not worth spending time to do this.
+    (i)	Once we have the metaKB extract from Alex Peter will work on developing the app. If we don’t know what the target it then its not worth spending time to do this.
 
-    r.	For non-coded variants, we should consider those as well besides the coded variants.
+    (j)	For non-coded variants, we should consider those as well besides the coded variants.
 
 
 
