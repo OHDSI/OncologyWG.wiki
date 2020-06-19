@@ -1,13 +1,18 @@
 ## Genomic Meeting Notes – 6/16
 
 1) Progress/Update on set up a secure OHDSI AWS S3 bucket for MMRF CoMMPass data download from the public dbGAP domain.
+
     (a)	Lee has created the OHDSI cloud S3 bucket and called it 'ohdsi-commpass' in the US-EAST (N. Virginia) region. 
+
     (b)	Lee from OHDSI can provide the AWS account needed to process the data
+
     (c)  Shilpa is working through the dbGaP approval process to get access to the MMRF vcf files
+
     (d)	Meanwhile, Christian is working on a proposal for Steve (MMRF) and possibly funding request based on the proposal.
 	
 
 2) Status on metaKB file extract from Alex
+
     (a)	While we wait for Alex to give us the extract of the metaKB, waiting for Timur to download the XML files.
 
 3) App to convert VCF file to csv using CIVIC
