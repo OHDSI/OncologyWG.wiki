@@ -1,3 +1,41 @@
+## Outreach Meeting Notes 6/16/2020
+
+1. Algorithm development project (Robert M) -> Deriving Progression/Recurrence/Response/and other Episodes from EHR data 
+
+What do we need:
+
+There is a need to identify cancer recurrence for the Oncology model. In most current cancer research settings, cancer recurrence/progression/metastasis data is manually curated by humans reading notes, looking at imaging exams reports/actual images and clinic progress notes and inspecting discrete variables in an EHR. The algorithm needs to bring in NLP over text reports Or even machine learning over Dicom. 
+
+Need a tool that incorporates an inferential engine that runs on cancer EHR and writes out results such as -> For patient A, from this date to this date -> initial diagnosis, from this date to this date -> first line of treatment, from this date to this date -> remission, from this date to this date -> recurrence etc write this out in a table. The whole pathway of the cancer. Anyone that has the data will run this and get an abstraction of data in the pathway.
+
+An OMOP instance that informs about the patients that had cancer diagnosis on this date is available thru tumor registry loading and we want the algorithm to tell us when they had subsequent episode from that first occurrence. 
+
+Why do we need this:
+
+Recurrence is a critical endpoint for cancer patients and a key driver of the burden of disease yet information on recurrence and disease progression is not included in cancer registries. To answer the question, “Can rich clinical and administrative data be mined to identify recurrence events in an automated and scalable manner?” requires defining recurrence, identifying types of predictors that might be informative, sourcing the relevant data streams, and developing a prediction algorithm that has adequate predictive performance. The question of what constitutes adequate predictive performance is crucially linked to the way the predictions are ultimately going to be integrated into an existing registry infrastructure.
+
+How can we do this:
+
+Develop an algorithm to identify patients with cancer recurrence using some ground truth (Data points will emerge from the work. Need to identify which patient the cancer recurred thru chart abstraction or some pre-existing chart abstracted data that has already done the work to time or recurrence for a cancer. NU does not have this. Best to start from scratch and do the chart abstraction from ground up for one type of cancer).
+
+The algorithm would run against an OMOP instance. Output insertions into an OMOP instance the cancer recurrence and time. Time intervals/eras. Use the cohorts identified in #1 to work on problem of assigning a date to the recurrence. 
+
+Next Steps:
+
+To obtain curated (chart abstracted) data from NU or Tufts, a project protocol suitable to be submitted to an IRB will need to be drafted. Michael and Andrew: talk to Firas at NU about doing this jointly.
+Funding to support the chart abstraction and to create gold standards to compare Robert's output against. Access to data is going to cost money -> NU needs funding to develop cohorts because they don’t have a mega OMOP instance. Also need funding for chart abstraction set of patients that have their cancer recurrence to be algorithmic-ally derived. The data development is just as important as developing the algorithm.
+
+Phase 1
+
+> Re-engage with Ruth as she is eager to make active use of OMOP and evidence that can be generated from OMOP. 
+
+> From NCI’s perspective, Donna will help advise us on the rules to submit a proposal and find the appropriate team that she can help us connect with for the potential application related to recurrence work at SEER. 
+
+> Robert will come up with requirements based on the above discussion and get a sign-off on the requirements.
+
+> Robert will speak with Makabi and to check if they have funding opportunities for this.
+
+
 ## Outreach Meeting Notes 5/5/2020
 
 ### JCO CCI Special Edition Paper publication -> Rimma to setup meeting to discuss this further. Due in July.
