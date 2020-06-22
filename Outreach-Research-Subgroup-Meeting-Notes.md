@@ -22,9 +22,9 @@ The algorithm would run against an OMOP instance. Output insertions into an OMOP
 
 **Next Steps:**
 
-> To obtain curated (chart abstracted) data from NU or Tufts, a project protocol suitable to be submitted to an IRB will need to be drafted. Michael and Andrew: talk to Firas at NU about doing this jointly.
+> _To obtain curated (chart abstracted) data_ from NU or Tufts, a project protocol suitable to be submitted to an IRB will need to be drafted. 
 
-> Re-engage with Ruth as she is eager to make active use of OMOP and evidence that can be generated from OMOP. 
+> _For funding_, re-engage with Ruth as she is eager to make active use of OMOP and evidence that can be generated from OMOP. 
 
 > From NCI’s perspective, Donna will help advise us on the rules to submit a proposal and find the appropriate team that she can help us connect with for the potential application related to recurrence work at SEER. 
 
