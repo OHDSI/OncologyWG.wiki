@@ -1,3 +1,22 @@
+## Vocabulary Meeting Notes - 6/18/2020
+
+1. Relationships between CAP Protocols and Organs -> We wanted to know for a CAP protocol what sites/histology it applied to.
+     
+     a.	Vlad found that the Protocol does not relate to organ/body site but to a disorder. Vlad’s recommendation is to build the relationships between a Protocol and a Disorder. 
+     
+     b.	Vlad incoporated AJCC to the list and compared CAP Protocols, NAACCR Schemas, ICOO names, SNOMED names, AJCC schemas. 
+     
+     c. AJCC schema looks similar to NAACCR. CAP has some gaps. 
+     
+     d. Snomed/icdo ends up being more detailed than ajcc and naaccr. 
+     
+     e. Per Dima, we can take ajcc schema, look at equivalence in snomed, then make the specific concept classes for pure snomeds, assign them ajcc equivalence, finally create a pre-coordination from them based on AJCC. Try this out in the Prostate example.
+     
+     f. As next steps:
+        > Rimma and Dima will work on a model drawing before we get into mapping
+        > Ingest ajcc schemas, link them to snomed equivalence to build a hierarchy that combines schemas, snomed and attributes from ajcc. Once we have v 8, the api can give us their schemas and their asso to icdo sites and histology. This might only be a problem with hematlogic ones, lip and neruroendocrin, for others we should be good with v 7. For the POC, we cant release ajcc 8 but can 7 so we’ll work with 7. A few things will be missing.
+
+
 ## Vocabulary Meeting Notes - 6/11/2020
 
 1) https://github.com/OHDSI/OncologyWG/issues/268 -> Complete
