@@ -17,6 +17,33 @@
         > Ingest ajcc schemas, link them to snomed equivalence to build a hierarchy that combines schemas, snomed and attributes from ajcc. Once we have v 8, the api can give us their schemas and their asso to icdo sites and histology. This might only be a problem with hematlogic ones, lip and neruroendocrin, for others we should be good with v 7. For the POC, we cant release ajcc 8 but can 7 so we’ll work with 7. A few things will be missing.
 
 
+2. Fix high-level treatment-like domain assignments. #49 (Chemo, Surgery, Radiation, Targeted Therapy)
+       a.	Rimma and Michael are meeting the week of 6/22 to discuss further and put a proposal together.
+
+
+
+3.  https://github.com/OHDSI/OncologyWG/issues/123 -> Vocabulary support for representation of other 'Disease Episodes' beyond 'Disease First Occurrence' like Recurrence, Progression, Stable Disease, Remission, End of life event
+       
+       a. Next Steps
+
+           i.	List of ‘Disease Episodes’ that are complete and normalize it to a standard vocabulary (possibly SNOMED). 
+
+           ii.	Once we have the list of ‘Disease Episodes’, we then need to map NAACCR to whatever it is we choose.
+
+           iii. Need to define what the difference is between 'Disease Recurrence' and 'Disease Progression' 
+
+           iv. Do we need 'Disease Metastasis' -> Could be a child of progression. But local recurrence is not always a child of progression based on clinical practice. Metastasis is always progression.
+
+            v.	'Disease Relapse'?? -> Is this the same as Recurrence?
+
+            vi.	We need something that says ‘Unknown’. There are a lot of cases where we don’t know if it’s something that’s progressed. There is a term where they detect metastasis w/o knowing the origin of primary. 
+
+
+
+
+
+
+
 ## Vocabulary Meeting Notes - 6/11/2020
 
 1) https://github.com/OHDSI/OncologyWG/issues/268 -> Complete
