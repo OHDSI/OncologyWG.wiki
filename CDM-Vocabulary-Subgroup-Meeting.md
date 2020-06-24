@@ -38,6 +38,9 @@
 
             vi.	We need something that says ‘Unknown’. There are a lot of cases where we don’t know if it’s something that’s progressed. There is a term where they detect metastasis w/o knowing the origin of primary. 
 
+            vii. Determine modeling for Disease Episodes beyond Disease First Episodes
+
+
 
 
 
