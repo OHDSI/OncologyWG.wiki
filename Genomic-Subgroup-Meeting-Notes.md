@@ -10,26 +10,40 @@
 
      d.	Proposal for Steve (MMRF) and possibly funding request based on the proposal – Christian and Steve have worked this out and Steve has the information he needs to review the proposal for funding
 
-
      e.	metaKB file extract from Alex – Alex sent us the extract
 
      g.	App to convert VCF file to csv using CIVIC
 
 > > > > Peter is written a Java program that parsers through a metaKB file (lists the variants with the metadata or can also do the annotations which is simple to do), takes a vcf file as input and look for variants that are identical and prints out the data.
+
 > > > > Edge cases are not addressed. Some interesting mutations are difficult to express in vcf. For example, variable translocation from CML. These structural variants are difficult to reliably call using short read or long read, there is a lot of noise. The way you can represent translocation in a vcf file is multiple because the community has not standardized it. To make this robust for a real study would require looking into edge cases.
+
 > > > > MVP can be scoped out to include a single nucleotide and less than 25 nucleotide variants. Software is able to cover around 95% of scenarios from the vcf files. The harder part is trying to connect the data to a system that’s connected to OMOP.
+
 > > > > The input is a vcf file, MetaKB file and the sw needs to generate transcript interpretation file. This can be distributed to people. We would want a special version for ohdsi. The outout is the concept id from ohdsi, person and date stamp.
+
 > > > > Test out the application against data, make sure we’re capturing sufficient % of variants https://github.com/pnrobinson/omopulator
+
 > > > > Focus on both coded/known and non-coded variants
+
 > > > > Some groups like the ‘phenopackets group’ might be interested in collaboration and possibly want to use OMOP.
+
 > > > > A decision needs to be made from civic where 70% of variants are easily representable in vcf. The rest are not. For these we need to reliable assign this to a certain code. So we may or maynot want to input all of the civic/metakb into the omop table. And make a decision for now there is a simple set of things to be done. Or a human can enter erb amplification by hand but not by vcf. This decision needs to be made. The app can take the things easily representable in vcf but could start to become that once we get more test cases. This would require more work. V1 will avoid all the difficult cases.
+
 > > > > Peter can provide a list of those metakb entries that are easy to obtain from the vcf. Discuss with Alex and the grp and make sure we are in the same page.
+
 > > > > Either we or Alex gives us an extract of the necessary pieces and Peter will help us determine what the necessary pieces are.
+
 > > > > From a software point of view, we don’t want to make this dependent on Alex. What we need from him is this is the format I support.
+
 > > > > Denys will get the Json file, what should we pick from the json file? Once we have picked this, we can have an extractor and hand it over to Peter to plug into his application. Need to sit with Peter to identify what data needs to be pulled out from the json.
+
 > > > > If Alex has an API then we can pull the data down using the API.
+
 > > > > What we need to discuss with Alex is what do we need. We did some hw to see what we need. Are the 20 fields or so enough to parse the vcf in a reliable way and generate substantial information to perform clinical studies.
+
 > > > > Peter’s vcf reader takes in and spits out a concept ID. The staging table sitting outside the concept tables will be the input for Peter’s program to get to the concepts. The staging information needs to be centrally located so other tools can utilize it as well.
+
 > > > > Google spreadsheet for a suggested format of the staging tables. Peter will put one up on docs/drive as a starting put to iterate on.
 
 
