@@ -1,3 +1,55 @@
+## Development Meeting Notes - 6/24/2020
+
+1. Analytical Package 
+
+      a. The package is NAACCR specific -> Creating a source agnostic analytic code for survival and time to treatment would be good for somebody to work on. Peter and Chiara (IKNL) are modifying the package to make it platform agnostic. They plan to share it with the community once they are ready.
+	
+2. EHR to OMOP Extension
+
+      a.  Epic OMOP conversion (Mount Saini) -> Mount Saini has EHR data they want to convert to the OMOP Extension
+
+      b.  MOSAIQ EHR data to OMOP (UNSW) -> 
+
+> > > > > > > > > MOSAIQ data/dictionary sharing policies
+
+> > > > > > > > > Michael has worked on MOSAIQ, getting their DD from the NW IT team. Used that to do ETLs not yet into the OMOP data model. Shouldn’t be very difficult to do that.
+
+> > > > > > > > > Creating a private repo and put code in there. At some point someone should reach out to MOSAIQ. May not allow the ETL to be public. 
+
+> > > > > > > > > Michael’s code takes radiotherapy treatments and converts them into how many fractions, total dosage, type of radiotherapy treatment was. This can easily be mapped to the Episode tables.
+
+> > > > > > > > > Nasreen reached out to the vendor, Elekta, publication of data structure is forbidden. Can share between users of MOSAIQ which is allowed by Elekta. If we develop a common MOSAIQ code, then it needs to be managed in a less than ideal way if not on a private GitHub. Password protected repo. Github allows for private repo and the repo owner would need to explicitly grant permission to access the repo. We could say to Elekta that we won’t add anybody unless we have permission from them.
+
+> > > > > > > > > Robert mentioned EPIC has an internal network where users can share sensitive data. Elekta does have a special site for such purposes. Nasreen can ask them if this is available for us as well.
+
+> > > > > > > > > Elekta is changing their data structure in their next release which might impact the ETL.
+
+
+3. Episode derivation (Robert M)
+
+      a. Shilpa documented the high-level requirements that need to be further solidified. Will incorporate feedback from Michael. 
+
+      b. Robert has a meeting with Makabi the week of 6/29 to discuss their overall collaboration with OHDSI and also letting Robert use them to develop the algorithm. 
+
+4. Drug Regimen list from UNSW 
+
+     a. Should we do a compare or wait to run the study to access the fall outs?
+
+5. Disease Episodes beyond Disease First Episode (High level tasks)
+
+     a.	Need to identify standards for the high-level Disease Episodes
+
+     b.	Need to map NAACCR Values to high-level Disease Episodes
+
+     c.	Derivation algorithm (For derivation of Recurrence and Progression from EHR)
+
+     d.	Finalize the model proposal to send out for review (Refer to Qi’s diagram) -> Dev team to review before presenting to the others.
+
+
+
+
+
+
 ## Development Subgroup Notes– 6/10/2020
 
 1. **EHR to OMOP Extension**
