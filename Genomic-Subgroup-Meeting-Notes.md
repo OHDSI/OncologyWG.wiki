@@ -1,3 +1,43 @@
+## Genomic Meeting Agenda – 6/30
+
+Key discussion points about metaKB extract received from Alex:
+
+1. What we have from Alex is a is a civic extract. 
+
+2. What we still need is to arrive at a definitive canonical metakb disambiguate identity of a concept.
+
+3. The urgent problem is the Canonical identification of a variants we are trying to get to. These variants have to be uniquely defined in the OMOP vocabulary. We need to define what a variant is. 
+
+4. What we need is to have a structure, that metaKB will provide, with a concept in the middle that represents a variant, so that everything from civic, cosmic etc will be mapped to this uniquely identifiable ID. Our idea for phase 1 is to not go too deep, there might be variations that in reality have no effect on clinical research. If we go too broad, we might miss the potential details. What are the features that make a variant the same etc. 
+
+5. Per Alex, Metakb provides a notion of clinical relevance that he can filter on and keep records that have evidence of tier 1 significance (strong clinical significance). Alex can start by filtering down the list to only those variants that have clinical significance, this will dramatically reduce this list to about 50% of total variant size. 
+
+6. Alex talked to ClinGen who is building out their own rep for ClinVar resource. Clinvar has their own mechanism for aggregating variant concepts under their own variant identifier. Alex is working with them to build out a specification for how a canonical form of a variant can be selected and once you’re able to make a selection the representation is simple and there will be a # of ways to represent. This process with ClinGen has started, meets weekly between VICC and ClinGen to draft a first version of the rules. 
+
+7. For Disambiguation -> Alex will put forth based on the canonical strategy (align with ClinGen’s strategy) and come up with one policy. This can be applied to metakb. Alex will bring it back to use and get our feedback.
+
+
+Next Steps for metaKB:
+
+1. Reduced set (clinically relevant) of variants from CIVIC. Additional variants coming from clinical resources as part of the canonical set of omop variant concepts
+
+2. Come up with a canonical strategy on rules that will allow us to connect and make concepts cross searchable. Civic talks at the protein level, because the studies they are doing is getting people with same protein alteration irrespective of genomic changes that cause it, clinical data sets have observed genomic changes, we want to link those up, we want one to find the other. Alex has some tooling already that will make this straightforward to test for the simple variants, small SNFs and indels, and will require to build fewer concepts to support.
+
+3. For validation/feedback of the canonical strategy, we will apply canonicalization strategies to multiple data sets (MMRF) and see how well things parse out and where it will fall apart. 
+iv. Timeframe with regards to the first draft of the basic canonical strategy -> Goal is to get this done asap/weekly meeting/next 2-3 meetings. Before the end of the summer there will be a draft for review by various teams.
+
+Next steps for OHDSI team:
+
+1. We need to work on an Intermediate file that will act as a translation between metaKB and OMOP (staging). 
+
+2. With this we need to ensure that the mappings between metakb and OMOP IDs are stable across different versions. It would be helpful to sketch out what the sw would do from metakb to omop table. As soon as we have the file format, Peter can consume it for his application.
+
+Next steps for Peter:
+
+1. Take Alex’s file as input, look in vcf and find variants in Alex’s file to output the concept id for the variants and other data from vcf and metaKB.
+
+
+
 ## Genomic Meeting Agenda – 6/23
 
 1) Status on open tasks 
