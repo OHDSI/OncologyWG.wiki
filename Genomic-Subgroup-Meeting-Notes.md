@@ -1,6 +1,6 @@
-# Genomic Meeting Notes - 7/7/2020
+## Genomic Meeting Notes - 7/7/2020
 
-## Key discussions points:
+### Key discussions points:
 
 1.	For version 1, Alex needs to give us an extract of metakb in such a way that there is an entry for each variant and the different HGVS notations. It should also include the code from the sources. We can create the version 1 which will be a simple SNF repository. This is all we need at this point.
 
