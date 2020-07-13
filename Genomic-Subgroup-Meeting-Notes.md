@@ -1,4 +1,22 @@
-## Genomic Meeting Agenda – 6/30
+# Genomic Meeting Notes - 7/7/2020
+
+## Key discussions points:
+
+1.	For version 1, Alex needs to give us an extract of metakb in such a way that there is an entry for each variant and the different HGVS notations. It should also include the code from the sources. We can create the version 1 which will be a simple SNF repository. This is all we need at this point.
+
+2.	We can only combine those HGVS notations that they give us, since the notation requires a Reference Sequence, there is more than 1 Reference Sequence for the same Gene, if we don’t get all the reference sequences, they will look like different entries (redundant). This is okay for version 1.
+
+3.	For the first version, an incomplete perfect identity mapper for reference files is fine. We may get a few things split up into 2 but that wont be too many. All we need now is to get from the different sources the HGVS notation for the coordinates, what changed and the Reference ID for the Reference Sequence. 
+
+4.	Also, we want to get data from different institutions and see if they can find the concepts in their data. In what form are the genomic data stores at different institutions? Chan’s has an input format which is a list of the variants. For evaluation of the variants, we will create the list of Concepts and put them in a spreadsheet and request institutions to find the variants in their data or look at their data and verify if the variant exists in our first version of the vocabulary.Since we don’t have the reference files, the question we need to answer is what constitutes a gene for which the coordinates are provided. 
+
+6.	LOINC and NCIt -> If they have HGVS notations we are good. There are LOINC codes that say BRAF Gene variation/mutation. We don’t have these kinds of things and need to map manually. Focus on things that don’t have an HGVS notations which is fusions, translocation, copy numbers. 
+
+7.	Andrew suggested that we start thinking about the separate issues around genomic as we’re starting to collect data, there are diff issues around the use of data. Are we going to sharing some strategy to the sites related to patient protection? As soon as we start bringing real data it might be worthwhile to create a strategy conceptualize and deal with data in an appropriate way so it can be handled at scale. We are better off for now because (1) we artificially limit the variants we can see. (2) we are talking somatic which is different from what your identity is. As soon as we role this outside Cancer, we need to think about a strategy around privacy. Children Hospital of Colorado has a genomic data warehouse, deidentified OMOP, they came up with a strategy for dealing with this data. We can have Tiffany come and present. 
+
+
+
+## Genomic Meeting Notes – 6/30
 
 Key discussion points about metaKB extract received from Alex:
 
