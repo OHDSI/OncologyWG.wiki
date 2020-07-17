@@ -54,7 +54,7 @@ We need to figure out where things fall and which vocabulary we use as the autho
 
 > Rimma and Michael are meeting the week of 7/20 to discuss further and put a proposal together.
 
-9.	Other topics:
+### 9.	Other topics:
 
 > Georgina (Australia) is using python to automate the ETL process from MOSAIQ into Oncology. For the Episode_Event table, she wants this table to have a primary key which currently it’s a join table and it doesn’t have a primary key. The reason for her needing this primary key is that she is using an object relationship mapper which requires all tables it deals with to have a primary key. Recommendation from Christian and Andrew is to go ahead and do it their OMOP model as a one off. This recommendation may pose a challenge as she’s going to be providing this ETL to multiple locations in AU. Michael will reach out and discuss further with her. How does this play into when the organizations in the US want to use the ETL for MOSAIQ to OMOP? 
 
