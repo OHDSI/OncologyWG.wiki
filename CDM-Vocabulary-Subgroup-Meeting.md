@@ -1,3 +1,70 @@
+## Vocabulary Meeting Notes - 7/16/2020
+
+### 1.Consolidation of schema
+
+> ICDO defined cancer differs from SNOMED defined cohort differs from CAP. 
+We need to figure out where things fall and which vocabulary we use as the authority and which others we link into this. We want to build the direct links and the hierarchy which will take care of the fact that these things can changes as we go down in the hierarchy.
+
+> To have a definitive categorization of cancer diagnosis under which we can define the modifiers.
+
+> Taking the actual Tumor Modifiers and linking them up, between each other and the one we pick as a standard.
+
+> We create behind the scenes, for each detailed condition, a link to the appropriate attribute we pick from the diff sources (CAP, NAACR AJCC etc.) the alternative is we create category concepts, people must maneuver from the individual diagnosis down to the modifiers. 
+
+> The plan as summarized by Christian is that we won’t have explicit schemas they will all be behind the scenes. We will connect every ICDO or SNOMED to the Modifiers that we get from CAP, NAACCR, AJCC. The effort to create the Attributes/Modifiers is in progress. It’s 50% complete.
+
+> To contribute to the effort, Scott can get us the question component, for example, what is the histological type (primary neoplasm) of organ x? Give us the concepts of every cancer that CAP is talking about. For us to create a cleaned-up CAP representation that can be used for generic concepts in the OMOP repo of data we give Scott our Lego bricks. Christian is working on parsing CAP and NAACCR into the Lego bricks and is going to give Scott his Legos. 
+
+> Rimma is going to map OncoTree to ICDO and do the same thing we’ve done with SNOMED. Still determining the scope and the timing, Rimma will let us know. 
+
+### 2.	CCDH – NCIt (Next Steps)
+
+> For CCDH to help us, Melissa asked that since they already have an inventory of cancer terminologies it would help if we sent her an actual technical assessment of what overlaps exist, where is the actual connect present and where are the touch points. 
+
+> Christian is working on putting a list of Tumor Modifiers together. We use NAACCR and CAP checklist as a starting point assuming its comprehensive. Run our comprehensive/consolidation/relevance approach with Melissa. 
+
+> Christian will also provide examples related to the cancer work and terminology questions/challenges to Melissa as she has offered services for mapping to solve the problems we have identified. 
+
+> We have not looked at NCIt and Melissa can help us connect with them. 
+
+> Joe shared a similar effort he’s been working on with consolidating terminologies. Joe will share his table and Ontology framework with Christian (presentation to Alison Van Dyke). 
+
+### 4.	Relationships between CAP Protocols and Organs 
+
+> Ingest AJCC schemas
+
+> Link them to SNOMED equivalence to build a hierarchy that combines NAACCR schemas, SNOMED and attributes from AJCC. 
+
+
+### 6.	https://github.com/OHDSI/OncologyWG/issues/123 -> Vocabulary support for representation of other 'Disease Episodes' beyond 'Disease First Occurrence' like Recurrence, Progression, Stable Disease, Remission, End of life event
+
+> All Prism concepts are covered by NCI. Rimma and Michael will propose something based on their assessment of NCI. For phase 1, we’ll just have Recurrence, Progression, Remission, Metastasis etc.
+
+> Once we have the list of ‘Disease Episodes’, we then need to map NAACCR to whatever it is we choose. -> Rimma will talk to her investigators/look at PRISM and solidify her thoughts on what needs to be instantiated in the vocabulary.
+
+> Michael and Asieh are going to re-group to discuss the vocabulary first version. Asieh has folks helping her get all the literature on general codes for Occurrence and Metastasis, we can get a consensus and try to converge on that an create our own. Asieh plans to have this very soon.
+
+
+### 7.	NCI assessment/investigation for Tumor Attributes
+
+> Will pull the AJCC codes from NCIt. Pull them out, reformat them. For the vocabulary team, they can just start with injecting AJCC instead of the whole NCIt. Christian is working on sucking this information out and should be done soon.
+ 
+
+### 8.	Fix high-level treatment-like domain assignments. #49 (Chemo, Surgery, Radiation, Targeted Therapy)
+
+> Rimma and Michael are meeting the week of 7/20 to discuss further and put a proposal together.
+
+9.	Other topics:
+
+> Georgina (Australia) is using python to automate the ETL process from MOSAIQ into Oncology. For the Episode_Event table, she wants this table to have a primary key which currently it’s a join table and it doesn’t have a primary key. The reason for her needing this primary key is that she is using an object relationship mapper which requires all tables it deals with to have a primary key. Recommendation from Christian and Andrew is to go ahead and do it their OMOP model as a one off. This recommendation may pose a challenge as she’s going to be providing this ETL to multiple locations in AU. Michael will reach out and discuss further with her. How does this play into when the organizations in the US want to use the ETL for MOSAIQ to OMOP? 
+
+> Protocol mapping work. https://forums.ohdsi.org/t/limits-of-useful-precoordination/11246 -> Where we want to have the Chemo represented, fully normalized in a commutable fashion. Georgina wants to go further and have treatment event table whereby she would want to define not only the drugs that belong to a given regimen, but also their dosage and schedule. 
+
+> Michael has the treatment plans in his data and also the schedule and dosage however they’ll have to NLP it since its non-structured. 
+
+> The discussion shed light on the fact that this is a strategy that potentially scales beyond cancer. This is bigger than cancer and we should think about treatment guidelines holistically. Andrew will respond to the forum post and propose a systematic conversation with Georgina’s efforts for the future.
+
+
 ## Vocabulary Meeting Notes - 6/18/2020
 
 1. Relationships between CAP Protocols and Organs -> We wanted to know for a CAP protocol what sites/histology it applied to.
