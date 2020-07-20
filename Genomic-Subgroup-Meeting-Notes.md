@@ -1,3 +1,26 @@
+## Genomic Meeting Notes - 7/14/2020
+
+### 1. MetaKB extract and Alex's canonization policy:
+
+       a. The version of metaKB from Alex (received 7/7) is limited to those variants with tier I evidence (large clinical trials and standard of care) so we have only 145 records.
+
+       b. Alex will relax this restriction and include the evidence levels (1) Level C: Case Studies (2) Level D: Preclinical (3) Level E: Inferential. This will yield us 891 variants. If he includes up to Level C: Case Studies but exclude Level D: preclinical and Level E: inferential variants, we go from 144 to 720 variants. 
+
+       c. Need Alex's extract to include hgvs notations so we can develop a preliminary canonical structure.
+
+       d. Alex will present the version of the canonization policy to this group on 7/21. He has received some great feedback from the VICC community and will present the same to OHDSI.
+
+### 2. OHDSI V1 approach: While we wait for Alex to come up with a canonization approach, the plan is to adopt our own version 1 of the same. 
+
+       a. Download the variant vocabularies over selves [NCIt, CAP, CIViC, CGI, MolecularMatch and LOINC]. 
+
+       b. Put them into a database
+
+       c. Join everything using HGVS notations. We want to develop a simple consolidation approach of insertions, deletions and duplication based on gene symbol, sequence type (g, c, p), reference sequences, versions and locations. 
+
+### 3. With the exception of JAX, Cosmic and OncoKB, all the ones listed above can be openly downloaded. Will reach out to the ones that need a license to initiate a discussion to download their vocabulary.
+
+
 ## Genomic Meeting Notes - 7/7/2020
 
 ### Key discussions points:
