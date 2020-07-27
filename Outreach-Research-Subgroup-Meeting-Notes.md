@@ -1,3 +1,52 @@
+## Outreach Meeting Notes 7/27/2020
+
+### 1.	On-going outreach and funding efforts
+
+     a.	AJCC -> Since AJCC has not agreed to provide us the license for v8, this issue is closed for now. The plan is to extract v8 from NCIt
+
+     b.	CAP -> Status on CAP license -> Christian to reach out for license. Doesn’t sound like CAP is going to become a standard. If it’s going to be normalized to something else then it’s okay for it to stay the way it is.
+
+     c.	Center for Cancer Data Harmonization (CCDH) -> Christian is working on putting the examples together on the challenges we addressed in the first meeting. Once we have this together for Melissa, she can schedule the next call with her terminology team to help us understand the challenges.
+
+     d.	OncoKB licensing discussion – Genomic variant database. Christian is already registered as an academic user of OncoKB user, therefore we can use the OncoKB API for OHDSI research purposes. Sent a message to Denys and Violetta about the same.
+
+### 2.	Overall funding opportunities
+
+    a.	MMRF -> Need to better understanding what the funding here entails
+
+    b.	SEER -> Waiting to hear from Donna about funding; Leanne to check if there is funding looking at capturing disease episodes beyond disease first occurrence. 
+
+    c.	Joe grant due in Jan for funding the vocabulary effort
+
+        i. Talk to Joe and Scott and develop a funding proposal. Rimma will share the grant that Joe sent. Due in Jan. Would be great if we submit for this proposal. 
+
+       ii. Collaborative grant between MSK, Nebraska and Odysseus to engage in standardization work
+
+       iii. Rimma is meeting Joe this week to talk about the details and she will try to find out from him why he was thinking about this grant for us.
+
+### 3.	Study development process
+
+    a.	Preparing for the symposium (BC Study). Asieh is helping us write a protocol based on OHDSI standards. Plan is to run the study against the OMOP Extension and see if there are any differences / more precision in the results.
+
+
+    b.  The complementary part to getting data representation correct is doing the analysis in an optimal way using best practices. In general, we should be trying to implement analytical best practices that the OHDSI community has defined for observation research, but we don’t have one for a simple descriptive survival analysis. There are some interesting work people are doing and weighing in on how we should do for this.
+
+    c. Asieh to act as our liaison to other statisticians in the community to engage them and align practices. This coincides and advances the work she's trying to streamline on how we should be approaching this process. 
+
+### 5.	Algorithm development project - need to identify cancer recurrence/progression for the Oncology model. 
+
+    a.	Funding status -> Need funding for algorithm work & to obtain curated (chart abstracted) data from NU or Tufts, a project protocol suitable to be submitted to an IRB will need to be drafted. Re-engage with Ruth as she is eager to make active use of OMOP and evidence that can be generated from OMOP.  
+
+    b.	Write up the requirements and have sign-off on the requirements. As a starting point, there is literature on comparing chart extraction to define recurrence and comparing to automated definitions in EHRs from which we can steal ideas.  
+
+    c.	We need to know what data sources we have available to explore what kinds of methods can be used. Are there people that have chart abstracted data available so we can begin to find recurrence events. If not, there are other approaches to just explore EHR data directly and identify patients that had a recurrence based on other signifies like hospice care, death etc. 
+
+    d.	The next steps -> MSK data has already been abstracted by focused researchers so there is validation so we could start using that. Sara will create a script and run it against MSK and compare it to existing data. 
+
+
+
+
+
 ## Outreach Meeting Notes 6/16/2020
 
 1. Algorithm development project (Robert M) -> Deriving Progression/Recurrence/Response/and other Episodes from EHR data 
