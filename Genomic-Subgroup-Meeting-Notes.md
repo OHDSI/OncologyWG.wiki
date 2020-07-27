@@ -1,3 +1,66 @@
+## Genomic Meeting Notes - 7/21
+
+### 1.	MetaKB extract:
+
+      a. The version of metaKB from Alex (received 7/7) is limited to those variants with tier I evidence (large clinical trials and standard of care) so we have only 145 records.
+
+      b. Alex can relax this restriction and include the evidence levels (1) Level C: Case Studies (2) Level D: Preclinical (3) Level E: Inferential. This will yield us 891 variants. If only Level C: Case Studies is included but Level D: preclinical and Level E: inferential variants are excluded, we go from 144 to 720 variants. Need also need hgvs notations in the MetaKB. 
+
+### 2.	Canonicalization policy:
+
+     a.	Alex presented the canonicalization policy to this group. Key discussion points (Alex’s approach):
+
+> i.    Intent of the presentation is to clearly identify the scope of the problem we’re trying to address, challenges and provide the goals and timeline for the work.
+
+> ii.	Presentation of Alex’s canonicalization policy scope and timeline proposal is as below:
+https://docs.google.com/presentation/d/1_axHdZdDMUuKEeL9Gkwu3i2YjimO-cdu-v24YX2Itpc/edit#slide=id.p
+
+> iii.	The policy is intended to be a versioned policy for constraining representations of variants to a single facet.
+
+> iv.	It is a procedure on how to select the appropriate variant form and semantics of the Genomic/Transcript/Choice
+
+> v.	It is a locked version of the annotation resources to support variant representation
+
+> vi.	It relies on established practices and resources for generating variant representations and focuses on interoperability
+
+> vii.	The policy tries to target as many variation as possible with the intent of extending it as we run across to warrant additional context.
+
+> viii.	Plan is for a draft to be sent out to OHDSI for review by August 7. Based on feedback, v0 of the policy will be released on August 14th to the OHDSI group for our testing. Based on feedback from testing, revision etc. V1 will be released in September.
+
+> x.	The draft that will be sent out for review in the first week in August, gives OHDSI a chance to read through the policy, think about the implication of how we’re organizing and selecting canonical variants and provide feedback on whether it captures the use cases we have in mind. This will help Alex create the V0 policy which OHDSI can use to play with our datasets and execute use cases to see if it meets the use case.
+
+> xiii.	One of the things the policy does is specify what is the reference genome we intent to use (GRCH38), and if you can represent your variant in GRCH38 then that’s the canonical form if it cannot be represented in 38 then use GRCH37, else GRCH36 or if it’s in another assembly then provide it in that other form.
+
+
+     b.	Key discussion points (Christian’s approach):
+
+> i.	Christian reviewed the OHDSI approach that is under development that uses the IDs to see whether we can build something like what Alex has in the absence of a proper policy. 
+
+> ii.	There are 2 options being explored by OHDSI, (1) do the combo or (2) keep them separate and connect them. 
+
+> iii.	If we keep them separate and connect them, Per Alex, linkages internally are fine but when you pass these around, these linked and grouped variation concepts as the variation this could be challenging. 
+
+> iv.	This is because if there is another variation that’s not a precise match then what does that mean. Per Christian, why not make the canonical forms separate into 3 diff levels, make a policy for all 3 and the 3 are connected to each other. The connection is called ‘transcribed’ and ‘translated’. 
+
+> v.	Per Alex, since the intent here is to be able to, between groups, coordinate a representative form that means a certain thing. But the notion of separating genomic transcript and protein forms as separate entities is reasonable even within the policies that the VICC has started defining. In the circumstances, if we have a specific transcript that we want to make an annotation against then we would want that to be the canonical form that we are attaching the annotation to, and then you can link that to an underlining genomic variant that links to that and when people come to research that genomic variant, they can have the transcript variant and the annotation associated with it. 
+
+> vi.	OHDSI needs to have concepts that represent a certain variant. We can’t say there is GRCH38 or GHRC39 and that’s your problem to deal with. We must solve this problem for them. We must make a declaration that this GRCH38 and this GRCH37 are the same thing.
+
+> vii.	The one extreme is that (cobble nothing together) we can say that everything is different, different reference sequence makes it different, unless it 100% matches.
+
+> viii.	We create a long list of links between them to bring them back together.
+
+> ix.	The other extreme (cobble everything together) is that we create this GCP combo, Frankenstein instance and say everything there means the same thing. 
+
+> x.	A 3rd way is Alex’s policy where the declaration follows a canonical prescription and if you follow that policy, identical things will look identical. 
+
+> xi.	Christian's approach is to mark canonical forms are identical if the hgvs representation that you got somehow agrees in C, G or P (gene sequence) and the coordinates, and the gene. Alex suggested the use of gene symbol, as the anchor point on which you put a coordinate and a variant. Having a versions identifier as the anchor point would be a good starting point. When you aggregate up to the level of the gene symbols, ignoring the complexity of gene symbols, that is an issue. 
+
+> xii.	Peter recommended using HGNC identifiers. HGNC and college of American pathologists have started to use the hgnc ids as a way of anchoring gene symbols which are now slowly starting to change less often. Just having the gene symbol is risky because any gene has atleast 7 synonyms (gene symbols are re-used) and sometimes they are identical between genes so it’s better to use the both the approved symbol and the hgnc id.
+
+> xiii.	Alex said, coordinate+gene symbol+hgnc ID, Also include identifier version to the refseq columns.
+
+
 ## Genomic Meeting Notes - 7/14/2020
 
 ### 1. MetaKB extract and Alex's canonization policy:
