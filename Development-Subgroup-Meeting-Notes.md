@@ -1,3 +1,61 @@
+## Development Meeting Notes - 7/22/2020
+
+
+### 1.	Symposium tutorial needs
+
+      a. How to install the extension (vocabulary and model) and populate the OMOP extension -> Self-study?
+
+      b. Synthetic tumor registry data
+
+               i. Compile the OMOP CDM v5.31 Tables (pre-requisite)
+
+               ii. Compile the Oncology CDM Extension Tables
+
+      c. If the plan is to populate the OMOP Extension there are 2 ways of doing that (1) NAACCR ETL (May have to create NAACCR synthetic data) (2) Drug Regimen Extraction (Can we done on synthetic data)
+
+
+### 2.	EHR to OMOP Extension (MOSAIQ EHR data to OMOP - UNSW)
+
+     i.	Request to modify the TABLE structure in order to manage the referential integrity based on the polymorphic identity. To solve the referential integrity problem the recommendation is to have an interface table (See TABLE structure below) that’s an event interface that handles the polymorphism. 
+
+CREATE TABLE event (event_id INTEGER NOT NULL, episode_event_field_concept_id VARCHAR, PRIMARY KEY (event_id))
+
+CREATE TABLE episode (episode_id BIGINT NOT NULL, episode_source_value VARCHAR(50), PRIMARY KEY (episode_id))
+
+CREATE TABLE episode_event (episode_id BIGINT NOT NULL, event_id BIGINT NOT NULL, PRIMARY KEY (episode_id, event_id), FOREIGN KEY(episode_id) REFERENCES episode (episode_id), FOREIGN KEY(event_id) REFERENCES event (event_id))
+
+
+     ii. Have a back link from any table that we want to treat as an event such as drug exposure, procedure occurrence etc will need to have a backlink to an event_id. The current design maybe a bit lose in that there is no real definition of what can and what can’t be an event. Even though it’s obvious as to which tables are event tables but that’s not controlled in any way. The above design allows to specify this stringently and get the benefit of enforcing the referential integrity properly.
+
+     iii. Nasreen confirmed that they have permission from Elektra to create a private repo and put code in there to be shared by others that have a MOASIQ licence.
+
+
+### 3.	Disease Episodes beyond Disease First Episode (Tumor Registry data) -> Finalize the model proposal to send out for review (Refer to Qi’s diagram)
+
+      a. Qi walked us through the Episode Tables
+
+         i.	For the Disease 1st Occurrence, Qi covered the Episode tables both Disease Episodes and Treatment Episodes. 
+
+         ii.	Disease Progression, Remission, Recurrence all link back to the disease 1st occurrence based on ‘episode parent id’ field
+
+         iii.	Disease Treatment also links to Disease Episode records using the ‘episode parent id’ field. The Treatment Episode can link to either to the Disease First Occurrence records or if it’s a treatment for recurrence, it links to the Disease Recurrence record using the ‘episode parent id’
+
+         iv.	Per Michael, Tumor Registry data does not code treatment for disease recurrence. It only records treatment for disease 1st occurrence. 
+
+         v.	Different institutions can get their data into this in different ways and it will not always be from the Tumor Registry. It may have to be an algorithm from EHR, chart abstracted locally against their EHR data or they have Oncology EMR which does not need an algorithm.
+
+         vi.	The episode table entry for a treatment cycle links to the corresponding episode table entry for the treatment episodes via the ‘episode_paremt_id’.
+
+         vii.	Qi will modify the episode_object_concept_id field in the episode table record for the treatment episode to indicate the exact surgery or specific chemotherapy treatment instead of ‘Surgery’ and ‘Chemotherapy’.
+
+        viii.	You would only ever have a cycle if you had a drug regimen or a radiotherapy regimen and you can populate them. Fraction 1 of the regimen happened on this date etc or treatment cycle 1 was administered on this date. If you cant do that then you wont have child episodes of the top level treatment episodes. 
+
+        ix.	For regimens that are a combination of Chemotherapy and Radiation together, there would be 2 episodes. We need to put something in the episode_object_concept_id and there will be other properties that you may want to relate to 1 kind of episode vs another. So, hybrid treatment regimens become 2 different episodes.
+
+Next Steps:
+
+Continue the review of subsequent disease episodes to look at the model proposal to represent Cancer Diagnosis (Condition Occurrence) and Modifiers (Measurement)
+
 ## Development Meeting Notes - 6/24/2020
 
 1. Analytical Package 
