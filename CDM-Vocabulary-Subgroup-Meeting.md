@@ -1,3 +1,59 @@
+## Vocabulary Meeting Notes - 7/23/2020
+
+### 2.	Consolidation of schema 
+
+> To have a definitive categorization of cancer diagnosis under which we can define the modifiers.
+
+> Taking the actual Tumor Modifiers and linking them up, between each other and the one we pick as a standard.
+
+> Key discussion points:
+
+The plan is that we will connect every ICDO or SNOMED to the Modifiers that we get from CAP, NAACCR, AJCC. The effort to create the Attributes/Modifiers is in progress. It’s 50% complete per Christian.
+
+Rimma is going to give us the OncoTree to ICDO mapping.
+
+### 3.	CCDH – NCIt (Next Steps)
+
+> Christian will also provide examples related to the cancer work and terminology questions/challenges to Melissa as she has offered services for mapping to solve the problems we have identified. 
+
+### 4.	Relationships between CAP Protocols and Organs -> We wanted to know for a CAP protocol what sites/histology it applied to.
+
+> Plan is to Ingest AJCC schemas and link them to SNOMED equivalence to build a hierarchy that combines NAACCR schemas, SNOMED and attributes from AJCC. 
+
+> Vlad to produce a model drawing before we get into mapping like what we had for the NAACCR schema and how we mapped it to each precoordinated concept of histology.
+
+> Joe talked about the need for authorization. Since AJCC does not tell us what has changed in their staging which makes it difficult for Cancer registers to know what is transformed from one edition to the next. The best bet is to create separate concepts code and create attributes and linkages. Dima will discuss the above with Christian. 
+
+### 6.	https://github.com/OHDSI/OncologyWG/issues/123 -> Vocabulary support for representation of other 'Disease Episodes' beyond 'Disease First Occurrence' like Recurrence, Progression, Stable Disease, Remission, End of life event
+
+> Rimma and Michael will propose something based on their assessment of NCI. For phase 1, we’ll just have Recurrence, Progression, Remission, Metastasis etc. Standardizes list of disease episodes.
+
+> Asieh has folks helping her get all the literature on general codes for Occurrence and Metastasis, we can get a consensus and try to converge on that an create our own. Asieh plans to have this very soon.
+
+> Andrew will reach out to Jeremy about their chart abstraction methodology for validation of the automation. 
+
+
+### 7.	NCI assessment/investigation for Tumor Attributes
+
+> Version 1 -> pull the AJCC codes from NCIt. Pull them out, reformat them. For the vocabulary team, they can just start with injecting AJCC instead of the whole NCIt. Christian is working on sucking this information out and should be done soon.
+
+### 8.	Fix high-level treatment-like domain assignments. #49 (Chemo, Surgery, Radiation, Targeted Therapy)
+
+> This work is already in progress. Rimma’s team (Tatyana) have done a good bit of work and we are closer to completion.
+
+### 9.	Other topics:
+
+> Georgina has raised an issue with the preservation of referential integrity based on the polymorphic identity. To solve the referential integrity problem the recommendation is to have an interface table that’s an event interface that handles the polymorphism. Per Georgina's recommendation, the interface table would allow any clinical table to be conceptualized as an 'event' and used flexibly in a polymorphic fashion for episodes, and also potentially other contexts.
+
+CREATE TABLE event (event_id INTEGER NOT NULL, episode_event_field_concept_id VARCHAR, PRIMARY KEY (event_id))
+
+CREATE TABLE episode (episode_id BIGINT NOT NULL, episode_source_value VARCHAR(50), PRIMARY KEY (episode_id))
+
+CREATE TABLE episode_event (episode_id BIGINT NOT NULL, event_id BIGINT NOT NULL, PRIMARY KEY (episode_id, event_id), FOREIGN KEY(episode_id) REFERENCES episode (episode_id), FOREIGN KEY(event_id) REFERENCES event (event_id))
+
+> The Oncology team wants more details on the use case and counter arguments that indicate what the possible performance hits or the effect on the ETL that the not structuring it the it's suggested above would have. 
+
+
 ## Vocabulary Meeting Notes - 7/16/2020
 
 ### 1.Consolidation of schema
