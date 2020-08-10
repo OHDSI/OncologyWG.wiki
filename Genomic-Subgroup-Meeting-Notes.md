@@ -1,3 +1,13 @@
+## Genomic Meeting Notes - 8/4
+
+### 1.	Variant database ingestion:
+
+> a. Denys and team are ingesting the various variant databases along with the HGNC notations.
+
+> b. JAX, OncoKB and Cosmic have licensing requirements and have approved OHDSI to receive variant database for ingesting in the OHDSI vocabulary 
+
+
+
 ## Genomic Meeting Notes - 7/21
 
 ### 1.	MetaKB extract:
