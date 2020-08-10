@@ -1,3 +1,14 @@
+## Development Meeting Notes - 8/5/2020
+
+### 1.	Disease Episodes beyond Disease First Episode (Tumor Registry data) -> Finalize the model proposal -> Key discussion points
+
+1. 
+
+
+
+
+
+
 ## Development Meeting Notes - 7/22/2020
 
 
