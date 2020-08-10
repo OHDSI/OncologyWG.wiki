@@ -6,6 +6,69 @@
 
 > b. JAX, OncoKB and Cosmic have licensing requirements and have approved OHDSI to receive variant database for ingesting in the OHDSI vocabulary 
 
+### 2.	VICC Canonization policy:
+
+> a. Policy proposal :  https://docs.google.com/document/d/1rsQx5yjArKWof50Vr6NMc3iWZc3vwvV6BYJH1aj6nN4/edit#
+
+> b. Proposal for Value Object Descriptors (petitioning to make part of the GA4GH VA standard)
+https://docs.google.com/document/d/1pV06Geh-Of3EMV_FWfVc_ZQjv9P_9SojnaPNsd-aP-U/edit
+
+### 3.	OHDSI Variant Database Harmonization:
+
+> a. The idea is to use the 3 fields Gene, SeqType and Variant to find the canonical variant (intersection). We don’t use refSeq in this step as identification of the canonical variant.
+
+> b. In our approach to finding the canonical variants, we decide to use hgvs expression for several parts. We split the hgvs expression into gene, refseq, version, seqtype, variant. In doing so we noticed that one source system gives us 2 records for the same Chromosome position with the same variant but having a different refseq. We found that, for example Civic, can give us transcription type, gene type and protein type but not for all variants.
+
+> c. Here is another problems we noticed - we have different refseq even for the same position of variant. We took gene as identification of position and then combined it with seqtype and variant and then we tried to look for intersection of variants.
+
+> d. For the 1st version of the Genomic vocabulary, the plan is to include from ClinVar only the variants that intersect with other variant databases. We won’t use the full ClinVar because it will have too many variants. 
+
+> e. For the Concept Table (Genes), we will use HGNC as the vocabulary for Genes. Field Concept_name will include in brackets the symbol of the Gene. As Concept_Code we will have HGNC ID to distinguish the gene, instead of entrez ID which is not as useful, they can have for the same entrez ID, 2 different variants. 
+
+> f. For the field Concept_Name, Christian suggested having only the variant and coding DNA sequence, for example, ‘Homo sapiens epidermal growth factor receptor (EGFR), Deletion in position from 2127 to 2129’. (See below)
+
+
+Clinvar Name -> NM_004870.4(MPDU1):c.537C>T (p.Asn179=)
+Concept_name -> Homo sapiens mannose-P-dolichol utilization defect 1, Substitution in position 537, Cytosine replaced by Thymine, Asparagine in position 179 replaced by Self
+
+Clinvar Name -> NM_001134398.2(VAV2):c.2136-10_2136-9insGTGACCGCCGGGGCCGTGTGGCCCTCACGCA 
+Concept_name -> Homo sapiens vav guanine nucleotide exchange factor 2, Insertion in position from 2136-10 to 2136-9 and insertion of GTGACCGCCGGGGCCGTGTGGCCCTCACGCA
+
+Clinvar Name -> NM_003664.4(AP3B1):c.1040+9T>A
+Concept_name -> Homo sapiens adaptor related protein complex 3 subunit beta 1, Substitution in position 1040+9, Thymine replaced by Adenine
+
+
+
+
+> g. How to give better names to the field concept_class_id as they have a 20-character constraint. In the current design, Denys uses the values ‘Genomic var’, ‘Protein var’, ‘Transcript var’. 
+
+> h. For the concept_relationship table, we are going to build a relationship from the ‘Gene Variant’ to the ‘Protein Variant’. From the ‘Protein Variant’ to the ‘Transcription variant’. From the ‘Transcription Variant’ to the Genomic Name’. We may not have some of the links since the ‘Transcription variant’ and ‘Genomic Name’ are missing in some cases. 
+
+> i. In case of representation of Mitochondria, at what stage do we need to put the mitochondrial variant? Answer: It’s just like genomic. We would have a link from Gene to Mitochondria to CDNA to Protein. This is going be rare (there are only 10 such cases). We have a small gap, if the variant in the source vocab don’t have protein type of variant and only have transcript and genomic. If we miss the protein variant we also miss relation from transcript or genomic variant to gene. 
+
+> j. We need to see once we do the canonization and the de-duplication, how many of them don’t have a protein attached to them and then we have to make a decision. There are services on the internet that do this for you or we could write a translator. 
+
+> k. Denys will create a version 1 of the vocabulary and the relationships as we’ll take a look at what we get. Denys will modify the script based on the below changes:
+     1.	Change concept names
+
+     2.	For the relationship, use the canonical variant as the omop vocabulary and link all other vocabularies to it. So we have the relationship ‘maps_to’ from the vocabularies into the canonical OMOP ones. We don’t have any other relation between the source (civics, clinvar) other than “maps_to” even though we steal them to build the omop vocabulary we don’t actually put them in omop in version 1. 
+
+> l. For Validation of the vocabulary
+
+     1.	Collect what variants people have and see what’s going on.
+
+     2.	For MSK, it would be easier if we have something from the vocabulary team, and go back to their team and ask them how much of this is covered. 
+
+     3.	We can go it against tcga and other publicly data. They have vcf.
+
+     4.	Shilpa will check with AJOU
+ 
+     5.	Tufts is setting up using foundation and getting pdf backs so getting data from them would be more than 1 step. So they will have data soon.
+
+     6.	Mmrf data
+
+
+
 
 
 ## Genomic Meeting Notes - 7/21
