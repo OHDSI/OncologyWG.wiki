@@ -2,11 +2,33 @@
 
 ### 1.	Disease Episodes beyond Disease First Episode (Tumor Registry data) -> Finalize the model proposal -> Key discussion points
 
-1. 
+1. Reason for connecting Measurement directly to the Episode and also to the Condition_Occurrence is because we want to be able to have information at the lowest level for Condition_Occurrence and promote them up to the Episode layer when its clear that we know which Condition_Occurrence entry is the Disease Episode. With EHR data we may not be able to do this. Also, potentially people want to use entries at the lower level while the analytic tools don’t have the ability to deal with the Episode layer.
 
+2. The current design is based on the premise that Metastases would be an example of subsequent Disease Episode. The other option that is not captured in the model is whether it should it be handled differently from other disease episodes. This needs further discussion.
 
+3.  We need to build a general strategy/rules of how we derive/abstract the subsequent disease episodes. There must be a clear convention for Episode_Type_Concept_ID here which will drive the confidence in the data. For the cases where we are not deriving and just ETLing from source data, we should have conventions there as well. For those that are derived, it will vary greatly. When we are ETLing from source data we know what the underlying events are, and we can develop conventions to putting them in Episodes tables. When deriving, there may be probabilistic methods we may not be aware of.
 
+4. Currently we only have 2 Episode_Type_Concept_ID ‘tumor reg’ and ‘algorithm derived’. We should have a formal library of algorithm so that we know exactly what algorithm was used for deriving this episode which will build confidence in the data. 
 
+5. What need a list of the different types of disease episodes? Rimma, Asieh and Michael will define the actual episodes
+
+6. Christian suggested we add an Overall/overarching Disease Episode to cover instances where the patient is referred in and we don’t have the initial diagnosis and all we have is a discharge summary. If we don’t know when the diagnosis truly began then we should not have the Disease First Occurrence. If we have an overarching episode, whether we have all subsequent occurrences they are all children of the same disease and can connect to the parent episode. The advantage of this is that if at a certain point we cannot define the 1st occurrence we would still have the overarching disease episode, the date is whatever is in the discharge summary.  
+
+7. For Treatment we may want to connect to the specific occurrence of the disease and not the main diagnosis episode. All other subsequent episodes will connect to the parent diagnosis episode. There must be some freedom to indicate treatment pathway w/o attaching to a particular episode. In many cases, it may not be clear if a treatment was for what diagnosis.
+
+8. Rimma has encountered a lot of patients where the derivation of the first occurrence in tumor reg is just not there. The patient may have been diagnosed and treated elsewhere. We will have a record of the disease but not a reliable record of the first occurrence. Therefore, we having the overall record of the disease with the start date which is derived from the EMR will help. That way if we don’t know that it’s truly the first episode, we will not have the disease 1st episode as child. This will allow us to explicitly differentiate when we do or don’t know when the disease started.
+
+9. Based on the above discussion, the plan is to create a disease episode and make disease 1st occurrence the child of the disease episode. For Surgery, if we know that Surgery was for the 1st occurrence then link it to disease first occurrence. If it’s not known, then link it to overall disease episode. Same with Treatment episodes where they are connected to high level disease episode vs specific 1st occurrence episodes. 
+
+10. Let’s say we can derive the Treatment Cycle, then the drug exposure that were implemented as a part of drug cycle 1 should have entries in episode event and be connected only to cycle and not the high level. The flow of connection will be Treatment course -> chemo therapy regiment and surgery. The episode object concepts for treatment course has not been finalized yet. We should have the ability to do with and w/o overall and we need conventions for that.
+
+11. If we know a cycle connects to the medication then they connect to the event. We would only create cycles if we know which drug exp connects to which cycle otherwise we wouldn’t create cycles and then just create chemo therapy regimen and connect them the drug exp to the overall chemo regimen. Plan is not focus on the regimen part first and then re-visit the treatment part.
+
+12. Other important things to consider in the design is 
+
+> the Treatment intent and the definition of 1st line of treatment 2nd line of treatment etc. The intent is often available in medical records or research. We don’t have the qualifier for that now and we should be adding it to the episode table or adding it as a modifier to the treatment. 
+
+> Should metastasis be a subsequent disease episode or whether it should be a modifier of disease first occurrence or does it depend on when its diagnosed. If you only catch a metastasis at the first diagnosis of the primary does that change it. Discussion to be continued in the next meeting.
 
 
 ## Development Meeting Notes - 7/22/2020
