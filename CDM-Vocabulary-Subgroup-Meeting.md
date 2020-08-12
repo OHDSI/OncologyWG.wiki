@@ -1,3 +1,53 @@
+## Vocabulary Meeting Notes - 8/6/2020
+
+### 1.	Consolidation of schemas
+
+     a.	Description - To have a definitive categorization of cancer diagnosis under which we can define the modifiers. Connect every ICDO or SNOMED to the Modifiers that we get from CAP, NAACCR, AJCC. Taking the actual Tumor Modifiers and linking them up, between each other and the one we pick as a standard.
+
+     b.	Status/Next Steps –
+
+      i. The effort to create the Attributes/Modifiers is in progress. It’s 50% complete per Christian.
+
+      ii. AJCC codes - Pull the AJCC codes from NCIt. Christian is working on sucking this information out and should be done soon. What kind of codes are these? Source of the coding. Joe asked about the provenance of the AJCC codes (Where are they coming from).
+
+      iv. CCDH – NCIt - Setup a call with terminologists to discuss OHDSI challenges/questions/issues. 
+ 
+      vii. Disambiguate in NAACCR schema -> NAACCR schema’s are disconnected between the models and the AJCC staging within NAACCR. This precludes us from saying that her’s the model and you have to use this model to describe any type of cancer diagnosis. Currently, in the NAACCR schemas there is some dis-ambiguity there is no real connection between the schema and the AJCC staging. Need to discuss this further with Michael.
+
+
+### 2.	Vocabulary support for representation of other 'Disease Episodes' beyond 'Disease First Occurrence' like Recurrence, Progression, Stable Disease, Remission, End of life event (#123) - Description/What do we need is below:
+
+        i. Methodology/Rule for identification/abstraction of subsequent disease episodes
+
+             i.	Our outreach to reach out to Debra Schrag /Jeremy and check to see if the methodology is open source. 
+
+             ii. PRISSMM is a guidance on chart abstraction. mCOde and NCIt are options.
+
+             iii. Asieh has identified some methodology based on Lit Review 
+
+        
+        ii. Algorithm for abstraction of Disease Episodes for situations where this information is not clearly represented in the data
+
+        iii. List of subsequent Disease Episodes 
+
+             i.	Asieh has folks helping her get all the literature on general codes for Occurrence and Metastasis. Michael also has extrapolated the episodes
+
+             ii. Rimma/Michael/Asieh to work on coming up with the list
+
+
+        iv. Vocabulary support for representation of other 'Disease Episodes' beyond 'Disease First Occurrence' like Recurrence, Progression, Stable Disease, Remission, End of life event
+
+        v. Modeling for subsequent Disease Episodes - WG is currently putting a proposal together for final review.
+
+        vi. NAACCR ETL work to incorporate the new model
+
+
+### 3. Fix high-level treatment-like domain assignments. #49 (Chemo, Surgery, Radiation, Targeted Therapy)
+
+    a.	This work is already in progress. Rimma’s team (Tatyana) have done a good bit of work and we are closer to completion.
+
+
+
 ## Vocabulary Meeting Notes - 7/23/2020
 
 ### 2.	Consolidation of schema 
