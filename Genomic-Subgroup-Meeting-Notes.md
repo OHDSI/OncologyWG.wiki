@@ -1,3 +1,61 @@
+## Genomic Meeting Notes - 8/11
+
+
+### 1. Variant database ingestion:
+      
+      a. Denys and team are ingesting the various variant databases along with the HGNC notations.
+      
+      b. JAX and Cosmic have licensing requirements and have approved OHDSI to receive variant database for ingesting in the OHDSI vocabulary.
+
+      c. OncoKB? Waiting for Timur to obtain the files
+
+      b. Checking with Alex relax to provide a less restrictive filtering for the extract. Alex’s tiers for the criteria they apply is as below:
+
+       •	Tier I evidence (large clinical trials and standard of care). The number of biomarkers meeting this standard is quite a bit smaller. 
+ 
+       •	Level C: Case Studies
+
+       •	Level D: Pre-clinical
+
+       •	Level E: Inferential
+
+
+### 2.	Building of the Vocabulary:
+
+     a.	The OHDSI approach is to flag the canonical forms are identical if the HGVS representation agrees in C, G or P (coordinates, gene sequence and the Protein). Used the 3 fields Gene, SeqType and Variant to find the canonical variant (intersection). 
+
+     b.	For the 1st version of the Genomic vocabulary, the plan is to include from ClinVar only the variants that intersect with other variant databases (full ClinVar has too many variants). 
+
+    c.	Denys has provided the load script to Violetta for loading the vocabulary. Violetta will look and come back with questions.
+
+### 3.	Validation of the Vocabulary
+
+    a.	Run query to validate the variant set from institutions (AJOU provided their variants). 
+
+    b.	NWU will take the vocabulary and do an assessment of how much of the variants are covered. 
+
+    c.	Tufts will have the data for assessment soon.
+
+    d.	Other entities to validate against are MMRF (BAM files), TCGA and other publicly data. 
+
+    e.	For v0.1, the criteria for managing variants that dont overlap is as follows: If its in one of the public cancer variant collections then it’s in. If it is coming from one of our data partners and what we get is already filtered to relevance of cancer and we find out there is reasonable overlap then we add the ones that are missing. If we get a whole lot of things and no overlap so probably there was no filtering for clinical relevance in such cases we talk to you and make conclusions and decisions.
+    
+    f.	One of the studies we can do is we could create a large network of databases who have genomic data for their cancer patients and see where we stand against them in terms of variant overlap.
+
+### 4.	Genomic OMOP Model and Use Case execution
+
+     a.	Peter will take the vcf file, and create the output based on vocabulary. We want to turn vcf into hgvs. we want to then decide if we want to throw away or add it in based on the overlap. 
+
+     b.	We want hgvs but we can take both. We want to turn vcf files into omop concepts. For the validation of the overlap, hgvs is easier.
+
+     c.	Once Peter has 10 example lines of the vocabulary then he can start writing the app and can write a prototype in a week or two. The full hgvs will differ according to the transcripts we use, so the most robust way of doing this is to use vcf as an input. The way vcf gets around with this problem is it gives the chromosomal positions. You can always turn it into hgvs going from hgvs backwards is a little harder to do. 
+
+    d.	Peter recommended doing the lift-over accurately as the references change. The issue that the entire clinical world has to face is that we need to transition from HG19 to 37 to 38 which is coming soon that works easily for 95% of the variants. Peter stores a snippet consisting of 10 nucleotides to each site that allows you to check whether the lift-over was successful. if omop wants to be as obsessive compulsive then we do the same. CR says omop wants to stay away from this. This is a challenge with the genomic variant database.
+
+
+
+
+
 ## Genomic Meeting Notes - 8/4
 
 ### 1.	Variant database ingestion:
