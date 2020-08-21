@@ -1,3 +1,28 @@
+## Outreach Meeting Notes 8/18/2020
+
+### 1.	OHDSI Symposium 2020
+
+     a.	OMOP Extension tutorial
+       
+       i. Status on preparation for instructional training (pre-recording/video)
+             
+             1.	Group plans to have their instructional material ready by beginning of September. Following which and prior to the pre-recording there will be a dry run with the entire group of trainers and volunteers.
+             
+             2.	Andrew will organize the pre-recording.
+
+      ii.	Confirm infrastructure pre-requisites
+ 
+     iii.	Status on Oncology story and data points – Asieh
+
+           1.	Christian will provide traps to insert in the data so we can demonstrate the need for the Oncology Extension.
+
+           2.	Shilpa will take data points from examples provided by Asieh and build OMOP Oncology extension tables in Excel
+
+           3.	Team will meet with IQVIA to pre-populate the OMOP database to execute the ATLAS and SQL queries.
+
+           4.	Team will also work with IQVIA to prepare the synthea database as well as the NAACCR data points so Anastasios can run the Drug Regimen Extraction and Michael can execute the NAACCR ETL respectively.
+
+
 ## Outreach Meeting Notes 7/27/2020
 
 ### 1.	On-going outreach and funding efforts
