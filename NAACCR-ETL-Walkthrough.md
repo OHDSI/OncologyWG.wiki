@@ -54,7 +54,7 @@ The [OHDSI Oncology Development Subgroup](https://github.com/OHDSI/OncologyWG/wi
 * Inserting a date entry in the DEATH table if the death variable present in the NAACCR data indicates that the patient is deceased.  If prior information in the DEATH table conflicts with death data present in the NAACCR data the ETL refrains from updating the DEATH table.  
 * Updates the OBSERVATION_PERIOD.observation_period_start_date and OBSERVATION_PERIOD.observation_period_end_date for patients that have survival variables present in the NAACCR data that indicate longer survival.
 
-#### [NAACCR ETL Installation](#naaccr_etl_installation)
+### [NAACCR ETL Installation](#naaccr_etl_installation)
 1. Install the Oncology CDM Extension.  See [here](https://github.com/OHDSI/OncologyWG/wiki/Oncology-CDM-Extension-Installation)
 2. Install the common NAACCR data dictionary input format: NAACCR_DATA_POINTS.  
 See NAACCR_DATA_POINTS DDL [here](https://github.com/OHDSI/OncologyWG/blob/master/etl/naaccr_etl_input_format_ddl.sql) 
