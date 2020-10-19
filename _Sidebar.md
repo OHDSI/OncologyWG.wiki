@@ -1,4 +1,4 @@
-### [OHDSI 2020 - Oncology Tutorial]
+### [OHDSI 2020 - Oncology Tutorial](Home#Oncology-WG)
 
 ### [OHDSI Oncology Workgroup](Home#Oncology-WG)
 
