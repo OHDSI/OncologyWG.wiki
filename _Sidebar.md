@@ -1,6 +1,6 @@
 ### [OHDSI 2020 - Oncology Tutorial](Oncology-Tutorial)
 
-### [OHDSI 2020 - Bladder Cancer Study](bladder-Cancer)
+### [OHDSI 2020 - Bladder Cancer Study](Bladder-Cancer-Study)
 
 
 
