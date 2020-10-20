@@ -1,5 +1,7 @@
 ### [OHDSI 2020 - Oncology Tutorial](Home#Oncology-WG)
 
+[Tutorial Presentation Links](video_links)
+
 ### [OHDSI Oncology Workgroup](Home#Oncology-WG)
 
 [Subgroups & Meeting Schedule](Home#subgroups--meeting-schedule)
