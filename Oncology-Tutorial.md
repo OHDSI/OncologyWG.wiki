@@ -38,11 +38,13 @@ Here are the links to the exercises:
 
 [OHDSI 2020 Oncology Tutorial – Block 1 – Answers](https://drive.google.com/file/d/1SmeRBAtO0DEPNHGFWQbCrjO1KDkPSi5D/view?usp=sharing)
 
-[OHDSI 2020 Oncology Tutorial – Block 2 – JSON 1](https://drive.google.com/file/d/1SlNfgm_V9Lc_j9DFMl_KJl2ZMCZ1_l02/view?usp=sharing)
+[OHDSI 2020 Oncology Tutorial – Block 2 – ATLAS Questions](https://drive.google.com/file/d/14WtFLzFm7YgeKRVCyPvgtKF9ShnpD4ym/view?usp=sharing)
 
-[OHDSI 2020 Oncology Tutorial – Block 2 – JSON 2](https://drive.google.com/file/d/1zpKKLzwuRLrlZCsBL3CB9u4zKF7EB9ql/view?usp=sharing)
+[OHDSI 2020 Oncology Tutorial – Block 2 – ATLAS - JSON 1](https://drive.google.com/file/d/1SlNfgm_V9Lc_j9DFMl_KJl2ZMCZ1_l02/view?usp=sharing)
 
-[OHDSI 2020 Oncology Tutorial – Block 2 – JSON 3](https://drive.google.com/file/d/1xUwa0RBtU9zcZOW-oLg4uJ7jMSOiLBS1/view?usp=sharing)
+[OHDSI 2020 Oncology Tutorial – Block 2 – ATLAS - JSON 2](https://drive.google.com/file/d/1zpKKLzwuRLrlZCsBL3CB9u4zKF7EB9ql/view?usp=sharing)
+
+[OHDSI 2020 Oncology Tutorial – Block 2 – ATLAS - JSON 3](https://drive.google.com/file/d/1xUwa0RBtU9zcZOW-oLg4uJ7jMSOiLBS1/view?usp=sharing)
 
 [OHDSI 2020 Oncology Tutorial – Block 2 – SQL](https://drive.google.com/file/d/1yxNr__oJOzR9RVqZViskP2teZHsli5hz/view?usp=sharing)
 
