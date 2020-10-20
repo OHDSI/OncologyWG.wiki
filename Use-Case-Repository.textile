@@ -50,7 +50,7 @@
 "Code":https://github.com/OHDSI/OncologyWG/tree/master/OncoRegimenFinder/</td> 
 <td></td>  
 <td>Tufts/North Western/Columbia/MSK</td>
-   <td>"Complete":https://github.com/OHDSI/OncologyWG/wiki/Results</td>
+   <td>"Complete":https://github.com/OHDSI/OncologyWG/blob/master/documentation/bladder-cancer-charcterization-OHDSI-Symposium-UPDATED.pdf</td>
  </tr>
  <tr>
   <td></td>
