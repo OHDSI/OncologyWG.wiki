@@ -45,7 +45,7 @@
 
  <tr>
   <td></td>
-  <td>"Variations in outcomes of bladder cancer with and w/o liver metastases":https://github.com/OHDSI/OncologyWG/blob/master/documentation/Observational%20Study%20Protocol%20Bladder%20OHDSI%20V3.pdf</td> 
+  <td>"Variations in outcomes of bladder cancer with and w/o liver metastases":https://github.com/OHDSI/OncologyWG/blob/master/documentation/Bladder-Cancer-Chracterization-Protocol-Final-Version.docx</td> 
 <td></td>  
 <td>Tufts/North Western/Columbia/MSK</td>
   <td>Complete</td>
