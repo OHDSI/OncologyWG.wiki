@@ -6,6 +6,16 @@
   <td>Data Partner</td>
   <td>Status</td>
  </tr>
+
+ <tr>
+  <td></td>
+  <td>Variations in outcomes of bladder cancer with and w/o liver metastases/
+"Protocol":https://github.com/OHDSI/OncologyWG/blob/master/documentation/Bladder-Cancer-Chracterization-Protocol-Final-Version.pdf
+"Code":https://github.com/OHDSI/OncologyWG/tree/master/OncoRegimenFinder/</td> 
+<td></td>  
+<td>Tufts/North Western/Columbia/MSK</td>
+   <td>"Complete":https://github.com/OHDSI/OncologyWG/blob/master/documentation/bladder-cancer-charcterization-OHDSI-Symposium-UPDATED.pdf</td>
+ </tr>
  <tr>
   <td>Characterization</td>
   <td>Diagnosis broken into metastatic</td> 
@@ -43,15 +53,8 @@
   <td></td>
  </tr>
 
- <tr>
-  <td></td>
-  <td>Variations in outcomes of bladder cancer with and w/o liver metastases/
-"Protocol":https://github.com/OHDSI/OncologyWG/blob/master/documentation/Bladder-Cancer-Chracterization-Protocol-Final-Version.pdf
-"Code":https://github.com/OHDSI/OncologyWG/tree/master/OncoRegimenFinder/</td> 
-<td></td>  
-<td>Tufts/North Western/Columbia/MSK</td>
-   <td>"Complete":https://github.com/OHDSI/OncologyWG/blob/master/documentation/bladder-cancer-charcterization-OHDSI-Symposium-UPDATED.pdf</td>
- </tr>
+
+
  <tr>
   <td></td>
   <td>Ascertain uptake of newer tests (genetic,biomarkers)</td> 
