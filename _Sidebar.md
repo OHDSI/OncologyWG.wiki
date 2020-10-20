@@ -2,7 +2,11 @@
 
 [Tutorial Presentation Links](video_links)
 
-[Block 1 Exercise - Introduction to OMOP Oncology Model and Vocabulary](block1)
+[Block 1 Exercise](block1)
+
+[Block 2 Exercise](block2)
+
+[Block 3 Exercise](block3)
 
 ### [OHDSI Oncology Workgroup](Home#Oncology-WG)
 
