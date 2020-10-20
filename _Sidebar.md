@@ -2,6 +2,8 @@
 
 ### [OHDSI 2020 - Bladder Cancer Lightening Talk](https://github.com/OHDSI/OncologyWG/blob/master/documentation/lightning-talk-REAL-ONE.pdf)
 
+### [OHDSI 2020 - Bladder Cancer Poster]https://github.com/OHDSI/OncologyWG/blob/master/documentation/Symposium-Bladder-Cancer-Poster.pdf
+
 ### [OHDSI Oncology Workgroup](Home#Oncology-WG)
 
 [Subgroups & Meeting Schedule](Home#subgroups--meeting-schedule)
