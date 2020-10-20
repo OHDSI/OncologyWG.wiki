@@ -1,3 +1,3 @@
-[Exercise Questions](exercise-questions)
+[Exercise Questions and Instructions](exercise-questions)
 
 [Exercise Answers](exercise-answers)
