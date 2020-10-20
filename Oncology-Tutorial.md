@@ -32,5 +32,5 @@ Here are the links to the Presentation Videos:
 
 Here are the links to the exercises:
 
-[OHDSI 2020 Oncology Tutorial – Block 1 – Instructions](https://teams.microsoft.com/l/file/C2256425-21F6-45C2-AE7D-6292C635DEAF?tenantId=a30f0094-9120-4aab-ba4c-e5509023b2d5&fileType=pptx&objectUrl=https%3A%2F%2Fohdsiorg.sharepoint.com%2Fsites%2FOHDSI2020Tutorial-OncologyModule-FacultySupportChristianReich%2FShared%20Documents%2FFaculty%20Support%20(Christian%20Reich)%2FBlock%201%2FOHDSI%202020%20Oncology%20Tutorial%20-%20Block%201%20Exercise%20Instructions.pptx&baseUrl=https%3A%2F%2Fohdsiorg.sharepoint.com%2Fsites%2FOHDSI2020Tutorial-OncologyModule-FacultySupportChristianReich&serviceName=teams&threadId=19:b5d3522969534b7cba54e4e397acab2b@thread.tacv2&groupId=59d58999-87c3-4898-9385-addefb195788)
+[OHDSI 2020 Oncology Tutorial – Block 1 – Instructions](https://drive.google.com/file/d/1ee1kmY1r6v41EVu1CatL8mEcN2_1_Izo/view?usp=sharing)
 
