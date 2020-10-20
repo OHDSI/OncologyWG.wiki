@@ -32,5 +32,10 @@ Here are the links to the Presentation Videos:
 
 Here are the links to the exercises:
 
-[OHDSI 2020 Oncology Tutorial – Block 1 – Instructions](https://drive.google.com/file/d/1ee1kmY1r6v41EVu1CatL8mEcN2_1_Izo/view?usp=sharing)
+[OHDSI 2020 Oncology Tutorial – Block 1 – Instructions](https://drive.google.com/file/d/1PFOGO1G4LVs0rfnd268wysVyofN22572/view?usp=sharing)
+
+[OHDSI 2020 Oncology Tutorial – Block 1 – Question](https://drive.google.com/file/d/1SmeRBAtO0DEPNHGFWQbCrjO1KDkPSi5D/view?usp=sharing)
+
+[OHDSI 2020 Oncology Tutorial – Block 1 – Answers](https://drive.google.com/file/d/1SmeRBAtO0DEPNHGFWQbCrjO1KDkPSi5D/view?usp=sharing)
+
 
