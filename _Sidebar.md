@@ -1,13 +1,5 @@
 ### [OHDSI 2020 - Oncology Tutorial](Oncology-Tutorial)
 
-[Tutorial Presentation Links](video_links)
-
-[Block 1 Exercise](block1)
-
-[Block 2 Exercise](block2)
-
-[Block 3 Exercise](block3)
-
 ### [OHDSI Oncology Workgroup](Home#Oncology-WG)
 
 [Subgroups & Meeting Schedule](Home#subgroups--meeting-schedule)
