@@ -1,7 +1,7 @@
 <table>
  <tr>
   <td>Category</td>
-  <td>Use Cases</td> 
+  <td>Use Cases/Protocol</td> 
   <td>Outcomes</td> 
   <td>Data Partner</td>
   <td>Status</td>
