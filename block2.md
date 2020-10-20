@@ -1,3 +1,5 @@
 [Exercise Questions and Instructions](exercise-questions)
 
-[Exercise Answers](exercise-answers)
+[Exercise Answers (SQL)](exercise-answers-sql)
+
+[Exercise Answers (ATLAS)](exercise-answers-sql)
