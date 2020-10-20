@@ -1,10 +1,8 @@
 ### [OHDSI 2020 - Oncology Tutorial](Oncology-Tutorial)
 
-### [OHDSI 2020 - Bladder Cancer Study]()
+### [OHDSI 2020 - Bladder Cancer Study](bladder-Cancer)
 
-[Lightening Talk](https://github.com/OHDSI/OncologyWG/blob/master/documentation/lightning-talk-REAL-ONE.pdf)
 
-[Bladder Cancer Poster](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Symposium-Bladder-Cancer-Poster.pdf)
 
 ### [OHDSI Oncology Workgroup](Home#Oncology-WG)
 
