@@ -21,7 +21,7 @@
   <td>Diagnosis broken into metastatic</td> 
   <td>Survival from diagnosis</td>
   <td>Tufts/North Western</td>
-  <td>"Complete":https://github.com/OHDSI/OncologyWG/wiki/Results</td>
+  <td>"Ongoing":https://github.com/OHDSI/OncologyWG/wiki/Results</td>
  </tr>
  <tr>
   <td></td>
