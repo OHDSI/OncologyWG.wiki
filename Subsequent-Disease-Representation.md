@@ -47,10 +47,41 @@ There are 3 types of Disease Episodes
   <td>Disease Extent</td> 
   <td>Start with evidence. In this case evidence is either diagnostic modifier. They always end with next start of next Extent Episode.</td>
  </tr>
+<tr>
   <td>Metastatic Disease</td>
   <td>32944</td> 
   <td>Disease Extent</td> 
   <td>Start with evidence. In this case evidence is either diagnostic modifier. They always end with next start of next Extent Episode.</td>
+ </tr>
+<tr>
+  <td>Remission</td>
+  <td>32945</td> 
+  <td>Disease Dynamic</td> 
+  <td>Start with evidence. In this case evidence is either diagnostic modifier or surgery. They always end with next treatment episode or new evidence.</td>
+ </tr>
+<tr>
+  <td>Partial Remission</td>
+  <td>32949</td> 
+  <td>Disease Dynamic</td> 
+  <td>Start with evidence. In this case evidence is either diagnostic modifier or surgery. They always end with next treatment episode or new evidence.</td>
+ </tr>
+<tr>
+  <td>Complete Remission</td>
+  <td>32945</td> 
+  <td>Disease Dynamic</td> 
+  <td>Start with evidence. In this case evidence is either diagnostic modifier or surgery. They always end with next treatment episode or new evidence.</td>
+ </tr>
+<tr>
+  <td>Stable Disease</td>
+  <td>32948</td> 
+  <td>Disease Dynamic</td> 
+  <td>Start with evidence. In this case evidence is either diagnostic modifier or surgery. They always end with next treatment episode or new evidence.</td>
+ </tr>
+<tr>
+  <td>Progression</td>
+  <td>32949</td> 
+  <td>Disease Dynamic</td> 
+  <td>Start with evidence. In this case evidence is either diagnostic modifier or surgery. They always end with next treatment episode or new evidence.</td>
  </tr>
 <table>
 
