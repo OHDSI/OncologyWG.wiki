@@ -41,6 +41,17 @@ There are 3 types of Disease Episodes
   <td>Disease Extent</td> 
   <td>Start with evidence. In this case evidence is either diagnostic modifier. They always end with next start of next Extent Episode.</td>
  </tr>
+ <tr>
+  <td>Invasive Disease</td>
+  <td>32943</td> 
+  <td>Disease Extent</td> 
+  <td>Start with evidence. In this case evidence is either diagnostic modifier. They always end with next start of next Extent Episode.</td>
+ </tr>
+  <td>Metastatic Disease</td>
+  <td>32944</td> 
+  <td>Disease Extent</td> 
+  <td>Start with evidence. In this case evidence is either diagnostic modifier. They always end with next start of next Extent Episode.</td>
+ </tr>
 <table>
 
 
