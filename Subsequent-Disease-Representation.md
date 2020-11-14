@@ -1,6 +1,6 @@
-Cancer Diagnosis Model -> is a combination of Base Diagnosis and Diagnostic Modifiers
+**Cancer Diagnosis Model** is a combination of Base Diagnosis and Diagnostic Modifiers
 
-Base Diagnosis -> is stored in condition_occurrence table as any other condition in OMOP and are a combination of Histology + Anatomic Site. The concepts in this table come from the ‘Condition’ Domain. The Vocabulary used is a combination of SNOMED and OMOP generated concepts. SNOMED was not granular enough, so we augmented with ICDO3 which is the golden standard for representing cancer diagnosis. 
+**Base Diagnosis** is stored in condition_occurrence table as any other condition in OMOP and are a combination of Histology + Anatomic Site. The concepts in this table come from the ‘Condition’ Domain. The Vocabulary used is a combination of SNOMED and OMOP generated concepts. SNOMED was not granular enough, so we augmented with ICDO3 which is the golden standard for representing cancer diagnosis. 
 
 Diagnostic Modifiers -> are stored in the Measurement table from a vocabulary called ‘Cancer Modifier’. As any other Measurement record, they may be represented by one concept or a pair of concepts. There are different kinds including Topography, Staging, Grading etc.
 There is a way to establish a 1-many relationship between Base Diagnosis and Diagnostic Modifiers using Measurement table.
