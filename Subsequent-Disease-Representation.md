@@ -24,7 +24,7 @@ There are 3 types of Disease Episodes
 
 <table>
  <tr>
-  <td>Class</td>
+  <td>Name</td>
   <td>episode_concept_id</td> 
   <td>Description</td> 
   <td>Rule</td>
@@ -34,6 +34,12 @@ There are 3 types of Disease Episodes
   <td>32533</td> 
   <td>Overarching disease episode</td> 
   <td>Starts from the initial diagnosis and ends at the time of death or the time of most recent follow-up. We always need to have the parent episode.</td>
+ </tr>
+ <tr>
+  <td>Confined Disease</td>
+  <td>32942</td> 
+  <td>Disease Extent</td> 
+  <td>Start with evidence. In this case evidence is either diagnostic modifier. They always end with next start of next Extent Episode.</td>
  </tr>
 <table>
 
