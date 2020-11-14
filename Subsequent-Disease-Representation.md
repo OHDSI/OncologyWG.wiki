@@ -22,6 +22,21 @@ To nest Disease Episodes, we will be using the episode_parent_id field. The pare
 Types of Disease Episodes -> In OMOP CDM they are parent episodes and children episodes. We may or may not have childern Episodes but we always have a parent Episode.
 There are 3 types of Disease Episodes 
 
+<table>
+ <tr>
+  <td>Class</td>
+  <td>episode_concept_id</td> 
+  <td>Description</td> 
+  <td>Rule</td>
+ </tr>
+ <tr>
+  <td>Episode of care</td>
+  <td>32533</td> 
+  <td>Overarching disease episode</td> 
+  <td>Starts from the initial diagnosis and ends at the time of death or the time of most recent follow-up. We always need to have the parent episode.</td>
+ </tr>
+<table>
+
 
 Episodes are composed of two concepts (1) episode concept -> Defines the kind of epi Disease progression or treatment regimen (2) episode object -> describing nature of the episode these are concepts from Condition, Procedure and Drug domain. 
 Here are some examples:
