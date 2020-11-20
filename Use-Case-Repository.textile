@@ -1,1 +1,1 @@
-"Use Case Repo":https://github.com/OHDSI/OncologyWG/blob/master/Use_Case_Repo.xlsx
+"Use Case Repo":https://github.com/OHDSI/OncologyWG/blob/master/documentation/use%20cases%20Repo.xlsx
