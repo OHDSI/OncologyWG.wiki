@@ -1,1 +1,1 @@
-"Use Case Repo":sdsdsd
+"Use Case Repo":https://github.com/OHDSI/OncologyWG/blob/master/documentation/GenomicVocabulariesMVP1.pptx
