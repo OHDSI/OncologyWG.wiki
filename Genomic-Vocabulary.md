@@ -1,3 +1,5 @@
+[Harmonization of Variant Databases - Genomic Vocabulary version 1](https://github.com/OHDSI/OncologyWG/blob/master/documentation/GenomicVocabularies.pdf)
+
 [Proposal for Genomic Vocabulary v3 - metaKB](https://github.com/OHDSI/OncologyWG/blob/master/documentation/GenomicVocabulariesMVP1.pptx)
 
 [Proposal for Genomic Vocabulary v2](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Proposal%20for%20Genomic%20vocabularies-1.pptx)
