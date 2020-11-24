@@ -1,0 +1,1 @@
+[Genomic Variant Harmonization 2020symposium](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Christian_Reich_Genomic_Variant_Harmonization_2020symposium.pdf)
