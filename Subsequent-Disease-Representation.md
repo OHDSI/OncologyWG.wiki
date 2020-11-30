@@ -94,6 +94,8 @@ There are 3 types of Disease Episodes as follows:
   
 For a Disease Episode, to describe the remission of Bladder Cancer, the episode_concept_id field will contain the Concept ID for ‘Remission’. The episode_object_concept_id contains the Concept ID for Bladder Cancer. Together they form a sentence of the type ‘Remission of Bladder Cancer’.
 
+![Remission Episode Representation in OMOP CDM](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Treatment%20Episode.png)
+
 For a treatment plan of a 12 month course of intervescial installation of epirubicin, the episode_concept_id will contain the Concept_ID for ‘Treatment Regimen’ and the episode_object_concept_id describes the value of the Treatment Regime which in this case will be the Concept ID of Epirubicin Monotheraphy. Together they mean ‘Treatment Regimen of Epirubicin Monotheraphy’.
 
 To nest Treatment Episodes, we will be using the episode_parent_id field. In this case of the Treatment Episodes we’re representing Treatment Regimens and Treatment Cycles. The episode_parent_id field of the Treatment Cycle records will have the same value as the episode_id field of the Treatment Regimen record. So in this case the episode records that represent the Treatment Cycle will be considered childern of the episode record that represents the Treatment Regimen record. The episode_concept_id of the Treatment Cycle records will be the Concept_ID of ‘Treatemtn Cycle’ which is 32532. While the episode_object_concept_id of the Treatment Cycle records will be the same as the episode_object_concept_id of the Treatment Regime record which in this case is ‘Epirubicin Monotheraphy’.
