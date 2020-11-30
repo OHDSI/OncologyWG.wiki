@@ -102,6 +102,8 @@ For a treatment plan of a 12 month course of intervescial installation of epirub
 
 To nest Treatment Episodes, we will be using the episode_parent_id field. In this case of the Treatment Episodes we’re representing Treatment Regimens and Treatment Cycles. The episode_parent_id field of the Treatment Cycle records will have the same value as the episode_id field of the Treatment Regimen record. So in this case the episode records that represent the Treatment Cycle will be considered childern of the episode record that represents the Treatment Regimen record. The episode_concept_id of the Treatment Cycle records will be the Concept_ID of ‘Treatemtn Cycle’ which is 32532. While the episode_object_concept_id of the Treatment Cycle records will be the same as the episode_object_concept_id of the Treatment Regime record which in this case is ‘Epirubicin Monotheraphy’.
 
+![Treatment Episode Nesting in OMOP CDM](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Treatment%20Episode%20Nesting.png)
+
 To nest Disease Episodes, we will be using the episode_parent_id field. The parent episode is the overarching disease episode is a parent of the 3 extent of disease episodes -> confined disease, invasive disease and metastatic disease. The episode_parent_id of the disease extent episodes will be the same as the episode_concept_id of the overarching disease episode record.
 
 Episodes are composed of two concepts (1) episode concept -> Defines the kind of epi Disease progression or treatment regimen (2) episode object -> describing nature of the episode these are concepts from Condition, Procedure and Drug domain. 
