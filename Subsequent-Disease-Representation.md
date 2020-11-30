@@ -11,6 +11,8 @@ There is a way to establish a 1-many relationship between Base Diagnosis and Dia
 
 ![Diagnostic Modifiers in OMOP CDM](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Diagnostic%20Modifiers%20in%20OMOP.png)
 
+![Diagnostic Modifiers in OMOP CDM](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Connection%20Base%20Diagnosis%20and%20Diagnostic%20Modifiers.png)
+
 **Cancer Treatments** are of 2 types (1) Composite (high level) representing treatment abstractions such as Regimens, Cycles, Treatment Courses or (2) Individual Treatments such as Medication or Procedures. High level cancer treatments are covered in Episodes while the low level treatments are recorded in drug_exposure or procedure_occurrence tables with domains being ‘Drug’ and ‘Procedure’ respectively.
 
 **Cancer Episode Model** Episodes are continuous periods of diseases and treatments that have a distinct clinical meaning and are composed of multiple events. For example, ‘Progressive Disease’ Episode is a continuous period of disease when cancer was growing. ‘Treatment Regimen’ is a continuous period in which the treatment was administered. We need these to address use cases such as Overall and Progression Free Survival, Time to Progression and Response to Treatment. We get them directly from sources like the Tumor Registry or Clinical Data. Most of the times they are algorithmically derived from EHR (Electronic Health Records).
