@@ -92,6 +92,8 @@ There are 3 types of Disease Episodes as follows:
 
 ![Overarching Disease Episode Representation in OMOP CDM](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Overarching%20Disease%20Episode.png)
 
+![Extent Disease Episode Representation in OMOP CDM](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Extent%20Disease%20Episode.png)
+
 **EPISODE Table**
   
 For a Disease Episode, to describe the remission of Bladder Cancer, the episode_concept_id field will contain the Concept ID for ‘Remission’. The episode_object_concept_id contains the Concept ID for Bladder Cancer. Together they form a sentence of the type ‘Remission of Bladder Cancer’.
