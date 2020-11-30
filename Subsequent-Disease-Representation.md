@@ -19,6 +19,8 @@ There is a way to establish a 1-many relationship between Base Diagnosis and Dia
 
 **Cancer Episode Model** Episodes are continuous periods of diseases and treatments that have a distinct clinical meaning and are composed of multiple events. For example, ‘Progressive Disease’ Episode is a continuous period of disease when cancer was growing. ‘Treatment Regimen’ is a continuous period in which the treatment was administered. We need these to address use cases such as Overall and Progression Free Survival, Time to Progression and Response to Treatment. We get them directly from sources like the Tumor Registry or Clinical Data. Most of the times they are algorithmically derived from EHR (Electronic Health Records).
 
+![Episode Table in OMOP CDM](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Episode%20Table.png)
+
 **Types of Disease Episodes**
 
 In OMOP CDM they are parent episodes and children episodes. We may or may not have children Episodes but we always have a parent Episode.
