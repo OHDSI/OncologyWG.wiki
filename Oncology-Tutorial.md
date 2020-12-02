@@ -32,6 +32,7 @@ Here are the links to the Presentation Videos:
 
 
 Here are the links to the Slide Deck:
+
 [OHDSI 2020 Oncology Block 1 – Christian R](https://github.com/OHDSI/OncologyWG/blob/master/documentation/OHDSI%202020%20Symposium%20Oncology%20Tutorial%20-%20Block%201%20Christian%20R.pptx)
 
 [OHDSI 2020 Oncology Block 1 – Rimma B](https://github.com/OHDSI/OncologyWG/blob/master/documentation/OHDSI%202020%20Symposium%20Oncology%20Tutorial%20Block%201%20Rimma%20B.pptx)
