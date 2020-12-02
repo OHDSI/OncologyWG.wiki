@@ -17,14 +17,26 @@ There is a way to establish a 1-many relationship between Base Diagnosis and Dia
 
 ![Treatments in OMOP CDM](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Treatments%20in%20OMOP.png)
 
-**Cancer Episode Model** Episodes are continuous periods of diseases and treatments that have a distinct clinical meaning and are composed of multiple events. For example, ‘Progressive Disease’ Episode is a continuous period of disease when cancer was growing. ‘Treatment Regimen’ is a continuous period in which the treatment was administered. We need these to address use cases such as Overall and Progression Free Survival, Time to Progression and Response to Treatment. We get them directly from sources like the Tumor Registry or Clinical Data. Most of the times they are algorithmically derived from EHR (Electronic Health Records).
+**Cancer Episode Model** Episodes are continuous periods of diseases and treatments that have a distinct clinical meaning and are composed of multiple events. For example, ‘Progressive Disease’ Episode is a continuous period of disease when cancer was growing. ‘Treatment Regimen’ is a continuous period in which a treatment regimen was administered. We need these to address use cases such as Overall and Progression Free Survival, Time to Progression and Response to Treatment. We get them directly from sources like the Tumor Registry or Clinical Data. Most of the times they are algorithmically derived from EHR (Electronic Health Records).
 
 ![Episode Table in OMOP CDM](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Episode%20Table.png)
 
 **Types of Disease Episodes**
 
 In OMOP CDM they are parent episodes and children episodes. We may or may not have children Episodes but we always have a parent Episode.
-There are 3 types of Disease Episodes as follows:
+There are three types of Disease Episodes:
+1) Overarching Disease Episode: covers the entire disease duration and is the parent Episode for the other two Episodes
+2) Disease Extent: describes how far the cancer has spread. Episode starts at day of Diagnostic Modifier indicating a new Disease Extent and ends at start of a Treatment Episode or at day of a Diagnostic Modifier indicating different extent. Disease Extent includes:
+ * Confined Disease: Lack of evidence for "Metastatic Disease" and "Invasive Disease" Extents defines the Episode. 
+ * Invasive Disease: starts with the first positive Diagnostic Modifier of Concept Class "Invasion/Extension" beyond organ or regional lymph nodes and ends at day of the first positive modifier of Concept Class "Metastasis". 
+ * Metastatic Disease: starts with the first positive modifier of Concept Class "Metastasis" and ends at the time of death or the last observation. 
+
+
+3) Disease Dynamic: describes the status of cancer. Episode starts at day of Diagnostic Modifier indicating a new dynamic or Surgery and ends  at day of a Diagnostic Modifier indicating different dynamic, or day of treatment. Surgery starts a new "Remission" Episode unless surgery report indicates otherwise. 
+ * Stable Disease
+ * Remission
+ * Partial Remission
+ * Progression
 
 <table>
  <tr>
@@ -61,7 +73,7 @@ There are 3 types of Disease Episodes as follows:
   <td>Remission</td>
   <td>32945</td> 
   <td>Disease Dynamic</td> 
-  <td>Start with evidence. In this case evidence is either diagnostic modifier or surgery. They always end with next treatment episode or new evidence.</td>
+  <td>Start with either diagnostic modifier or surgery. They always end with next treatment episode or new evidence.</td>
  </tr>
 <tr>
   <td>Partial Remission</td>
