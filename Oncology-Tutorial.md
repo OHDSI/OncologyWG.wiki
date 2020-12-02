@@ -30,6 +30,16 @@ Here are the links to the Presentation Videos:
 
 [OHDSI 2020 Oncology Tutorial – Block 3b –Michael G – Registry Conversion](https://youtu.be/6KXrxHDw4Sc)
 
+
+Here are the links to the Slide Deck:
+[OHDSI 2020 Oncology Block 1 – Christian R](https://github.com/OHDSI/OncologyWG/blob/master/documentation/OHDSI%202020%20Symposium%20Oncology%20Tutorial%20-%20Block%201%20Christian%20R.pptx)
+[OHDSI 2020 Oncology Block 1 – Rimma B](https://github.com/OHDSI/OncologyWG/blob/master/documentation/OHDSI%202020%20Symposium%20Oncology%20Tutorial%20Block%201%20Rimma%20B.pptx)
+[OHDSI 2020 Oncology Block 2 – Asieh G](https://github.com/OHDSI/OncologyWG/blob/master/documentation/OHDSI%202020%20Symposium%20Oncology%20Tutorial%20Block%202%20Asieh%20G.pptx)
+[OHDSI 2020 Oncology Block 2 – Robert M](https://github.com/OHDSI/OncologyWG/blob/master/documentation/OHDSI%202020%20Symposium%20Oncology%20Tutorial%20Block%202%20Robert%20M.pptx)
+[OHDSI 2020 Oncology Block 3 – Michael G](https://github.com/OHDSI/OncologyWG/blob/master/documentation/OHDSI%202020%20Symposium%20Oncology%20Tutorial%20-%20Block%203%20Michael%20G.pptx)
+[OHDSI 2020 Oncology Block 3 – Christian R & Anastasios S](https://github.com/OHDSI/OncologyWG/blob/master/documentation/OHDSI%202020%20Symposium%20Oncology%20Tutorial%20Block%203a%20Christian%20R%20%26%20Anastasios%20S.pptx)
+
+
 Here are the links to the exercises:
 
 [OHDSI 2020 Oncology Tutorial – Block 1 – Instructions](https://drive.google.com/file/d/1PFOGO1G4LVs0rfnd268wysVyofN22572/view?usp=sharing)
