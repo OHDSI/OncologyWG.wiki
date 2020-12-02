@@ -31,7 +31,7 @@ Here are the links to the Presentation Videos:
 [OHDSI 2020 Oncology Tutorial – Block 3b –Michael G – Registry Conversion](https://youtu.be/6KXrxHDw4Sc)
 
 
-Here are the links to the Slide Deck:
+Here are the links to the Presentation Slide Decks:
 
 [OHDSI 2020 Oncology Block 1 – Christian R](https://github.com/OHDSI/OncologyWG/blob/master/documentation/OHDSI%202020%20Symposium%20Oncology%20Tutorial%20-%20Block%201%20Christian%20R.pptx)
 
