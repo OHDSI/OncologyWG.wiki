@@ -40,22 +40,22 @@ There are 3 types of Disease Episodes as follows:
   <td>Starts from the initial diagnosis and ends at the time of death or the time of most recent follow-up. We always need to have the parent episode.</td>
  </tr>
  <tr>
-  <td>Confined Disease</td>
-  <td>32942</td> 
+  <td>Metastatic Disease</td>
+  <td>32944</td> 
   <td>Disease Extent</td> 
-  <td>Start with evidence. In this case evidence is either diagnostic modifier. They always end with next start of next Extent Episode.</td>
+  <td>Start with the first positive modifier of Concept Class "Metastasis".</td>
  </tr>
  <tr>
   <td>Invasive Disease</td>
   <td>32943</td> 
   <td>Disease Extent</td> 
-  <td>Start with evidence. In this case evidence is either diagnostic modifier. They always end with next start of next Extent Episode.</td>
+  <td>Start with the first positive Diagnostic Modifier of Concept Class "Invasion/Extension" beyond organ or regional lymph nodes.</td>
  </tr>
 <tr>
-  <td>Metastatic Disease</td>
-  <td>32944</td> 
+  <td>Confined Disease</td>
+  <td>32942</td> 
   <td>Disease Extent</td> 
-  <td>Start with evidence. In this case evidence is either diagnostic modifier. They always end with next start of next Extent Episode.</td>
+  <td>Disease Extent is Confined when there is no for Metastasis or Invasive Disease.</td>
  </tr>
 <tr>
   <td>Remission</td>
