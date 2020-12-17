@@ -1,8 +1,9 @@
 **Cancer Diagnosis Model** is a combination of Base Diagnosis and Diagnostic Modifiers
 
-**Base Diagnosis** is stored in condition_occurrence table as any other condition in OMOP and are a combination of Histology + Anatomic Site. The concepts in this table come from the ‘Condition’ Domain. The Vocabulary used is a combination of SNOMED and OMOP generated concepts. SNOMED was not granular enough, so we augmented with ICDO3 which is the golden standard for representing cancer diagnosis. 
+**Base Diagnosis** is stored in condition_occurrence table as any other condition in OMOP and are a combination of Histology + Anatomic Site. The concepts in this table come from the ‘Condition’ Domain. The Vocabulary used is a combination of SNOMED and OMOP generated concepts. SNOMED was not granular enough, so we augmented with ICDO3 which is the gold standard for representing cancer diagnosis. 
 
-**Diagnostic Modifiers** are stored in the Measurement table from a vocabulary called ‘Cancer Modifier’. As any other Measurement record, they may be represented by one concept or a pair of concepts. There are different kinds including Topography, Staging, Grading etc.
+**Diagnostic Modifiers** are stored in the Measurement table from under ‘Cancer Modifier’ Vocabulary. As any other Measurement record, Cancer Modifiers may be represented by one concept or a pair of concepts. There are different Cancer Modifier types/classes. These include Topography, Histopattern, Staging/Grading, Nodes, Metastasis, Margin, Extension/Invasion and dimension.
+
 There is a way to establish a 1-many relationship between Base Diagnosis and Diagnostic Modifiers using Measurement table.
 
 ![Cancer Diagnosis Model](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Oncology%20Base%20Diagnosis.png)
@@ -13,30 +14,30 @@ There is a way to establish a 1-many relationship between Base Diagnosis and Dia
 
 ![Connection Between Base Diagnosis and Diagnostic Modifiers in OMOP CDM](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Connection%20Base%20Diagnosis%20and%20Diagnostic%20Modifiers.png)
 
-**Cancer Treatments** are of 2 types (1) Composite (high level) representing treatment abstractions such as Regimens, Cycles, Treatment Courses or (2) Individual Treatments such as Medication or Procedures. High level cancer treatments are covered in Episodes while the low level treatments are recorded in drug_exposure or procedure_occurrence tables with domains being ‘Drug’ and ‘Procedure’ respectively.
+**Cancer Treatments** are represented in two levels: (1) Composite (high level) Treatment: representing treatment abstractions such as Regimens, Cycles, Treatment Courses or (2) Individual Treatments: such as Medication or Procedures. High level cancer treatments are covered in Episodes while the low level treatments are recorded in drug_exposure or procedure_occurrence tables with domains being ‘Drug’ and ‘Procedure’, respectively.
 
 ![Treatments in OMOP CDM](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Treatments%20in%20OMOP.png)
 
-**Cancer Episode Model** Episodes are continuous periods of diseases and treatments that have a distinct clinical meaning and are composed of multiple events. For example, ‘Progressive Disease’ Episode is a continuous period of disease when cancer was growing. ‘Treatment Regimen’ is a continuous period in which a treatment regimen was administered. We need these to address use cases such as Overall and Progression Free Survival, Time to Progression and Response to Treatment. We get them directly from sources like the Tumor Registry or Clinical Data. Most of the times they are algorithmically derived from EHR (Electronic Health Records).
+**Cancer Episode Model** Episodes are continuous periods of disease and treatments that have a distinct clinical meaning and are composed of multiple events. For example, ‘Progressive Disease’ Episode is a continuous period of disease when cancer was growing. ‘Treatment Regimen’ is a continuous period in which a treatment regimen was administered. Episodes are integral for conducting cancer research and addressing key questions such as Overall and Progression Free Survival, Time to Progression and Response to Treatment. Episodes can be derived directly from the source data like the Tumor Registry or algorithmically from electronic health records. 
 
 ![Episode Table in OMOP CDM](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Episode%20Table.png)
 
 **Types of Disease Episodes**
+Three types of Episodes are introduced to the OMOP CDM: 
+1) Overarching Disease Episode: covers the entire disease duration. Overarching Disease Episode is the Parent Episode for the other Disease Episodes, Disease Extent and Disease Dynamic, and is always present.
 
-In OMOP CDM they are parent episodes and children episodes. We may or may not have children Episodes but we always have a parent Episode.
-There are three types of Disease Episodes:
-1) Overarching Disease Episode: covers the entire disease duration and is the parent Episode for the other two Episodes
 2) Disease Extent: describes how far the cancer has spread. Episode starts at day of Diagnostic Modifier indicating a new Disease Extent and ends at start of a Treatment Episode or at day of a Diagnostic Modifier indicating different extent. Disease Extent includes:
- * Confined Disease: Lack of evidence for "Metastatic Disease" and "Invasive Disease" Extents defines the Episode. 
- * Invasive Disease: starts with the first positive Diagnostic Modifier of Concept Class "Invasion/Extension" beyond organ or regional lymph nodes and ends at day of the first positive modifier of Concept Class "Metastasis". 
- * Metastatic Disease: starts with the first positive modifier of Concept Class "Metastasis" and ends at the time of death or the last observation. 
+    * Confined Disease: Lack of evidence for "Metastatic Disease" and "Invasive Disease" Extents defines the Episode. 
+    * Invasive Disease: starts with the first positive Diagnostic Modifier of Concept Class "Invasion/Extension" beyond organ or regional lymph nodes and ends at day of the first positive modifier of Concept Class "Metastasis". 
+    * Metastatic Disease: starts with the first positive modifier of Concept Class "Metastasis" and ends at the time of death or the last observation. 
 
 
 3) Disease Dynamic: describes the status of cancer. Episode starts at day of Diagnostic Modifier indicating a new dynamic or Surgery and ends  at day of a Diagnostic Modifier indicating different dynamic, or day of treatment. Surgery starts a new "Remission" Episode unless surgery report indicates otherwise. 
- * Stable Disease
- * Remission
- * Partial Remission
- * Progression
+    * Stable Disease
+    * Remission
+    * Partial Remission
+    * Progression
+
 
 <table>
  <tr>
