@@ -32,10 +32,12 @@ Three types of Episodes are introduced to the OMOP CDM:
     * Metastatic Disease: starts with the first positive modifier of Concept Class "Metastasis" and ends at the time of death or the last observation. 
 
 
+
 3) Disease Dynamic: describes the status of cancer. Episode starts at day of Diagnostic Modifier indicating a new dynamic or Surgery and ends  at day of a Diagnostic Modifier indicating different dynamic, or day of treatment. Surgery starts a new "Remission" Episode unless surgery report indicates otherwise. 
     * Stable Disease
-    * Remission
-    * Partial Remission
+    * Remission - It is assumed that Surgery triggers a period of Remission. If its unknown whether there is a decrease in or disappearance of signs and symptoms of cancer, the state 'Remission' can be used instead of 'Complete Remission' and 'Partial Remission'.
+    * Partial Remission -  In 'Partial Remission', some, but not all, signs and symptoms of cancer have disappeared.
+    * Complete Remission - In 'Complete Remission', all signs and symptoms of cancer have disappeared, although cancer still may be in the body.
     * Progression
 
 
@@ -56,19 +58,19 @@ Three types of Episodes are introduced to the OMOP CDM:
   <td>Metastatic Disease</td>
   <td>32944</td> 
   <td>Disease Extent</td> 
-  <td>Start with the first positive modifier of Concept Class "Metastasis".</td>
+  <td>Start with the first positive modifier of Concept Class "Metastasis" meaning if M>0 irrespective of T and N metastasis</td>
  </tr>
  <tr>
   <td>Invasive Disease</td>
   <td>32943</td> 
   <td>Disease Extent</td> 
-  <td>Start with the first positive Diagnostic Modifier of Concept Class "Invasion/Extension" beyond organ or regional lymph nodes.</td>
+  <td>Start with the first positive Diagnostic Modifier of Concept Class "Invasion/Extension" beyond organ or regional lymph nodes. Meaning if (T>a OR N>0) AND M=0</td>
  </tr>
 <tr>
   <td>Confined Disease</td>
   <td>32942</td> 
   <td>Disease Extent</td> 
-  <td>Disease Extent is Confined when there is no for Metastasis or Invasive Disease.</td>
+  <td>Disease Extent is Confined when there is no for Metastasis or Invasive Disease. Meaning if T<a AND N=0 and M=0</td>
  </tr>
 <tr>
   <td>Remission</td>
