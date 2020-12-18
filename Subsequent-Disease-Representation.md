@@ -70,7 +70,7 @@ Three types of Episodes are introduced to the OMOP CDM:
   <td>Confined Disease</td>
   <td>32942</td> 
   <td>Disease Extent</td> 
-  <td>Disease Extent is Confined when there is no for Metastasis or Invasive Disease. Meaning if (T<a) AND N=0 and M=0</td>
+  <td>Disease Extent is Confined when there is no for Metastasis or Invasive Disease. Meaning if (T<a) AND N=0 AND M=0</td>
  </tr>
 <tr>
   <td>Remission</td>
