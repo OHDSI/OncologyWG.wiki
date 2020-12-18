@@ -58,7 +58,7 @@ Three types of Episodes are introduced to the OMOP CDM:
   <td>Metastatic Disease</td>
   <td>32944</td> 
   <td>Disease Extent</td> 
-  <td>Start with the first positive modifier of Concept Class "Metastasis" meaning if M>0 irrespective of T and N metastasis</td>
+  <td>Start with the first positive modifier of Concept Class "Metastasis". Meaning if M>0 irrespective of T and N metastasis</td>
  </tr>
  <tr>
   <td>Invasive Disease</td>
@@ -70,7 +70,7 @@ Three types of Episodes are introduced to the OMOP CDM:
   <td>Confined Disease</td>
   <td>32942</td> 
   <td>Disease Extent</td> 
-  <td>Disease Extent is Confined when there is no for Metastasis or Invasive Disease. Meaning if T<a AND N=0 and M=0</td>
+  <td>Disease Extent is Confined when there is no for Metastasis or Invasive Disease. Meaning if (T<a) AND N=0 and M=0</td>
  </tr>
 <tr>
   <td>Remission</td>
