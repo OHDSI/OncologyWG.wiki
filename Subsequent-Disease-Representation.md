@@ -27,9 +27,9 @@ Three types of Episodes are introduced to the OMOP CDM:
 1) Overarching Disease Episode: covers the entire disease duration. Overarching Disease Episode is the Parent Episode for the other Disease Episodes, Disease Extent and Disease Dynamic, and is always present.
 
 2) Disease Extent: describes how far the cancer has spread. Episode starts at day of Diagnostic Modifier indicating a new Disease Extent and ends at start of a Treatment Episode or at day of a Diagnostic Modifier indicating different extent. Disease Extent includes:
-    * Confined Disease: Lack of evidence for "Metastatic Disease" and "Invasive Disease" Extents defines the Episode. 
-    * Invasive Disease: starts with the first positive Diagnostic Modifier of Concept Class "Invasion/Extension" beyond organ or regional lymph nodes and ends at day of the first positive modifier of Concept Class "Metastasis". 
-    * Metastatic Disease: starts with the first positive modifier of Concept Class "Metastasis" and ends at the time of death or the last observation. 
+    * Confined Disease: Organ or site-confined disease (pT1-pT4) without lymph node (regional) metastasis. 
+    * Regional (Invasive) Disease: Local/regional-confined disease with lymph node (regional) metastasis (any pT and N1 or above). Starts with the first positive Diagnostic Modifier of Concept Class "Invasion/Extension" beyond organ or regional lymph nodes and ends at day of the first positive modifier of Concept Class "Metastasis". 
+    * Distant (Metastatic) Disease: Evidence of metastasis. Starts with the first positive modifier of Concept Class "Metastasis" and ends at the time of death or the last observation. 
 
 
 
