@@ -40,6 +40,7 @@ Three types of Episodes are introduced to the OMOP CDM:
     * Complete Remission - In 'Complete Remission', all signs and symptoms of cancer have disappeared, although cancer still may be in the body.
     * Progression
 
+Table 3.1
 
 <table>
  <tr>
@@ -58,19 +59,19 @@ Three types of Episodes are introduced to the OMOP CDM:
   <td>Distant (Metastatic) Disease</td>
   <td>32944</td> 
   <td>Disease Extent</td> 
-  <td>(1) Positive modifier of Concept Class "Metastasis" OR (2) Where Code Name has cM1 OR pM1 followed by 'TNM Finding by AJCC/UICC 8th edition' of Concept Class "AJCC Category" OR (3) For US Registry data, if Summary Stage value is one of 7</td>
+  <td>(1) Positive modifier of Concept Class "Metastasis" OR (2) Where Code Name has cM1 OR pM1 followed by 'TNM Finding by AJCC/UICC 8th edition' of Concept Class "AJCC Category" OR (3) For US Registry data, if Summary Stage value is one of 7 (See description in table 3.2 below)</td>
  </tr>
  <tr>
   <td>Regional (Invasive) Disease</td>
   <td>32943</td> 
   <td>Disease Extent</td> 
-  <td>For US Registry data, if Summary Stage value is one of 2,3,4 or 5 (See description in table below) </td>
+  <td>For US Registry data, if Summary Stage value is one of 2,3,4 or 5 (See description in table 3.2 below) </td>
  </tr>
 <tr>
   <td>Confined Disease</td>
   <td>32942</td> 
   <td>Disease Extent</td> 
-  <td>For US Registry data, if Summary Stage value is one of 1 (See description in table below) </td>
+  <td>For US Registry data, if Summary Stage value is one of 1 (See description in table 3.2 below) </td>
  </tr>
 <tr>
   <td>Remission</td>
@@ -104,7 +105,7 @@ Three types of Episodes are introduced to the OMOP CDM:
  </tr>
 <table>
 
-The below table describes the Summary Stage codes. Applies to every site and/or histology combination, including lymphomas and leukemias:
+Table 3.2: The below table describes the Summary Stage codes. Applies to every site and/or histology combination, including lymphomas and leukemias:
 <table>
 <tr>
   <td>Code</td>
