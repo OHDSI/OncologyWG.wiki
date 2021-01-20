@@ -55,22 +55,22 @@ Three types of Episodes are introduced to the OMOP CDM:
   <td>Starts from the initial diagnosis and ends at the time of death or the time of most recent follow-up. We always need to have the parent episode.</td>
  </tr>
  <tr>
-  <td>Metastatic Disease</td>
+  <td>Distant (Metastatic) Disease</td>
   <td>32944</td> 
   <td>Disease Extent</td> 
-  <td>Positive modifier of Concept Class "Metastasis" OR where Code Name has cM1+ OR pM1+ followed by 'TNM Finding by AJCC/UICC 8th edition' of Concept Class "AJCC Category"</td>
+  <td>(1) Positive modifier of Concept Class "Metastasis" OR (2) Where Code Name has cM1 OR pM1 followed by 'TNM Finding by AJCC/UICC 8th edition' of Concept Class "AJCC Category"</td>
  </tr>
  <tr>
-  <td>Invasive Disease</td>
+  <td>Regional (Invasive) Disease</td>
   <td>32943</td> 
   <td>Disease Extent</td> 
-  <td>Start with the first positive Diagnostic Modifier of Concept Class "Invasion/Extension" beyond organ or regional lymph nodes. Meaning if (T>a OR N>0) AND M=0</td>
+  <td></td>
  </tr>
 <tr>
   <td>Confined Disease</td>
   <td>32942</td> 
   <td>Disease Extent</td> 
-  <td>Disease Extent is Confined when there is no for Metastasis or Invasive Disease. Meaning if (T<a) AND N=0 AND M=0</td>
+  <td></td>
  </tr>
 <tr>
   <td>Remission</td>
