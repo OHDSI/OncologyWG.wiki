@@ -58,19 +58,19 @@ Three types of Episodes are introduced to the OMOP CDM:
   <td>Distant (Metastatic) Disease</td>
   <td>32944</td> 
   <td>Disease Extent</td> 
-  <td>(1) Positive modifier of Concept Class "Metastasis" OR (2) Where Code Name has cM1 OR pM1 followed by 'TNM Finding by AJCC/UICC 8th edition' of Concept Class "AJCC Category"</td>
+  <td>(1) Positive modifier of Concept Class "Metastasis" OR (2) Where Code Name has cM1 OR pM1 followed by 'TNM Finding by AJCC/UICC 8th edition' of Concept Class "AJCC Category" OR (3) For US Registry data, if Summary Stage value is one of 7</td>
  </tr>
  <tr>
   <td>Regional (Invasive) Disease</td>
   <td>32943</td> 
   <td>Disease Extent</td> 
-  <td></td>
+  <td>For US Registry data, if Summary Stage value is one of 2,3,4 or 5 (See description in table below) </td>
  </tr>
 <tr>
   <td>Confined Disease</td>
   <td>32942</td> 
   <td>Disease Extent</td> 
-  <td></td>
+  <td>For US Registry data, if Summary Stage value is one of 1 (See description in table below) </td>
  </tr>
 <tr>
   <td>Remission</td>
@@ -104,6 +104,51 @@ Three types of Episodes are introduced to the OMOP CDM:
  </tr>
 <table>
 
+The below table describes the Summary Stage codes. Applies to every site and/or histology combination, including lymphomas and leukemias:
+<table>
+<tr>
+  <td>Code</td>
+  <td>Description</td> 
+  </tr>
+
+<tr>
+  <td>0</td>
+  <td>In sit: Intraepithelial, noninvasive, or non-infiltrating cancer </td> 
+  </tr>
+
+<tr>
+  <td>1</td>
+  <td>Localized only: confined to the organ of origin without extension beyond the primary organ
+</td> 
+<tr>
+  <td>2</td>
+  <td>Regional by direct extension only: direct extension to adjacent organs or structures</td> 
+  </tr>
+<tr>
+  <td>3</td>
+  <td>Regional lymph nodes involved only: direct extension to adjacent organs or structures by lymph node involvement
+</td> 
+  </tr>
+<tr>
+  <td>4</td>
+  <td>Regional by BOTH direct extension AND lymph node involvement: direct extension to adjacent organs or structures or by lymph node involvement
+</td> 
+  </tr>
+<tr>
+  <td>5</td>
+  <td>Regional, NOS (Not Otherwise Specified)
+</td> 
+  </tr>
+<tr>
+  <td>7</td>
+  <td>Distant site(s)/node(s) involved: spread to parts of the body remote from the primary tumor</td> 
+  </tr>
+<tr>
+  <td>9</td>
+  <td>Unknown/Death certificate only case
+</td> 
+  </tr>
+<table>
 
 ![Overarching Disease Episode Representation in OMOP CDM](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Overarching%20Disease%20Episode.png)
 
