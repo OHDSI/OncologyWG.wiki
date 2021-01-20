@@ -58,7 +58,7 @@ Three types of Episodes are introduced to the OMOP CDM:
   <td>Metastatic Disease</td>
   <td>32944</td> 
   <td>Disease Extent</td> 
-  <td>Start with the first positive modifier of Concept Class "Metastasis". Meaning if M>0 irrespective of T and N metastasis</td>
+  <td>Positive modifier of Concept Class "Metastasis" OR where Code Name has cM1+ OR pM1+ followed by 'TNM Finding by AJCC/UICC 8th edition' of Concept Class "AJCC Category"</td>
  </tr>
  <tr>
   <td>Invasive Disease</td>
