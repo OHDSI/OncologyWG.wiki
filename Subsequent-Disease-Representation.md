@@ -59,19 +59,19 @@ Table 3.1
   <td>Distant (Metastatic) Disease</td>
   <td>32944</td> 
   <td>Disease Extent</td> 
-  <td>Any of the following applies (1) Modifier of Concept Class "Metastasis" OR (2) If any cM+'TNM Finding by AJCC/UICC 8th edition' OR any pM+TNM Finding by AJCC/UICC 8th edition' of Concept Class "AJCC Category" OR (3) for Summary Stage (Concept ID=35918652) there exists a 'Has Answer' relationship to 'Distant site(s) involved|- Distant site(s)....' (Concept ID=35919435) (See description in table 3.2 below)</td>
+  <td>Any of the following applies (1) Modifier of Concept Class "Metastasis" OR (2) If any cM+'TNM Finding by AJCC/UICC 8th edition' OR any pM+TNM Finding by AJCC/UICC 8th edition' of Concept Class "AJCC Category" OR (3) for Summary Stage (Concept ID=35918652;Class='NAACCR Variable'; Domain='Measurement'; Vocabulary='NAACCR') there exists a 'Has Answer' relationship to 'Distant site(s) involved|- Distant site(s)....' (Concept ID=35919435;Class='NAACCR Value'; Domain='Meas Value'; Vocabulary='NAACCR') (See description in table 3.2 below)</td>
  </tr>
  <tr>
   <td>Regional (Invasive) Disease</td>
   <td>32943</td> 
   <td>Disease Extent</td> 
-  <td>For Summary Stage (Concept ID=35918652) there exists a 'Has Answer' relationship to 'Regional by direct extension only....' (Concept ID=35919900) OR 'Regional lymph node(s) involved...' (Concept ID=35919773) OR 'Regional by BOTH direct extension AND regional lymph node...' (Concept ID =35919198) OR 'Regional (NOS)..' (Concept ID is not in Athena)(See description in table 3.2 below)</td>
+  <td>For Summary Stage (Concept ID=35918652;Class='NAACCR Variable'; Domain='Measurement'; Vocabulary='NAACCR') there exists a 'Has Answer' relationship to 'Regional by direct extension only....' (Concept ID=35919900;Class='NAACCR Value'; Domain='Meas Value'; Vocabulary='NAACCR') OR 'Regional lymph node(s) involved...' (Concept ID=35919773;Class='NAACCR Value'; Domain='Meas Value'; Vocabulary='NAACCR') OR 'Regional by BOTH direct extension AND regional lymph node...' (Concept ID =35919198;Class='NAACCR Value'; Domain='Meas Value'; Vocabulary='NAACCR') OR 'Regional (NOS)..' (Concept ID is not in Athena)(See description in table 3.2 below)</td>
  </tr>
 <tr>
   <td>Confined Disease</td>
   <td>32942</td> 
   <td>Disease Extent</td> 
-  <td>For Summary Stage (Concept ID=35918652) there exists a 'Has Answer' relationship to 'Localized only|- Involvement of multiple nodal chains in the SAME lymph node....' (Concept ID=35919274)(See description in table 3.2 below) </td>
+  <td>For Summary Stage (Concept ID=35918652;Class='NAACCR Variable'; Domain='Measurement'; Vocabulary='NAACCR') there exists a 'Has Answer' relationship to 'Localized only|- Involvement of multiple nodal chains in the SAME lymph node....' (Concept ID=35919274;Class='NAACCR Value'; Domain='Meas Value'; Vocabulary='NAACCR')(See description in table 3.2 below) </td>
  </tr>
 <tr>
   <td>Remission</td>
