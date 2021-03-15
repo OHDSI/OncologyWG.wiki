@@ -64,6 +64,8 @@ Here are the links to the exercises:
 
 [OHDSI 2020 Oncology Tutorial – Block 2 – SQL](https://drive.google.com/file/d/1yxNr__oJOzR9RVqZViskP2teZHsli5hz/view?usp=sharing)
 
+[OHDSI 2020 Oncology Tutorial – Patient Journey](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Patient%20Journey%20-%20Disease%20Episodes%20(V1).xlsx)
+
 
 
 
