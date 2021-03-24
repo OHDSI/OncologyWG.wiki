@@ -6,7 +6,7 @@
 
 [Roadmap](Home#Roadmap)
 
-[Oncology Working Group Publications/Presentation](Home#Oncology-Working-Group-Publications/Presentation)
+[Oncology Working Group Publications/Presentation](Home#Oncology-Working-Group-Publications-Presentation)
 
 ### Oncology CDM Extension
 
