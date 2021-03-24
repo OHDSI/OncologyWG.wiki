@@ -30,3 +30,4 @@ subgroup|schedule|meeting details|meeting notes
 ###   Oncology Working Group Publications/Presentation
 
 https://github.com/OHDSI/OncologyWG/wiki/Oncology-Tutorial
+https://github.com/OHDSI/OncologyWG/wiki/Bladder-Cancer-Study
