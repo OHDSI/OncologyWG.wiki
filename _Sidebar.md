@@ -5,6 +5,9 @@
 [Subgroups & Meeting Schedule](Home#subgroups--meeting-schedule)
 
 [Roadmap](Home#Roadmap)
+
+[Oncology Working Group Publications/Presentation](Home#Oncology-Working-Group-Publications/Presentation)
+
 ### Oncology CDM Extension
 
 [Installation](Oncology-CDM-Extension-Installation)
