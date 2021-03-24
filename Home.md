@@ -29,6 +29,8 @@ subgroup|schedule|meeting details|meeting notes
 
 ###   Oncology Working Group Publications/Presentation
 
-[Oncology Tutorial 2020](https://github.com/OHDSI/OncologyWG/wiki/Oncology-Tutorial)
+[Oncology Tutorial - 2020 OHDSI Symposium](https://github.com/OHDSI/OncologyWG/wiki/Oncology-Tutorial)
 
 [Bladder Cancer Study](https://github.com/OHDSI/OncologyWG/wiki/Bladder-Cancer-Study)
+
+[Genomic Variant Harmonization Poster Presentation - 2020 OHDSI Symposium](https://github.com/OHDSI/OncologyWG/wiki/Genomic-Variant-Harmonization)
