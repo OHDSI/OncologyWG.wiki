@@ -27,4 +27,4 @@ subgroup|schedule|meeting details|meeting notes
 |Genomic|Tue 9AM EST|[link](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:genomic_schedule)|[link](Genomic-Subgroup-Meeting-Notes)
 
 
-
+###   Oncology Working Group Publications/Presentation
