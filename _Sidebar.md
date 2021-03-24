@@ -1,9 +1,3 @@
-### [OHDSI 2020 - Oncology Tutorial](Oncology-Tutorial)
-
-### [OHDSI 2020 - Bladder Cancer Study](Bladder-Cancer-Study)
-
-### [OHDSI 2020 - Genomic Vocabulary Harmonization Poster](Genomic-Variant-Harmonization)
-
 ### [OHDSI Oncology Workgroup](Home#Oncology-WG)
 
 [Subgroups & Meeting Schedule](Home#subgroups--meeting-schedule)
