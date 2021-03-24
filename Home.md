@@ -21,10 +21,10 @@ The extension has been tested in EHR and Cancer Registry data against a number o
 
 subgroup|schedule|meeting details|Team Lead
 :------------------|:--------------------------|:------------|:--------------
-|Development|Biweekly Wed 10AM EST|[link](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:development_schedule)|Michael Gurley
-|CDM/Vocabulary|Thu 1PM EST|[link](https://teams.microsoft.com/l/meetup-join/19%3a239caede18574bc183f75a7a5eb9e826%40thread.tacv2/1608665830064?context=%7b%22Tid%22%3a%22a30f0094-9120-4aab-ba4c-e5509023b2d5%22%2c%22Oid%22%3a%22e1bfdbcb-c8d0-4744-bdf5-a26789ddd15b%22%7d)|Christian Reich
+|Development|Biweekly Wed 10AM EST|[link](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:development_schedule)|Michael Gurley & Robert Miller
+|CDM/Vocabulary|Thu 1PM EST|[link](https://teams.microsoft.com/l/meetup-join/19%3a239caede18574bc183f75a7a5eb9e826%40thread.tacv2/1608665830064?context=%7b%22Tid%22%3a%22a30f0094-9120-4aab-ba4c-e5509023b2d5%22%2c%22Oid%22%3a%22e1bfdbcb-c8d0-4744-bdf5-a26789ddd15b%22%7d)|Christian Reich & Rimma Belenkar
 |Outreach/Research|Tue 3PM EST (1st & 3rd)|[link](Outreach-Research-Subgroup-Meeting-Number)|Andrew Williams & Christian Reich
-|Genomic|Tue 9AM EST|[link](https://teams.microsoft.com/l/meetup-join/19%3aa38d75bbaf8b4093b78f4ff4b0201f11%40thread.tacv2/1608669187453?context=%7b%22Tid%22%3a%22a30f0094-9120-4aab-ba4c-e5509023b2d5%22%2c%22Oid%22%3a%22e1bfdbcb-c8d0-4744-bdf5-a26789ddd15b%22%7d)|Asieh Golozar
+|Genomic|Tue 9AM EST|[link](https://teams.microsoft.com/l/meetup-join/19%3aa38d75bbaf8b4093b78f4ff4b0201f11%40thread.tacv2/1608669187453?context=%7b%22Tid%22%3a%22a30f0094-9120-4aab-ba4c-e5509023b2d5%22%2c%22Oid%22%3a%22e1bfdbcb-c8d0-4744-bdf5-a26789ddd15b%22%7d)|Asieh Golozar & Denys Kaduk
 
 
 ###   Oncology Working Group Publications/Presentation
