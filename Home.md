@@ -35,4 +35,6 @@ subgroup|schedule|meeting details|meeting notes
 
 [Bladder Cancer Study](https://github.com/OHDSI/OncologyWG/wiki/Bladder-Cancer-Study)
 
+[JCO Clinical Cancer Informatics](https://ascopubs.org/doi/10.1200/CCI.20.00079)
+
 
