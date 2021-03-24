@@ -24,7 +24,7 @@ subgroup|schedule|meeting details|meeting notes
 |Development|Biweekly Wed 10AM EST|[link](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:development_schedule)|[link](Development-Subgroup-Meeting-Notes)
 |CDM/Vocabulary|Thu 1PM EST|[link](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:vocabulary_schedule)|[link](CDM-Vocabulary-Subgroup-Meeting)
 |Outreach/Research|Tue 3PM EST (1st & 3rd)|[link](Outreach-Research-Subgroup-Meeting-Number)|[link](Outreach-Research-Subgroup-Meeting-Notes)
-|Genomic|Tue 9AM EST|[link](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:genomic_schedule)|[link](Genomic-Subgroup-Meeting-Notes)
+|Genomic|Tue 9AM EST|[link](https://teams.microsoft.com/l/meetup-join/19%3aa38d75bbaf8b4093b78f4ff4b0201f11%40thread.tacv2/1608669187453?context=%7b%22Tid%22%3a%22a30f0094-9120-4aab-ba4c-e5509023b2d5%22%2c%22Oid%22%3a%22e1bfdbcb-c8d0-4744-bdf5-a26789ddd15b%22%7d)|[link](Genomic-Subgroup-Meeting-Notes)
 
 
 ###   Oncology Working Group Publications/Presentation
