@@ -12,6 +12,10 @@ The Oncology CDM Extension of the OMOP CDM aims to provide a foundation for repr
 
 The extension has been tested in EHR and Cancer Registry data against a number of typical use cases. 
 
+###   Roadmap
+
+![Picture1](https://user-images.githubusercontent.com/57408355/76824481-9bfa3e80-67ed-11ea-8758-ef8b4b7cfffd.png)
+
 ###   Subgroups & Meeting Schedule
 
 
@@ -22,7 +26,5 @@ subgroup|schedule|meeting details|meeting notes
 |Outreach/Research|Tue 3PM EST (1st & 3rd)|[link](Outreach-Research-Subgroup-Meeting-Number)|[link](Outreach-Research-Subgroup-Meeting-Notes)
 |Genomic|Tue 9AM EST|[link](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:oncology:genomic_schedule)|[link](Genomic-Subgroup-Meeting-Notes)
 
-###   Roadmap
 
-![Picture1](https://user-images.githubusercontent.com/57408355/76824481-9bfa3e80-67ed-11ea-8758-ef8b4b7cfffd.png)
 
