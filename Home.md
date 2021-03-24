@@ -34,3 +34,9 @@ subgroup|schedule|meeting details|meeting notes
 [Bladder Cancer Study](https://github.com/OHDSI/OncologyWG/wiki/Bladder-Cancer-Study)
 
 [Genomic Variant Harmonization Poster Presentation - 2020 OHDSI Symposium](https://github.com/OHDSI/OncologyWG/wiki/Genomic-Variant-Harmonization)
+
+### [OHDSI 2020 - Oncology Tutorial](Oncology-Tutorial)
+
+### [OHDSI 2020 - Bladder Cancer Study](Bladder-Cancer-Study)
+
+### [OHDSI 2020 - Genomic Vocabulary Harmonization Poster](Genomic-Variant-Harmonization)
