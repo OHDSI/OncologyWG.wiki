@@ -18,7 +18,7 @@ Data Model
   * [EPISODE_EVENT](EPISODE_EVENT)
   * [MEASUREMENT](MEASUREMENT)
   * [CONCEPT_NUMERIC](CONCEPT_NUMERIC)
-  * [Disease Episode Model](Disease-Episode-Model)
+  * [Disease Episode Model](Disease-Episode-Representation-Model)
   
 
 Vocabularies
