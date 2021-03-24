@@ -1,6 +1,6 @@
 ### [OHDSI Oncology Workgroup](Home#Oncology-WG)
 
-[Problem Space and Goals](Home#subgroups--meeting-schedule)
+[Problem Space and Goals](Home#Problem-Space-Goals)
 
 [Subgroups & Meeting Schedule](Home#subgroups--meeting-schedule)
 
