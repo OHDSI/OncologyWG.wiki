@@ -1,13 +1,13 @@
 ### NAACCR Data Dictionary
 
-North American Association of Central Cancer Registries [(NAACCR)](https://www.naaccr.org/) is the organization that governs [the format](http://datadictionary.naaccr.org/) that is used to standardize the encoding and transmission of tumor registry data in the United States.  All healthcare facilities in the United States that diagnose or treat cancer patients are mandated to track and collect cancer data and submit it in the NAACCR data dictionary format for all first-course diagnosed/treated primary tumors.
+North American Association of Central Cancer Registries [(NAACCR)](https://www.naaccr.org/) is the organization that governs [the format](http://datadictionary.naaccr.org/) that is used to standardize the encoding and transmission of cancer registry data in the United States.  All healthcare facilities in the United States that diagnose or treat cancer patients are mandated by law to track and collect cancer data and submit it in the NAACCR data dictionary format for all first-course diagnosed/treated primary neoplasms.
   
-The NAACCR data dictionary standard is used by multiple tumor registry aggregators:
+The NAACCR data dictionary standard is used by multiple cancer registry aggregators:
 
 * [Surveillance, Epidemiology, and End Results (SEER)](https://seer.cancer.gov/)
-* [CDC National Program of Cancer Registries (NPCR)] (https://www.cdc.gov/cancer/npcr/index.htm)
+* [CDC National Program of Cancer Registries (NPCR)](https://www.cdc.gov/cancer/npcr/index.htm)
 * [National Cancer Database from the American College of Surgeons](https://www.facs.org/quality-programs/cancer/ncdb)
-* Individual state tumor registry governing bodies.
+* Central Cancer Registries at state/jurisdictional public health agencies
 
  The NAACCR data dictionary format most importantly covers the following areas:
 
@@ -33,12 +33,12 @@ The NAACCR data dictionary format is a question/answer or EAV format that mixes:
 * Sourcing of data points from existing standard bodies: cancer diagnosis (site/histology) from [ICDO-3 via WHO](https://www.who.int/classifications/icd/adaptations/oncology/en/); staging variables and values from [AJCC](https://cancerstaging.org/Pages/default.aspx).
 
 The NAACCR data dictionary format and the source ICDO-3 vocabulary have been ingested into the OMOP vocabulary.  
-* See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR) for details of how the  NAACCR dictionary format has been ingested into the OMOP vocabulary tables.
+* See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR) for details of how the NAACCR dictionary format has been ingested into the OMOP vocabulary tables.
 * See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR) for details of how the ICDO-3 vocabulary has been ingested into the OMOP vocabulary tables.
 * Presently, only the source AJCC Staging Edition 7 vocabulary has been ingested into the OMOP vocabulary tables.  The OHDSI vocabulary team is working with AJCC to cover AJCC Edition 8 and prior editions.
 
 The Hemonc.org oncology drug regimen ontology has been ingested into the OMOP vocabulary.  Some treatment NAACCR item coded values are mapped to Hemonc.org 'Modality' concepts. 
-* See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:HemOnc) for details of how the  Hemonc.org oncology drug regimen ontology has been ingested into the OMOP vocabulary tables.
+* See [here](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:HemOnc) for details of how the Hemonc.org oncology drug regimen ontology has been ingested into the OMOP vocabulary tables.
 
 ### NAACCR ETL
 The [OHDSI Oncology Development Subgroup](https://github.com/OHDSI/OncologyWG/wiki#subgroups--meeting-schedule) has created a standardized ETL to ingest NAACCR data into the Oncology CDM Extension.  The ETL is a SQL script that assumes your NAACCR data has been transformed into a common EAV input format.  The SQL script uses the common NAACCR data dictionary input format in conjunction with the ICDO-3, NAACCR, and Hemonc.org vocabularies within the OMOP vocabulary tables to perform the following tasks:
