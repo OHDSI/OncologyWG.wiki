@@ -1,4 +1,4 @@
-The EPISODE table aggregates lower-level clinical events (VISIT_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, DEVICE_EXPOSURE) into a higher-level abstraction representing clinically and analytically relevant disease phases/outcomes and treatments.  The [EPISODE_EVENT](https://github.com/OHDSI/OncologyWG/wiki/EPISODE_EVENT) table connects qualifying clinical events (VISIT_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, DEVICE_EXPOSURE) to the appropriate EPISODE entry. 
+The EPISODE table aggregates lower-level clinical events (CONDITION_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, DEVICE_EXPOSURE) into a higher-level abstraction representing clinically and analytically relevant disease phases/outcomes and treatments.  The [EPISODE_EVENT](https://github.com/OHDSI/OncologyWG/wiki/EPISODE_EVENT) table connects qualifying clinical events (CONDITION_OCCURRENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, DEVICE_EXPOSURE) to the appropriate EPISODE entry. 
 
 Field Name| Required| Datatype| Field Description
 :------------------|:--------------------------|:------------|:--------------------
