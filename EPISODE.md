@@ -1,13 +1,4 @@
-### Table description
 
-The [EPISODE](https://ohdsi.github.io/CommonDataModel/cdm54.html#episode) table aggregates lower-level clinical events (CONDITION_OCCURENCE, DRUG_EXPOSURE, PROCEDURE_OCCURRENCE, DEVICE_EXPOSURE) into a higher-level abstraction representing clinically and analytically relevant disease phases, outcomes, and treatments. The [EPISODE_EVENT](https://ohdsi.github.io/CommonDataModel/cdm54.html#episode_event) table contains the link between the episodes and their corresponding component events.
-
-### User Guide
-Valid Episode Concepts belong to the ‘Episode’ domain. For a discussion of cancer episode concepts see [[article](https://github.com/OHDSI/OncologyWG/wiki/EPISODE)], non-cancer episodes are currently not supported, yet. Episodes are abstracted from the raw data, and until the OHDSI community has agreed on standard abstraction heuristics Currently, the EPISODE table only contains those episodes that the source data happen to provide. In other words, do not expect a comprehensive listing of all Episodes at this time. 
-
-### ETL Conventions
-For cancers, if your data contain concepts that are equivalent to disease Episodes, record these in EPISODE after making sure their definitions agree with those of OHDSI as detailed in the [[article](https://github.com/OHDSI/OncologyWG/wiki/EPISODE)]. If the definitions are not equivalent, put them into to MEASUREMENT table as Cancer Modifier concepts. If your data contain concepts that are equivalent to Treatment Episodes (e.g., HemOnc concepts) populate the Episode table. 
-For non-cancer Episodes, the conventions have yet to be developed. 
 
 ### Conventions
 _**Disease Episodes**_
@@ -35,7 +26,7 @@ Treatment episode starts (i) at start of Drug Exposure, or (ii) at day of Proced
 ***
 
 
-
+**UNDER DEVELOPMENT**
 No.| Convention Description|
 ------------------|--------------------------|
 1|Valid Episode Concepts belong to the 'Episode' domain.|
