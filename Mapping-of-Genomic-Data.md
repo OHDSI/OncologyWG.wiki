@@ -1,1 +1,1 @@
-[Mapping of Genomic Data to Measurement Table]
+[OMOP Genomic overview ](https://github.com/OHDSI/OncologyWG/blob/master/documentation/OMOP%20Genomic%20overview.pdf)
