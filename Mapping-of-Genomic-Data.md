@@ -1,1 +1,1 @@
-[Mapping of Genomic Data to Measurement Table](https://github.com/OHDSI/OncologyWG/blob/master/documentation/Measurement_20200331.pptx)
+[Mapping of Genomic Data to Measurement Table]
