@@ -22,7 +22,7 @@ The episode_concept_id should be populated with a value from the [Disease Extent
 _**Treatment Episode**_
 Treatment episode starts (i) at start of Drug Exposure, or (ii) at day of Procedure Occurrence and ends (i) at end of Drug Exposure, or (ii) at day of Procedure Occurrence. 
 
-**Conventions on how to populate episode_concept_id and episode_object_concept_id will be available soon.**
+###  **Conventions on how to populate episode_concept_id and episode_object_concept_id will be available soon.**
 
 
 ***
