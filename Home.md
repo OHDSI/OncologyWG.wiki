@@ -21,9 +21,9 @@ The extension has been tested in EHR and Cancer Registry data against a number o
 
 subgroup|schedule
 :------------------|:--------------------------
-|CDM/Vocabulary & Development|Second Thu 1PM EST & Fourth Thu 9 am EST
-|Outreach/Research|Second Tue 3PM EST and Fourth Wednesday 9 am EST
-|Genomic|Second and Fourth Tue 9AM EST
+|CDM/Vocabulary & Development|Second Thu 1PM EST & Fourth Thu 9PM EST
+|Outreach/Research|Second Tue 3PM EST & Fourth Wednesday 9PM EST
+|Genomic|Second & Fourth Tue 9AM EST
 
 
 ###   Oncology Working Group Publications/Presentation
