@@ -10,7 +10,7 @@
 
 [OnRamp](https://github.com/OHDSI/OncologyWG/wiki/OnRamp)
 
-### Oncology CDM Extension
+### OMOP Oncology Conventions
 
 [Installation](Oncology-CDM-Extension-Installation)
 
