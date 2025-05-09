@@ -1,0 +1,1 @@
+Placeholder for OMOP Genomic Vocab documentation
