@@ -1,1 +1,1 @@
-Placeholder for OMOP Genomic Vocab documentation
+Placeholder for documentation of conventions for OMOP Genomic
