@@ -1,3 +1,16 @@
+# Difference between ETLing general patient and cancer data?
+Oncology is a branch of medicine that focuses on cancer, or malignant neoplasm, which is a disease in which some of the body's cells grow uncontrollably and can spread to other parts of the body.
+
+**→ This guideline does not apply to benign tumors (those which do not invade other tissue or spread) or borderline tumors.**
+
+While the OMOP CDM aims to model the whole patient experience during illness and interactions with the healthcare system, studying cancer demands an even higher level of standardization, including:
+-   Accurate cancer diagnoses
+-   Disease progression (disease dynamic attributes)
+-   Diagnostic findings
+-   Specific cancer treatments
+-   Treatment outcomes
+While not part of cancer data directly, risk factors and comorbidities are also essential for cancer research and require a high quality of capture.
+
 <table>
   <tr>
     <td>
