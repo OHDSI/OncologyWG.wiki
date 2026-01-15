@@ -1,5 +1,4 @@
 | ETL guideline for Conditions |
-|------------------------------|
 | When writing CONDITION_OCCURRENCE records, you will come across the following mapping scenarios for the condition_concept_id field:<br><br>
 1. **Map to cancer condition**<br>
 If your data have source codes or unstructured free text fields, try mapping them to proper cancer conditions (those with histology and topography), before you revert to one-legged or shallow concepts. If you must choose between a malignant and a primary malignant concept of the same histology and topography pick the malignant and ignore the primary malignant version. If different records of the same cancer contain concepts of different granularity depth (e.g. sometimes as *Acinar cell carcinoma of body of pancreas* and sometimes as *Malignant tumor of pancreas*) don't worry and don't try to harmonize.<br><br>
