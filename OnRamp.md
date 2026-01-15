@@ -9,23 +9,21 @@ When writing <code>CONDITION_OCCURRENCE</code> records, you will come across the
 </p>
 
 <p><strong>1. Map to cancer condition</strong></p>
-<ul>
-  <li>
+  <p>
     If your data have source codes or unstructured free text fields, try mapping them to proper cancer conditions (those with histology and topography) before reverting to one-legged or shallow concepts.
-  </li>
-  <li>
+  </p>
+  <p>
     If you must choose between a malignant and a primary malignant concept of the same histology and topography, pick the malignant and ignore the primary malignant version.
-  </li>
-  <li>
+  </p>
+  <p>
     If different records of the same cancer contain concepts of different granularity depth (e.g. sometimes “Acinar cell carcinoma of body of pancreas” and sometimes “Malignant tumor of pancreas”), do not try to harmonize them.
-  </li>
-</ul>
+  </p>
+
 
 <p><strong>2. Combine histology and topography concepts to proper cancer condition</strong></p>
-<ul>
-  <li>
     In many source data, histology and topography records are provided separately and no proper cancer diagnosis is given.
-  </li>
+</p>
+<ul>
   <li>
     If you have ICDO3 histology and topography records only, concatenate their concept codes with a dash and look up the resulting condition concept (e.g. <em>8550/3</em> + <em>C25.1</em> → <em>8550/3-C25.1</em>).
   </li>
@@ -41,18 +39,15 @@ When writing <code>CONDITION_OCCURRENCE</code> records, you will come across the
 </ul>
 
 <p><strong>3. Split extra attributes beyond histology and topography</strong></p>
-<ul>
-  <li>
+  <p>
     Source conditions may contain attributes beyond histology and topography (e.g. therapy-associated, recurrence, comorbid conditions).
-  </li>
-  <li>
+  </p>
+  <p>
     These attributes must be split off and written as Cancer Modifiers, Episodes, or other Conditions.
-  </li>
-  <li>
+  </p>
+  <p>
     Only the proper cancer condition should be recorded in <code>CONDITION_OCCURRENCE</code>.
-  </li>
-</ul>
-
+  </p>
     </td>
   </tr>
 </table>
