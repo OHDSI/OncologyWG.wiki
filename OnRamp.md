@@ -4,7 +4,7 @@
 
 The process of converting data to the OMOP CDM is thoroughly outlined in `book.ohdsi.org` and precise instructions are given at `ohdsi.github.io/CommonDataModel`. While all standard rules still apply to cancer data, there are several additional instructions and conventions to be followed to ensure high-quality cancer real world data (RWD).
 
-ΓåÆ This document provides a summary of these standards for the ETL developer.
+-> This document provides a summary of these standards for the ETL developer.
 
 A corresponding guide exists for researchers.
 
@@ -12,9 +12,9 @@ A corresponding guide exists for researchers.
 
 ## Difference between ETLing general patient and cancer data
 
-Oncology is a branch of medicine that focuses on cancer, or malignant neoplasm, which is a disease in which some of the bodyΓÇÖs cells grow uncontrollably and can spread to other parts of the body.
+Oncology is a branch of medicine that focuses on cancer, or malignant neoplasm, which is a disease in which some of the body's cells grow uncontrollably and can spread to other parts of the body.
 
-ΓåÆ This guideline does not apply to benign tumors (those which do not invade other tissue or spread) or borderline tumors.
+-> This guideline does not apply to benign tumors (those which do not invade other tissue or spread) or borderline tumors.
 
 While the OMOP CDM aims to model the whole patient experience during illness and interactions with the healthcare system, studying cancer demands an even higher level of standardization, including:
 
@@ -36,7 +36,7 @@ This guide builds on the general instructions of how to build an OMOP CDM Versio
 
 For each table, only fields requiring further attention are discussed. Do not interpret that any fields not discussed in this guide can be omitted from the model.
 
-ΓåÆ Cancer is a dynamic disease, but relevant time frames are days, weeks and months, not minutes and hours. Therefore, fill the generic datetime with the equivalent of date fields.
+-> Cancer is a dynamic disease, but relevant time frames are days, weeks and months, not minutes and hours. Therefore, fill the generic datetime with the equivalent of date fields.
 
 Type Concepts are discussed in Section Data Sources. Generally, refrain from writing records with flavors of NULL (e.g. "N/A", "Not recorded", "Unknown"). If you are not sure about a particular record contact `oncology@ohdsi.org` or inquire through a post in the OHDSI Forum.
 
@@ -46,39 +46,19 @@ Type Concepts are discussed in Section Data Sources. Generally, refrain from wri
 
 Generally, conditions are fully pre-coordinated concepts of the Condition domain, combining different attributes such as signs, symptoms, cause, severity, temporal context (acute or chronic), pathological process, finding site etc.
 
-<table>
-<tr>
-<td>
-Conditions are precoordinated combinations of histology and primary topography.
-</td>
-</tr>
-</table>
+-> Conditions are precoordinated combinations of histology and primary topography.
 
 Histology is also called "morphology", and topography is also called "finding site" or "topology".
 
-<table>
-<tr>
-<td>
-Not all combinations of histology and topography are biologically possible.
-</td>
-</tr>
-</table>
+-> Not all combinations of histology and topography are biologically possible.
 
 When cancers spread (metastasize), they can manifest in many different topographies, usually called metastases or secondary malignant neoplasms.
 
-<table>
-<tr>
-<td>
-Condition topographies are only those of the primary cancer.
-</td>
-</tr>
-</table>
+-> Condition topographies are only those of the primary cancer.
 
 For the correct representation of metastases see below.
 
 ---
-
-## ETL guideline for Conditions
 
 <table>
 <tr>
@@ -107,10 +87,10 @@ Many source data contain condition concepts or free diagnosis text listing more 
 The imperative guidance statements beginning with the arrow symbol are kept inline using normal Markdown text:
 
 ```text
-ΓåÆ Conditions are precoordinated combinations of histology and primary topography.
+-> Conditions are precoordinated combinations of histology and primary topography.
 ```
 
-GitHub supports Unicode arrows correctly, so there is no need to convert these into HTML.
+ASCII-safe arrows are used to avoid GitHub encoding problems.
 
 Only the original one-cell Word tables (typically beginning with "ETL guideline for ...") are converted into boxed HTML table sections.
  
