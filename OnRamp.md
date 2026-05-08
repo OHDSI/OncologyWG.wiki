@@ -2,7 +2,7 @@
 
 ## Purpose of this document
 
-The process of converting data to the OMOP CDM is thoroughly outlined in `book.ohdsi.org` and precise instructions are given at `ohdsi.github.io/CommonDataModel`. While all standard rules still apply to cancer data, there are several additional instructions and conventions to be followed to ensure high-quality cancer real world data (RWD).
+The process of converting data to the OMOP CDM is thoroughly outlined in <a href="https://book.ohdsi.org">book.ohdsi.org</a> and precise instructions are given at <a href="https://ohdsi.github.io/CommonDataModel/">ohdsi.github.io/CommonDataModel</a>. While all standard rules still apply to cancer data, there are several additional instructions and conventions to be followed to ensure high-quality cancer real world data (RWD).
 
 -> This document provides a summary of these standards for the ETL developer.
 
@@ -63,7 +63,7 @@ For the correct representation of metastases see below.
 <table>
 <tr>
 <td>
-<b>ETL guideline for Conditions</b><br><br>
+<h3>ETL guideline for Conditions</h3>
 When writing CONDITION_OCCURRENCE records, you will come across the following mapping scenarios for the condition_concept_id field:
 
 <ol>
