@@ -24,18 +24,8 @@
 
 [Quality Certificates](https://oncology.ohdsi.org/result-file-upload/)
 
-
-
- * NAACCR Tumor Registry
+NAACCR Tumor Registry
    * [Walkthrough](NAACCR-ETL-Walkthrough) 
-    * [Clinical Events](naaccr-crosswalk#Crosswalk-between-NAACCR-and-OMOP)
-    * [Disease Episodes](NAACCR-Disease-Episodes)
-    * [Treatment Episodes](NAACCR-Treatment-Episodes)
- * EHR and Claims 
-   * [Treatment Episodes (Regimen Derivation)](TreatmentEpisodes)
-  
-
-### [Analysis](Analysis)
- * [Use Cases](Use-Case-Repository)
- * [Results](Results)
-### [Data Quality](Data-Quality)
+   * [Clinical Events](naaccr-crosswalk#Crosswalk-between-NAACCR-and-OMOP)
+   * [Disease Episodes](NAACCR-Disease-Episodes)
+   * [Treatment Episodes](NAACCR-Treatment-Episodes)
