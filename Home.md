@@ -12,8 +12,8 @@ The Oncology Workgroup provides analyses, discussions, prototypes and solutions 
 
 Group|schedule
 :------------------|:--------------------------
-|CDM/Vocabulary & Development|Second Thu 1PM EST & Fourth Thu 9PM EST
-|Outreach/Research|Second Tue 3PM EST & Fourth Wednesday 9PM EST
+|CDM/Vocabulary & Development|Second Thu 1PM EST & Fourth Wed AM EST
+|Outreach/Research|Second Tue 3PM EST & Fourth Wednesday 9AM EST
 |Genomic|Second & Fourth Tue 9AM EST
 
 ###   Oncology Working Group Publications/Presentation
