@@ -1,4 +1,4 @@
-# Purpose of this document
+## Purpose of this document
 
 The process of converting data to the OMOP CDM is thoroughly outlined in [book.ohdsi.org](https://book.ohdsi.org) and precise instructions are given at [ohdsi.github.io/CommonDataModel](https://ohdsi.github.io/CommonDataModel/). While all standard rules still apply to cancer data, there are several additional instructions and conventions to be followed to ensure high-quality cancer real world data (RWD).
 
@@ -6,7 +6,7 @@ The process of converting data to the OMOP CDM is thoroughly outlined in [book.o
 
 A corresponding guide exists for researchers \<ref to Researcher onramp\>.
 
-# Difference between ETLing general patient and cancer data.
+## Difference between ETLing general patient and cancer data.
 
 Oncology is a branch of medicine that focuses on cancer, or malignant neoplasm, which is a disease in which some of the body's cells grow uncontrollably and can spread to other parts of the body.
 
@@ -28,7 +28,7 @@ While not part of cancer data directly, risk factors and comorbidities are also 
 
 The first part of this document explains how you should represent data in the OMOP CDM, serving as a guide to the target model. The second part covers some common situations found in source data.
 
-# General instructions
+## General instructions
 
 This guide builds on the general instructions of how to build an [OMOP CDM Version 5.4](https://ohdsi.github.io/CommonDataModel/cdm54.html), and all rules apply. But you must make special additional considerations for the CONDITION_OCCURRENCE, MEASUREMENT, PROCEDURE_OCCURRENCE and EPISODE tables.
 
@@ -36,7 +36,7 @@ For each table, only fields requiring further attention are discussed. Do not in
 
 Type Concepts are discussed in Section Data Sources. Generally, refrain from writing records with flavors of NULL (e.g. "N/A", "Not recorded", "Unknown"). If you are not sure about a particular record contact <oncology@ohdsi.org> or inquire through a post in the [OHDSI Forum](https://forums.ohdsi.org/c/cdm-builders/9).
 
-# Conditions
+## Conditions
 
 Generally, conditions are fully pre-coordinated concepts of the Condition domain, combining different attributes such as signs, symptoms, cause, severity, temporal context (acute or chronic), pathological process, finding site etc. In cancer, conditions must be diagnosis concepts with two attributes only:
 
@@ -52,7 +52,7 @@ When cancers spread (metastasize), they can manifest in many different topograph
 
 For the correct representation of metastases see below.
 
-## Vocabularies
+### Vocabularies
 
 **-> Cancer conditions must be expressed in ICDO3 or SNOMED.**
 
@@ -93,13 +93,13 @@ ICDO3 also contains one-legged or shallow concepts. The one-legged have concept 
 </tr>
 </table>
 
-# Observations
+## Observations
 
 Observations have no special relevance to cancer, except that they contain concepts denoting histology and topography (see above).
 
 Topography of cancers are often defined from surgical specimen, which can be recorded in the SPECIMEN table. For recording topography information, do not use this mechanism.
 
-## Vocabularies
+### Vocabularies
 
 **-> Histology and Topography concepts must be recorded in the SNOMED or ICDO3 vocabularies.**
 
@@ -124,7 +124,7 @@ Histology concepts have domain "Observation" and concept classes "Morph Abnormal
 </tr>
 </table>
 
-# Measurements
+## Measurements
 
 Cancers are not a single disease. They are very different with respect to prognosis, treatment and outcomes, which all depend on their attributes called "cancer modifiers". These must be recorded in the MEASUREMENT table.
 
@@ -132,7 +132,7 @@ Cancer modifiers are often documented during diagnostic processes (such as imagi
 
 **-> A link between a cancer modifier and its primary condition record is optional.**
 
-# Metastases
+## Metastases
 
 Metastasis refers to the spread of cancer; once it is discovered, it becomes the main factor affecting both the treatment approach and disease prognosis. Metastases are also crucial in assessing response to treatment, since successful therapy should either shrink or eliminate them. Due to these two use cases, prior to initial detection metastasis records adhere to the Closed-World assumption - only positive findings are worth documenting, and the absence of records denotes no metastasis so far. Following detection, however, the Open-World assumption applies, requiring explicit documentation of negative findings.
 
@@ -144,7 +144,7 @@ Metastases can be recorded as specific concepts, or as part of a stage (see belo
 
 Only use information from the source data.
 
-## Vocabularies
+### Vocabularies
 
 **-> Metastases must be recorded in the Cancer Modifier vocabulary.**
 
@@ -175,7 +175,7 @@ They all have concept class "Metastasis". Typically, they are called "Metastasis
 </tr>
 </table>
 
-# Stages and Grades
+## Stages and Grades
 
 Cancer staging is the system used to describe the growth and spread to lymph nodes or distant organs, determining prognosis and guides treatment. Cancer grades are histopathologic categories of the degree of cellular differentiation and proliferative activity, determined primarily by microscopic evaluation of tumor architecture, cytologic atypia, and mitotic index.
 
@@ -195,7 +195,7 @@ Grades are also published by the AJCC/UICC and other professional organizations.
 
 Only use information from the source.
 
-## Vocabularies
+### Vocabularies
 
 **-> Stages and Grades must be recorded in the Cancer Modifier vocabulary.**
 
@@ -240,7 +240,7 @@ Each of them forms their own hierarchy. For example, the AJCC/UICC goes from anc
 </tr>
 </table>
 
-# Nodes
+## Nodes
 
 Lymph node involvement is another predictor of cancer prognosis and a potential factor in determining treatment choice. Similarly to metastases, the detection of an affected lymph node means the disease has begun to spread beyond the primary tumor. And like metastases (see above), cancerous lymph node lesions can be used to assess response to cancer treatment. Therefore, the same rules apply to nodes:
 
@@ -250,7 +250,7 @@ Lymph node involvement is another predictor of cancer prognosis and a potential 
 
 Only use information from the source data.
 
-## Vocabularies
+### Vocabularies
 
 **-> Nodes must be recorded in the Cancer Modifier vocabulary.**
 
@@ -280,7 +280,7 @@ They all have concept class "Nodes". Typically, they contain a topography follow
 </tr>
 </table>
 
-# Dimensions
+## Dimensions
 
 The size or dimension of tumor lesions is a predictor of prognosis and treatment strategy because larger tumors are more likely to have spread, to be biologically more aggressive, and to require more intensive therapy. It is also used to track the effect of treatment to shrink tumors.
 
@@ -294,7 +294,7 @@ This is despite the fact that there are Dimension concept for those. The size of
 
 Only use information from the source data.
 
-## Vocabularies
+### Vocabularies
 
 **-> Tumor dimensions must be recorded in the Cancer Modifier vocabulary.**
 
@@ -324,7 +324,7 @@ They all have concept class "Dimension". Of the many concepts, which are all der
 </tr>
 </table>
 
-# Genomic Biomarkers
+## Genomic Biomarkers
 
 Cancer is driven by molecular changes, including DNA, RNA and protein mutations, altered DNA structure, RNA and protein expression, and chromosomal variants, all of which are increasingly important for diagnosis and management of cancer. Both driver (oncogenic) and passenger (non-functional) somatic mutations occur in affected cells, so this guide focuses on somatic mutations. Germ-line mutations also increase cancer risk and are managed similarly to somatic mutations.
 
@@ -354,7 +354,7 @@ Somatic biomarkers are detected in cancer specimens (biopsies or surgical materi
 
 Intermediate analytes like clones generated from specimen during the detection process are also not captured. Also, complex situation with bone marrow transplants introducing new variants are not covered.
 
-## Vocabularies
+### Vocabularies
 
 **-> Genomic Biomarkers must be recorded in the OMOP Genomic vocabulary.**
 
@@ -392,6 +392,8 @@ If you believe there is a variant well established as cancer related in your dat
 
 <img src="media/image1.png" style="width:6.33264in;height:2.93681in" />OMOP Genomic concepts are organized in a hierarchical structure:
 
+![](image1.png)
+
 <table>
 <tr>
 <td>
@@ -422,7 +424,7 @@ If you believe there is a variant well established as cancer related in your dat
 </tr>
 </table>
 
-# Other Cancer Modifiers
+## Other Cancer Modifiers
 
 There are a few more Cancer Modifiers, who are not often used in RWE use cases. All of this information is usually provided with pathology lab reports.
 
@@ -434,7 +436,7 @@ There are a few more Cancer Modifiers, who are not often used in RWE use cases. 
 
 - Margin: These specify the topography and the content of the surgical resection margins, typically having been assessed during cancer surgery.
 
-## Vocabularies
+### Vocabularies
 
 **-> All other Cancer Modifiers must be recorded in the Cancer Modifier vocabulary.**
 
@@ -462,7 +464,7 @@ Use concepts with the concept classes "Extension/Invasion", "Histopathology", "T
 </tr>
 </table>
 
-# Procedures, including Drug Treatments
+## Procedures, including Drug Treatments
 
 Procedures are records of activities or processes ordered by, or carried out by, a healthcare provider on the patient with a diagnostic or therapeutic purpose.
 
@@ -486,7 +488,7 @@ There are several therapeutic procedures, or treatments, in cancer:
 
 **-> Treatments administered as part of clinical trials without detail must be recorded as Procedures.**
 
-## Vocabularies
+### Vocabularies
 
 **-> Procedures must be recorded using concepts of the "Procedure" domain, which can come from a variety of vocabularies.**
 
@@ -508,13 +510,13 @@ The only exception is [Clinical drug trial](https://athena.ohdsi.org/search-term
 </tr>
 </table>
 
-# Observation Periods
+## Observation Periods
 
 The rules for Observation Periods do not differ from the general OMOP CDM specifications. The Observation Period defines the span of time during which events are recorded and, more importantly, the absence of records indicates that nothing occurred. However, often time cancer data contain death information from different sources than the rest of the patient history, and when that happens often at a much later time.
 
 **-> Observation Periods must not be artificially extended until the time of death.**
 
-# Episodes
+## Episodes
 
 Episodes aggregate lower-level clinical events (Conditions, Drug Exposures, Procedures, Device Exposures) into a higher-level abstraction representing clinically and analytically relevant disease phases, outcomes, and treatments. There are four types of Episodes
 
@@ -528,13 +530,13 @@ Episodes aggregate lower-level clinical events (Conditions, Drug Exposures, Proc
 
 Since Episodes refer to and are sometimes derived from Condition, Drug Exposure and Procedure data, they are best written after all other OMOP tables are completed.
 
-## Vocabularies
+### Vocabularies
 
 **-> Episodes must be recorded in the Episode vocabulary.**
 
 Each concept class corresponds to the above four types, with altogether 14 concepts.
 
-# Disease Episodes
+## Disease Episodes
 
 This is the time interval that spans all events related to a cancer. It starts at the day of the first cancer condition record and ends with the complete healing or the death of the patient. The Disease Episode is the parent for the other Disease (Disease Extent, Disease Dynamic) and Treatment Episodes.
 
@@ -559,7 +561,7 @@ This is the time interval that spans all events related to a cancer. It starts a
 </tr>
 </table>
 
-# Disease Dynamic Episodes
+## Disease Dynamic Episodes
 
 Disease Dynamic Episodes refer to time frames during which a patient's cancer status remains consistent, outlining the course of the disease. A complete remission is stated either immediately after a curative surgery or following radiation or drug treatments, upon records of resolved metastases or node involvement and absent biomarker levels. If remission is only partial, it's noted accordingly through metastasis or node events reduced in their dimension, or a decrease in the biomarker level. If the changes are inconclusive a mere remission is stated. If there are no signs of change, or if metastases, nodes, and biomarkers show no improvement, the disease is classified as stable. Progression is marked by events such as new or growing metastases or node involvement, a new tumor invasion, rising biomarker levels on lab tests, complications, or the initiation of another treatment.
 
@@ -587,7 +589,7 @@ Disease Dynamic Episodes refer to time frames during which a patient's cancer st
 </tr>
 </table>
 
-# Disease Extent Episodes
+## Disease Extent Episodes
 
 Disease Extent Episodes refer to how widely cancer has spread. Like Disease Dynamic Episodes, they should be sourced directly from the source or abstractions. Typically, Extent Episodes progress from Confined to Invasive and/or Metastatic, and this process is irreversible. An Invasive Disease Episode begins when there is evidence of invasion or extension outside the primary organ, involvement of a local lymph node, or staging/grading that suggests an invasive disease. Metastatic Disease Episodes begin when a metastasis is detected, a distant lymph node is involved, or staging/grading indicates metastatic disease. If neither invasive nor metastatic indicators are present, or cancer modifiers suggest no evidence of invasion, metastases or lymph node involvement, or the diagnosis is an in-situ Condition, the Disease Episode is considered Confined.
 
@@ -615,7 +617,7 @@ Disease Extent Episodes refer to how widely cancer has spread. Like Disease Dyna
 </tr>
 </table>
 
-# Treatment Episodes
+## Treatment Episodes
 
 Cancer treatment consists of a toolbox of very different strategies that can be combined depending on the cancer, stage, biology, and the patient's goals. The major categories are cancer surgery, radiotherapy and drug therapy.
 
@@ -650,29 +652,29 @@ Some data have information about actual administrations of regimens, others have
 </tr>
 </table>
 
-# Data Sources
+## Data Sources
 
 Various sources contribute to the generation of real-world cancer data, each presenting distinct advantages and limitations. No single source offers comprehensive coverage of all aspects of cancer patients' disease history or associated risk factors. Therefore, an optimal approach for cancer research involves aggregating multiple data sources for each patient.
 
 Since data can come from different sources, which carry a different level of detail and reliability, choosing the [Type Concepts](https://athena.ohdsi.org/search-terms/terms?domain=Type+Concept&standardConcept=Standard) will preserve this provenance.
 
-## General EHR
+### General EHR
 
 Electronic Health Record (EHR) data comprise both structured and unstructured elements. Structured components are primarily designed to collect information pertinent to billing, whereas unstructured texts, such as discharge summaries, imaging reports, and pathology findings, provide more in-depth clinical details. Due to the challenges involved in extracting data from unstructured records, most EHR databases have limited depth of clinical information. For instance, diagnoses are often coded using ICD-10, which lacks specificity regarding histology ("shallow conditions") and cancer modifiers such as stage, grade, metastasis, and lymph node involvement. However, EHRs generally deliver robust longitudinal data concerning treatments and their outcomes, although they often do not adequately capture complex treatment regimens.
 
 Records obtained from EHR systems should be labeled with the most detailed Type Concept possible: [EHR note](https://athena.ohdsi.org/search-terms/terms/32831), [EHR order](https://athena.ohdsi.org/search-terms/terms/32833), [EHR prescription](https://athena.ohdsi.org/search-terms/terms/32838), [EHR administration record](https://athena.ohdsi.org/search-terms/terms/32818), [EHR admission note](https://athena.ohdsi.org/search-terms/terms/32819), [EHR ancillary report](https://athena.ohdsi.org/search-terms/terms/32820), [EHR billing record](https://athena.ohdsi.org/search-terms/terms/32821), [EHR chief complaint](https://athena.ohdsi.org/search-terms/terms/32822), [EHR discharge record](https://athena.ohdsi.org/search-terms/terms/32823), [EHR discharge summary](https://athena.ohdsi.org/search-terms/terms/32824), [EHR dispensing record](https://athena.ohdsi.org/search-terms/terms/32825), [EHR encounter record](https://athena.ohdsi.org/search-terms/terms/32827), [EHR episode record](https://athena.ohdsi.org/search-terms/terms/32828), [EHR inpatient note](https://athena.ohdsi.org/search-terms/terms/32829), [EHR medication list](https://athena.ohdsi.org/search-terms/terms/32830), [EHR nursing report](https://athena.ohdsi.org/search-terms/terms/32832), [EHR outpatient note](https://athena.ohdsi.org/search-terms/terms/32834), [EHR physical examination](https://athena.ohdsi.org/search-terms/terms/32836), [EHR problem list](https://athena.ohdsi.org/search-terms/terms/32840), [EHR referral record](https://athena.ohdsi.org/search-terms/terms/32842), [EHR emergency room note](https://athena.ohdsi.org/search-terms/terms/32826) or [EHR prescription issue record](https://athena.ohdsi.org/search-terms/terms/32839), and if these don't fit simply [EHR](https://athena.ohdsi.org/search-terms/terms/32817). Lab reports should be labeled [Lab](https://athena.ohdsi.org/search-terms/terms/32856). Data from the pathology lab should go under [EHR Pathology report](https://athena.ohdsi.org/search-terms/terms/32835), while imaging results under [EHR radiology report](https://athena.ohdsi.org/search-terms/terms/32841). Regimens derived from Drug Exposure or Procedure data should be tagged as [Standard algorithm from EHR](https://athena.ohdsi.org/search-terms/terms/32882). Data extracted from unstructured notes should be identified as [NLP](https://athena.ohdsi.org/search-terms/terms/32858).
 
-## Cancer EHR
+### Cancer EHR
 
 Cancer-specific EHR systems typically supplement standard institutional EHR platforms. These additions can offer more comprehensive diagnostic details and detailed regimen planning information tailored to oncology patients.
 
 Type Concepts should be used equivalently to general EHR-derived records. Treatment plans should be labeled [EHR planned dispensing record](https://athena.ohdsi.org/search-terms/terms/32837).
 
-## Specialty Systems in Healthcare
+### Specialty Systems in Healthcare
 
 Radiology and pathology departments often use their own specialized systems, which contain comprehensive details about imaging procedures (including both technical specifications and results) as well as information on pathology procedures. Because these systems are not standardized, integrating them into a common framework like the OMOP CDM is challenging.
 
-## Tumor Registries
+### Tumor Registries
 
 Tumor registries are widely established in numerous countries and compile abstracted information, meaning data is collected, summarized, and standardized by trained abstractors for each individual case. Such registries tend to maintain high-quality standards for coding diagnoses, cancer modifiers, certain risk factors, and screening procedures. Nonetheless, the registry format is often intricate and subject to frequent changes, posing challenges for longitudinal analytics. Additionally, registries generally cease data collection following initial diagnosis and commencement of treatment, which complicates long-term follow-up and outcome studies.
 
@@ -680,13 +682,13 @@ Tumor Registries data are often a mixture of facts about the patients and admini
 
 The Type Concept for Tumor Registries is [Registry](https://athena.ohdsi.org/search-terms/terms/32879).
 
-## Death Certificates and Death Index Files
+### Death Certificates and Death Index Files
 
 Death certificates are standardized legal documents. The information relevant for placing them into Real-World data are demographic information, date and time of death, place of death (e.g., hospital, home, hospice, nursing facility) and cause of death, often structured as immediate cause, underlying cause and contributing conditions. Some government institutions collect these centrally and make them available in Death Index Files, that could be linked to the patients through identifying information.
 
 The Type Concept for these data is [Death Certificate](https://athena.ohdsi.org/search-terms/terms/32815) (if obtained individually) or [US Social Security Death Master File](https://athena.ohdsi.org/search-terms/terms/32885) for the large collections.
 
-## NGS Sequencing Pipelines
+### NGS Sequencing Pipelines
 
 Next Generation Sequencing (NGS) pipelines is a sequence of automated data processing steps that transform raw sequencing data into clinically interpretable genetic variants. The pipelines can be homegrown or commercial products.
 
@@ -696,14 +698,14 @@ Most of this information is irrelevant for OMOP, and you only need to capture th
 
 There are currently no Type Concepts for these data.
 
-## Molecular Labs
+### Molecular Labs
 
 A range of laboratory methods can produce molecular biomarker data for patients, including karyotyping, FISH, copy number variant (CNV) calling from NGS, peptide sequencing, RT-PCR, microarrays, antibody assays, and immunohistochemistry. Some of these techniques are also used in pathology laboratories and may appear within pathology reports. Because the structure, output, and clinical context of these methods vary widely, the ETL process for molecular data is highly dependent on the specific source and lacks a unified standard approach.
 
 There are no Type Concepts for these data.
 
-## Molecular Diagnostics Providers
+### Molecular Diagnostics Providers
 
 These are commercial vendors that provide data on somatic variants (SNVs, indels, copy-number changes, selected structural variants/fusions), tumor mutational burden or microsatellite instability (MSI). These data are paired with gene-level and pathway-level summaries of the findings and clinical interpretations to their pathogenic or prognostic impact and potential clinical actions. These data are typically provided as PDF, JSON or XML files, and need to be parsed to become input for ETL processes.
 
-There are no Type Concepts for these data. 
+There are no Type Concepts for these data.
