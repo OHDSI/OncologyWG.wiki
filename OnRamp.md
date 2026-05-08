@@ -1,66 +1,116 @@
-# Difference between ETLing general patient and cancer data?
-Oncology is a branch of medicine that focuses on cancer, or malignant neoplasm, which is a disease in which some of the body's cells grow uncontrollably and can spread to other parts of the body.
+# ETLer
 
-**→ This guideline does not apply to benign tumors (those which do not invade other tissue or spread) or borderline tumors.**
+## Purpose of this document
 
-While the OMOP CDM aims to model the whole patient experience during illness and interactions with the healthcare system, studying cancer demands an even higher level of standardization, including:
--   Accurate cancer diagnoses
--   Disease progression (disease dynamic attributes)
--   Diagnostic findings
--   Specific cancer treatments
--   Treatment outcomes
-While not part of cancer data directly, risk factors and comorbidities are also essential for cancer research and require a high quality of capture.
+The process of converting data to the OMOP CDM is thoroughly outlined in `book.ohdsi.org` and precise instructions are given at `ohdsi.github.io/CommonDataModel`. While all standard rules still apply to cancer data, there are several additional instructions and conventions to be followed to ensure high-quality cancer real world data (RWD).
 
 <table>
-  <tr>
-    <td>
-
-<h2>ETL guideline for Conditions</h2>
-
-<p>
-When writing <code>CONDITION_OCCURRENCE</code> records, you will come across the following mapping scenarios for the <code>condition_concept_id</code> field:
-</p>
-
-<p><strong>1. Map to cancer condition</strong></p>
-  <p>
-    If your data have source codes or unstructured free text fields, try mapping them to proper cancer conditions (those with histology and topography) before reverting to one-legged or shallow concepts.
-  </p>
-  <p>
-    If you must choose between a malignant and a primary malignant concept of the same histology and topography, pick the malignant and ignore the primary malignant version.
-  </p>
-  <p>
-    If different records of the same cancer contain concepts of different granularity depth (e.g. sometimes “Acinar cell carcinoma of body of pancreas” and sometimes “Malignant tumor of pancreas”), do not try to harmonize them.
-  </p>
-
-
-<p><strong>2. Combine histology and topography concepts to proper cancer condition</strong></p>
-    In many source data, histology and topography records are provided separately and no proper cancer diagnosis is given.
-</p>
-<ul>
-  <li>
-    If you have ICDO3 histology and topography records only, concatenate their concept codes with a dash and look up the resulting condition concept (e.g. <em>8550/3</em> + <em>C25.1</em> → <em>8550/3-C25.1</em>).
-  </li>
-  <li>
-    If ICDO3 condition concepts contain a <code>NULL</code> concept code, extract the histology or topography component and combine as above.
-  </li>
-  <li>
-    If you have mixed SNOMED and ICDO3 concepts (or SNOMED only), use the provided combination table.
-  </li>
-  <li>
-    If no valid concept can be found, the combination is not valid and nothing should be written out.
-  </li>
-</ul>
-
-<p><strong>3. Split extra attributes beyond histology and topography</strong></p>
-  <p>
-    Source conditions may contain attributes beyond histology and topography (e.g. therapy-associated, recurrence, comorbid conditions).
-  </p>
-  <p>
-    These attributes must be split off and written as Cancer Modifiers, Episodes, or other Conditions.
-  </p>
-  <p>
-    Only the proper cancer condition should be recorded in <code>CONDITION_OCCURRENCE</code>.
-  </p>
-    </td>
-  </tr>
+<tr>
+<td>
+This document provides a summary of these standards for the ETL developer.
+</td>
+</tr>
 </table>
+
+A corresponding guide exists for researchers.
+
+---
+
+## Difference between ETLing general patient and cancer data
+
+Oncology is a branch of medicine that focuses on cancer, or malignant neoplasm, which is a disease in which some of the bodyΓÇÖs cells grow uncontrollably and can spread to other parts of the body.
+
+<table>
+<tr>
+<td>
+This guideline does not apply to benign tumors (those which do not invade other tissue or spread) or borderline tumors.
+</td>
+</tr>
+</table>
+
+While the OMOP CDM aims to model the whole patient experience during illness and interactions with the healthcare system, studying cancer demands an even higher level of standardization, including:
+
+- Accurate cancer diagnoses
+- Disease progression (disease dynamic attributes)
+- Diagnostic findings
+- Specific cancer treatments
+- Treatment outcomes
+
+While not part of cancer data directly, risk factors and comorbidities are also essential for cancer research and require a high quality of capture.
+
+The first part of this document explains how you should represent data in the OMOP CDM, serving as a guide to the target model. The second part covers some common situations found in source data.
+
+---
+
+## General instructions
+
+This guide builds on the general instructions of how to build an OMOP CDM Version 5.4, and all rules apply. But you must make special additional considerations for the `CONDITION_OCCURRENCE`, `MEASUREMENT`, `PROCEDURE_OCCURRENCE` and `EPISODE` tables.
+
+For each table, only fields requiring further attention are discussed. Do not interpret that any fields not discussed in this guide can be omitted from the model.
+
+<table>
+<tr>
+<td>
+Cancer is a dynamic disease, but relevant time frames are days, weeks and months, not minutes and hours. Therefore, fill the generic datetime with the equivalent of date fields.
+</td>
+</tr>
+</table>
+
+Type Concepts are discussed in Section Data Sources. Generally, refrain from writing records with flavors of NULL (e.g. "N/A", "Not recorded", "Unknown"). If you are not sure about a particular record contact `oncology@ohdsi.org` or inquire through a post in the OHDSI Forum.
+
+---
+
+## Conditions
+
+Generally, conditions are fully pre-coordinated concepts of the Condition domain, combining different attributes such as signs, symptoms, cause, severity, temporal context (acute or chronic), pathological process, finding site etc.
+
+<table>
+<tr>
+<td>
+Conditions are precoordinated combinations of histology and primary topography.
+</td>
+</tr>
+</table>
+
+Histology is also called "morphology", and topography is also called "finding site" or "topology".
+
+<table>
+<tr>
+<td>
+Not all combinations of histology and topography are biologically possible.
+</td>
+</tr>
+</table>
+
+When cancers spread (metastasize), they can manifest in many different topographies, usually called metastases or secondary malignant neoplasms.
+
+<table>
+<tr>
+<td>
+Condition topographies are only those of the primary cancer.
+</td>
+</tr>
+</table>
+
+For the correct representation of metastases see below.
+
+---
+
+## Notes on GitHub compatibility
+
+The emphasis boxes in the original Word document were converted from single-cell tables into raw HTML blocks because GitHub Markdown does not support bordered callout boxes natively.
+
+The following pattern is used consistently throughout the document:
+
+```html
+<table>
+<tr>
+<td>
+Important guidance text.
+</td>
+</tr>
+</table>
+```
+
+This renders correctly in GitHub while preserving the semantic emphasis of the original Word formatting.
+ 
