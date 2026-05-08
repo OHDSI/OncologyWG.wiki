@@ -4,7 +4,7 @@ The process of converting data to the OMOP CDM is thoroughly outlined in [book.o
 
 **-> This document provides a summary of these standards for the ETL developer.**
 
-A corresponding guide exists for researchers \<ref to Researcher onramp\>.
+A corresponding guide exists for researchers: [Instructions for Analysts](https://github.com/OHDSI/OncologyWG/wiki/RWE-Oncology)>.
 
 ## Difference between ETLing general patient and cancer data.
 
