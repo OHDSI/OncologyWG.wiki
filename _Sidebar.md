@@ -4,43 +4,28 @@
 
 [Subgroups & Meeting Schedule](Home#subgroups--meeting-schedule)
 
-[Roadmap](Home#Roadmap)
+### Documentation
 
-[Oncology Working Group Publications/Presentation](Home#Oncology-Working-Group-Publications-Presentation)
+[Overview](https://github.com/OHDSI/OncologyWG/wiki/OverviewOncology)
 
 [Instructions for ETLers](https://github.com/OHDSI/OncologyWG/wiki/OnRamp)
 
-### OMOP Oncology Conventions
-
-[Installation](Oncology-CDM-Extension-Installation)
-
-Data Model
-  * [Cancer Models Representation](Cancer-Models-Representation)
-  * [EPISODE](EPISODE)
-  * [EPISODE_EVENT](EPISODE_EVENT)
-  * [MEASUREMENT](MEASUREMENT)
-  * [CONCEPT_NUMERIC](CONCEPT_NUMERIC)
-  * [Disease Episode Model](Disease-Episode-Representation-Model)
-  
-
-Vocabularies
- - [ICD-O](ICD-O)
- - [NAACCR](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:NAACCR)
- - [HemOnc](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:HemOnc)
- - [_CAP_](CAP)
- - [Genomic Vocabulary](https://github.com/OHDSI/OncologyWG/wiki/Genomic-Vocabulary)
- - [Nebraska Lexicon](https://github.com/OHDSI/OncologyWG/wiki/Nebraska-Lexicon)
-
-
-### Genomic Data Model
-
-OMOP Model
-  - [Mapping of Genomic Data to MEASUREMENT Table](Mapping-of-Genomic-Data)
-
-
+[Instructions for Analysts](https://github.com/OHDSI/OncologyWG/wiki/RWE-Oncology)
 
 ### ETL
- * [Populating the OMOP Oncology Extension](Populating-the-OMOP-Oncology-Extension)
+
+[Latest Vocabularies](https://oncology.ohdsi.org/vocabularies/)
+
+[ETL Support scripts](https://oncology.ohdsi.org/script-download/)
+
+[Readiness queries](https://github.com/OHDSI/OncologyWG/wiki/OverviewOncology)
+
+[Quality Reports](https://oncology.ohdsi.org/result-file-upload/)
+
+[Quality Certificates](https://oncology.ohdsi.org/result-file-upload/)
+
+
+
  * NAACCR Tumor Registry
    * [Walkthrough](NAACCR-ETL-Walkthrough) 
     * [Clinical Events](naaccr-crosswalk#Crosswalk-between-NAACCR-and-OMOP)
