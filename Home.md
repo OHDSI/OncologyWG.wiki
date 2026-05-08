@@ -16,7 +16,7 @@ Group|schedule
 |Outreach/Research|Second Tue 3PM EST & Fourth Wednesday 9AM EST
 |Genomic|Second & Fourth Tue 9AM EST
 
-###   Oncology Working Group Publications/Presentation
+###   Oncology Working Group Presentation
 
 [2020 OHDSI Symposium - Oncology Tutorial](https://github.com/OHDSI/OncologyWG/wiki/Oncology-Tutorial)
 
