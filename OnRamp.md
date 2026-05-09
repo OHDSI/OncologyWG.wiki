@@ -379,7 +379,7 @@ If you believe there is a variant well established as cancer related in your dat
 
 <img width="1778" height="407" alt="genomic_hierarchy" src="https://github.com/user-attachments/assets/14ef564c-eb44-4a18-94f3-8cafb554fb99" />
 
-OMOP Genomic concepts are organized in a hierarchical structure:
+Figure 1: OMOP Genomic concepts are organized in a hierarchical structure.
 
 <table>
 <tr>
