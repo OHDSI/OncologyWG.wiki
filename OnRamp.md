@@ -15,13 +15,9 @@ Oncology is a branch of medicine that focuses on cancer, or malignant neoplasm, 
 While the OMOP CDM aims to model the whole patient experience during illness and interactions with the healthcare system, studying cancer demands an even higher level of standardization, including:
 
 - Accurate cancer diagnoses
-
 - Disease progression (disease dynamic attributes)
-
 - Diagnostic findings
-
 - Specific cancer treatments
-
 - Treatment outcomes
 
 While not part of cancer data directly, risk factors and comorbidities are also essential for cancer research and require a high quality of capture.
@@ -112,9 +108,9 @@ Histology concepts have domain "Observation" and concept classes "Morph Abnormal
 
 <p>In your source data, you will find histology or topography information:</p>
 <ul>
-<li><p>As a direct histology or topography record,</p></li>
-<li><p>As part of the cancer condition record,</p></li>
-<li><p>Inside some unstructured text containing a surgery, imaging or pathology report.</p></li>
+<li>As a direct histology or topography record,</li>
+<li>As part of the cancer condition record,</li>
+<li>Inside some unstructured text containing a surgery, imaging or pathology report.</li>
 </ul>
 <p><strong>-> Do not derive histology and topography information from Cancer Condition records in the source</strong></p>
 <p>However, if you have this information in the source duplication with Condition is no problem.</p>
@@ -157,10 +153,10 @@ They all have concept class "Metastasis". Typically, they are called "Metastasis
 
 <p>In your source data, you will find metastasis information:</p>
 <ul>
-<li><p>As a direct metastasis record,</p></li>
-<li><p>As a separate diagnosis record, typically starting with "Secondary malignant neoplasm of â€¦",</p></li>
-<li><p>Inside some unstructured text containing a surgery, imaging or pathology report,</p></li>
-<li><p>As part of a complex cancer diagnosis. You will have to split this into the proper cancer diagnosis with histology and topography (see above), and the metastatic status. For example, diagnoses could be defined as "Metastatic adenocarcinoma of the lung" or "Adenocarcinoma of the lung with metastasis to the bone".</p></li>
+<li>As a direct metastasis record,</li>
+<li>As a separate diagnosis record, typically starting with "Secondary malignant neoplasm of ...",</li>
+<li>Inside some unstructured text containing a surgery, imaging or pathology report,</li>
+<li>As part of a complex cancer diagnosis. You will have to split this into the proper cancer diagnosis with histology and topography (see above), and the metastatic status. For example, diagnoses could be defined as "Metastatic adenocarcinoma of the lung" or "Adenocarcinoma of the lung with metastasis to the bone".</li>
 </ul>
 <p>Create Metastasis records as following:</p>
 <ul>
@@ -182,9 +178,7 @@ Cancer staging is the system used to describe the growth and spread to lymph nod
 There are three types of stages:
 
 - Main cancer stages I-IV by the AJCC/UICC, SEER, and CoC
-
 - The TNM system with T (tumor size), N (affected lymph nodes) and M (metastasis), also by the AJCC and UICC
-
 - Cancer type specific stages, like the Lugano system for lymphomas and the FIGO staging for gynecological cancers
 
 AJCC and UICC stages are regularly published as versions.
@@ -204,13 +198,9 @@ There are concepts for most generally used Stage or Grade systems available: AJC
 All these concepts have concept class "Staging/Grading". They are **fully pre-coordinated** from up to five components, forming a hierarchy going from fewer to more components:
 
 - Name of the Staging/Grading system (usually the publishing organization)
-
 - Version or year (FIGO)
-
 - Determination by a clinical or pathological assessment
-
 - In case of the TNM system one of the three subcategories T, N or M
-
 - Value of the stage
 
 Each of them forms their own hierarchy. For example, the AJCC/UICC goes from ancestor [AJCC/UICC finding](https://athena.ohdsi.org/search-terms/terms/734320) to leaves [AJCC/UICC 6th clinical Stage 1A1](https://athena.ohdsi.org/search-terms/terms/1634814) (main cancer staging system) or [AJCC/UICC 6th clinical M1b Category](https://athena.ohdsi.org/search-terms/terms/1634442) (TNM system). Ancestor [FIGO finding](https://athena.ohdsi.org/search-terms/terms/734316) has descendants [FIGO Stage 4](https://athena.ohdsi.org/search-terms/terms/1634306) or [FIGO grade 1](https://athena.ohdsi.org/search-terms/terms/1635317).
@@ -222,9 +212,9 @@ Each of them forms their own hierarchy. For example, the AJCC/UICC goes from anc
 
 <p>In your source data, you will find stage/grade information:</p>
 <ul>
-<li><p>As a direct stage or grade record,</p></li>
-<li><p>Inside some unstructured text containing a surgery, imaging or pathology report,</p></li>
-<li><p>As part of a complex cancer diagnosis. You will have to split this into the proper cancer diagnosis with histology and topography (see above), and the stage or grade. For example, a diagnosis could be given as "Stage 4b adenocarcinoma of the lung".</p></li>
+<li>As a direct stage or grade record,</li>
+<li>Inside some unstructured text containing a surgery, imaging or pathology report,</li>
+<li>As part of a complex cancer diagnosis. You will have to split this into the proper cancer diagnosis with histology and topography (see above), and the stage or grade. For example, a diagnosis could be given as "Stage 4b adenocarcinoma of the lung".</li>
 </ul>
 <p>Create Stage/Grade records as following:</p>
 <ul>
@@ -263,9 +253,9 @@ They all have concept class "Nodes". Typically, they contain a topography follow
 
 <p>In your source data, you will find node information:</p>
 <ul>
-<li><p>As a direct node record,</p></li>
-<li><p>Inside some unstructured text containing a surgery, imaging or pathology report,</p></li>
-<li><p>As part of a complex cancer diagnosis. You will have to split this into the proper cancer diagnosis with histology and topography (see above), and the node status. For example, diagnoses could be defined as "Squamous cell carcinoma involving inguinal lymph nodes".</p></li>
+<li>As a direct node record,</li>
+<li>Inside some unstructured text containing a surgery, imaging or pathology report,</li>
+<li>As part of a complex cancer diagnosis. You will have to split this into the proper cancer diagnosis with histology and topography (see above), and the node status. For example, diagnoses could be defined as "Squamous cell carcinoma involving inguinal lymph nodes".</li>
 </ul>
 <p>Create Nodes records as following:</p>
 <ul>
@@ -307,8 +297,8 @@ They all have concept class "Dimension". Of the many concepts, which are all der
 
 <p>In your source data, you will find dimension information:</p>
 <ul>
-<li><p>As a direct record,</p></li>
-<li><p>Inside some unstructured text containing a surgery, imaging or pathology report.</p></li>
+<li>As a direct record,</li>
+<li>Inside some unstructured text containing a surgery, imaging or pathology report.</li>
 </ul>
 <p>Create Dimension records as following:</p>
 <ul>
@@ -373,11 +363,8 @@ Structural variants are karyotypes and microsatellite stability measurements. Th
 Gene DNA, RNA and Protein Variants are concepts that are attributable to a specific gene. If these are small mutations, they specify:
 
 - The modality (DNA, RNA, protein)
-
 - An identifier (accession number to one of the genetic databases) of a sequence (genome, chromosome, RNA/cDNA, protein)
-
 - The location inside the sequence
-
 - The definition of the mutation (insertion, deletion, substitution) and the affected bases or amino acids.
 
 Unspecific variants with no precise molecular specification are gene fusions, amplifications and deletions (partial or complete) and expression changes.
@@ -390,9 +377,9 @@ Gene Variants are catch-all concepts that denote any aberration in a gene irresp
 
 If you believe there is a variant well established as cancer related in your data but missing from OMOP Genomic, contact <oncology@ohdsi.org> or post it in the OHDSI Forum so it can be added.
 
-<img src="wiki-images/genomic_hierarchy.png" style="width:6.33264in;height:2.93681in" />OMOP Genomic concepts are organized in a hierarchical structure:
+<img width="1778" height="814" alt="genomic_hierarchy" src="https://github.com/user-attachments/assets/14ef564c-eb44-4a18-94f3-8cafb554fb99" />
 
-![](image1.png)
+OMOP Genomic concepts are organized in a hierarchical structure:
 
 <table>
 <tr>
@@ -429,9 +416,7 @@ If you believe there is a variant well established as cancer related in your dat
 There are a few more Cancer Modifiers, who are not often used in RWE use cases. All of this information is usually provided with pathology lab reports.
 
 - Extension/Invasion: Defines the local spread of the tumor, both inside an affected organ or into adjacent tissues or organs.
-
 - Histopattern: Specifies distinct patterns observed in the histological investigation of the tumor beyond the histology information provided through the histology component of the Condition records (see above). These tend to be specific for certain tumor types and can be relevant for prognosis.
-
 - Topography: These further specifies the precise anatomical structure affected by the tumor growth or its orientation beyond the topography information provided through the topography component of the Condition records (see above). These are specific for certain tumor types and can be relevant for prognosis.
 
 - Margin: These specify the topography and the content of the surgical resection margins, typically having been assessed during cancer surgery.
@@ -449,9 +434,9 @@ Use concepts with the concept classes "Extension/Invasion", "Histopathology", "T
 
 <p>In your source data, you will find this information:</p>
 <ul>
-<li><p>As a direct structured record,</p></li>
-<li><p>Inside some unstructured text containing a surgery, pathology report or discharge summary,</p></li>
-<li><p>As part of a complex cancer diagnosis. You will have to split this into the proper cancer diagnosis with histology and topography (see above), and this information.</p></li>
+<li>As a direct structured record,</li>
+<li>Inside some unstructured text containing a surgery, pathology report or discharge summary,</li>
+<li>As part of a complex cancer diagnosis. You will have to split this into the proper cancer diagnosis with histology and topography (see above), and this information.</li>
 </ul>
 <p>Create Cancer Modifier records as follows:</p>
 <ul>
@@ -521,11 +506,8 @@ The rules for Observation Periods do not differ from the general OMOP CDM specif
 Episodes aggregate lower-level clinical events (Conditions, Drug Exposures, Procedures, Device Exposures) into a higher-level abstraction representing clinically and analytically relevant disease phases, outcomes, and treatments. There are four types of Episodes
 
 - Disease Episodes
-
 - Disease Dynamic Episodes (Remission, Complete Remission, Partial Remission, Stable Disease, Progression)
-
 - Disease Extent Episodes (Metastatic, Invasive, Confined)
-
 - Treatment Episodes (Treatment Regimen, Treatment Cycle)
 
 Since Episodes refer to and are sometimes derived from Condition, Drug Exposure and Procedure data, they are best written after all other OMOP tables are completed.
