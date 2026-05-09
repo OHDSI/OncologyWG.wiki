@@ -96,7 +96,7 @@ Figure 2. Cancer Disease model
 
 Cancer treatment usually involves surgery or radiotherapy, or systemic therapies like chemotherapy, targeted therapy, and immunotherapy (2). These treatments often have complex dosing schedules, multiple agents, and repeated cycles (2). The cancer treatment model captures this complexity by tracking both composite Treatment Episodes and individual Drug Exposures or Procedures. This method allows the detailed representation of regimens, cycles, doses, and their sequence relative to other therapies. The HemOnc vocabulary in the OHDSI Standardized Vocabularies serves as the reference for regimens (2).
 
-#### Cancer episode model
+#### Cancer Episode model
 
 A cancer patient's journey typically follows a sequence of disease states and treatments such as diagnosis, remission, progression, and changes in therapy. We called these [Episodes](<https://github.com/OHDSI/OncologyWG/wiki/EPISODE),> defined as time intervals grouping together conditions, treatments, modifiers, visits, and other clinical events. This is supported by two tables predominantly used in oncology data:
 
