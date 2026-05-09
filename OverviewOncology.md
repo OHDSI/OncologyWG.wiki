@@ -70,7 +70,7 @@ Table 1. Inconsistent representation of lymph node involvement in CAP
 
 OHDSI's Solution
 
-The [OHDSI Oncology Workgroup](<https://github.com/OHDSI/OncologyWG/wiki)> is collecting [analytical use cases](<https://ohdsiorg.sharepoint.com/:f:/s/Workgroup-Oncology/EtmhooVBU-hLnRXjZAgL-5cBmnnjLdJrgDtjizAua9l-JA?e=QKFBHx)> from the community to identify needed data elements and guide priorities for vocabulary maintenance and convention development. As a result, the Workgroup created a comprehensive data modeling convention within the OMOP CDM (1), consisting of three core components:
+The [OHDSI Oncology Workgroup](https://github.com/OHDSI/OncologyWG/wiki) is collecting [analytical use cases](https://ohdsiorg.sharepoint.com/:f:/s/Workgroup-Oncology/EtmhooVBU-hLnRXjZAgL-5cBmnnjLdJrgDtjizAua9l-JA?e=QKFBHx) from the community to identify needed data elements and guide priorities for vocabulary maintenance and convention development. As a result, the Workgroup created a comprehensive data modeling convention within the OMOP CDM (1), consisting of three core components:
 
 -   Cancer disease model
 -   Cancer treatment model
@@ -84,7 +84,7 @@ To avoid this, the representation of cancer in OMOP is distributed across three 
 
 1.  **Cancer conditions** in OMOP are confined only to pre-coordinated combinations of type of cancer (histology) and the location of the cancer (topography), to be represented through SNOMED or ICD-O-3.
 
-2.  Attributes such as metastases, lymph nodes, biomarkers, margins, stages, and grades are included in the [**Cancer Modifiers**](<https://athena.ohdsi.org/search-terms/terms?vocabulary=Cancer+Modifier&page=1&pageSize=15&query=)> vocabulary. Document these attributes in the MEASUREMENT table and post-coordinate them with the corresponding CONDITION_OCCURRENCE record, provided that such a link is supported by the source data. Similarly, document somatic genomic variants in tumor tissue in the MEASUREMENT table using concepts from the [OMOP Genomic vocabulary](<https://athena.ohdsi.org/search-terms/terms?vocabulary=OMOP+Genomic&page=1&pageSize=15&query=)> \[cross link to chapter 7. Genomics Subchapter\].
+2.  Attributes such as metastases, lymph nodes, biomarkers, margins, stages, and grades are included in the [**Cancer Modifiers**](https://athena.ohdsi.org/search-terms/terms?vocabulary=Cancer+Modifier&page=1&pageSize=15&query=) vocabulary. Document these attributes in the MEASUREMENT table and post-coordinate them with the corresponding CONDITION_OCCURRENCE record, provided that such a link is supported by the source data. Similarly, document somatic genomic variants in tumor tissue in the MEASUREMENT table using concepts from the [OMOP Genomic vocabulary](https://athena.ohdsi.org/search-terms/terms?vocabulary=OMOP+Genomic&page=1&pageSize=15&query=) \[cross link to chapter 7. Genomics Subchapter\].
 
 <img width="730" height="292" alt="figure2" src="https://github.com/user-attachments/assets/7f3535f2-4ac2-42f6-97d0-4fe1e5799b37" />
 
@@ -98,11 +98,11 @@ Cancer treatment usually involves surgery or radiotherapy, or systemic therapies
 
 #### Cancer Episode model
 
-A cancer patient's journey typically follows a sequence of disease states and treatments such as diagnosis, remission, progression, and changes in therapy. We called these [Episodes](<https://github.com/OHDSI/OncologyWG/wiki/EPISODE),> defined as time intervals grouping together conditions, treatments, modifiers, visits, and other clinical events. This is supported by two tables predominantly used in oncology data:
+A cancer patient's journey typically follows a sequence of disease states and treatments such as diagnosis, remission, progression, and changes in therapy. We called these [Episodes](https://github.com/OHDSI/OncologyWG/wiki/EPISODE), defined as time intervals grouping together conditions, treatments, modifiers, visits, and other clinical events. This is supported by two tables predominantly used in oncology data:
 
--   The [EPISODE table](<https://ohdsi.github.io/CommonDataModel/cdm54.html#episode)> combines high level abstraction of the disease or treatment state with a specific cancer diagnosis or composite or individual treatment.
+-   The [EPISODE table](https://ohdsi.github.io/CommonDataModel/cdm54.html#episode) combines high level abstraction of the disease or treatment state with a specific cancer diagnosis or composite or individual treatment.
 
--   The [EPISODE_EVENT](<https://ohdsi.github.io/CommonDataModel/cdm54.html#episode_event)> table links individual clinical events such as records from the CONDITION_OCCURENCE, DRUG_EXPOUSRE, or PROCEDURE_OCCUREENCE tables to their corresponding episode, preserving both detail and structure.
+-   The [EPISODE_EVENT](https://ohdsi.github.io/CommonDataModel/cdm54.html#episode_event) table links individual clinical events such as records from the CONDITION_OCCURENCE, DRUG_EXPOUSRE, or PROCEDURE_OCCUREENCE tables to their corresponding episode, preserving both detail and structure.
 
 It is possible to nest Episodes. For instance, a disease episode can comprise various dynamic states like stable disease and subsequent progression. Similarly, a treatment episode may consist of multiple chemotherapy cycles.
 
@@ -114,7 +114,7 @@ There are three types of Disease Episodes:
 
 Treatment Episode captures structured therapeutic interventions, including chemotherapy regimens, surgery, or radiotherapy.
 
-Disease and Treatment Episodes are crucial for research but are often unstructured, except in tumor registries. Cancer episode derivation methods are improving, using rule-based and probabilistic approaches (3, 4). ARTEMIS detects treatment regimens from real-world data by comparing sequences of antineoplastic agents to standardized regimens in HemOnc. This method ensures scalable, accurate, and consistent identification of cancer treatments across various datasets (5).
+Disease and Treatment Episodes are crucial for research but are often unstructured, except in tumor registries. Cancer episode derivation methods are improving, using rule-based and probabilistic approaches (3, 4). [ARTEMIS](https://github.com/OHDSI/ARTEMIS) detects treatment regimens from real-world data by comparing sequences of antineoplastic agents to standardized regimens in HemOnc. This method ensures scalable, accurate, and consistent identification of cancer treatments across various datasets (5).
 
 ### References
 
