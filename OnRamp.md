@@ -377,7 +377,7 @@ Gene Variants are catch-all concepts that denote any aberration in a gene irresp
 
 If you believe there is a variant well established as cancer related in your data but missing from OMOP Genomic, contact <oncology@ohdsi.org> or post it in the OHDSI Forum so it can be added.
 
-<img width="1778" height="814" alt="genomic_hierarchy" src="https://github.com/user-attachments/assets/14ef564c-eb44-4a18-94f3-8cafb554fb99" />
+<img width="1778" height="407" alt="genomic_hierarchy" src="https://github.com/user-attachments/assets/14ef564c-eb44-4a18-94f3-8cafb554fb99" />
 
 OMOP Genomic concepts are organized in a hierarchical structure:
 
