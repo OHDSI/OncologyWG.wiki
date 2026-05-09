@@ -22,7 +22,6 @@ Consequently, obtaining Real-World Evidence (RWE) in oncology presents significa
 Figure 1 shows the representation of metastatic NSCLC in various terminologies. Some vocabularies do not differentiate between NSCLC and SCLC, others lack hierarchical relationships, and most cannot combine all the required attributes to define clinically relevant cohorts. Table 1 highlights the inconsistent and scattered representation of lymph node involvement in CAP and NAACCR.
 
 <img width="899" height="359" alt="figure1" src="https://github.com/user-attachments/assets/1ae615f8-7ba5-4750-8403-1a4c5ce8358f" />
-
 Figure 1. Inconsistent representation of metastatic NSCLC across terminologies
 
 <table>
@@ -52,16 +51,16 @@ Figure 1. Inconsistent representation of metastatic NSCLC across terminologies
 <tr class="even">
 <td>Lymph node size</td>
 <td><ul>
-<li><p>LN size</p></li>
-<li><p>Size of lymph nodes</p></li>
+<li>LN size</li>
+<li>Size of lymph nodes</li>
 </ul></td>
 </tr>
 <tr class="odd">
 <td>Laterality</td>
 <td><ul>
-<li><p>Laterality</p></li>
-<li><p>LN laterality</p></li>
-<li><p>Regional lymph nodes - laterality</p></li>
+<li>Laterality</li>
+<li>LN laterality</li>
+<li>Regional lymph nodes - laterality</li>
 </ul></td>
 </tr>
 </tbody>
@@ -87,8 +86,7 @@ To avoid this, the representation of cancer in OMOP is distributed across three 
 
 2.  Attributes such as metastases, lymph nodes, biomarkers, margins, stages, and grades are included in the [**Cancer Modifiers**](<https://athena.ohdsi.org/search-terms/terms?vocabulary=Cancer+Modifier&page=1&pageSize=15&query=)> vocabulary. Document these attributes in the MEASUREMENT table and post-coordinate them with the corresponding CONDITION_OCCURRENCE record, provided that such a link is supported by the source data. Similarly, document somatic genomic variants in tumor tissue in the MEASUREMENT table using concepts from the [OMOP Genomic vocabulary](<https://athena.ohdsi.org/search-terms/terms?vocabulary=OMOP+Genomic&page=1&pageSize=15&query=)> \[cross link to chapter 7. Genomics Subchapter\].
 
-> <img src="figure2.png" style="width:5.93794in;height:2.37518in" alt="Diagram Description automatically generated" />
-
+<img width="730" height="292" alt="figure2" src="https://github.com/user-attachments/assets/7f3535f2-4ac2-42f6-97d0-4fe1e5799b37" />
 Figure 2. Cancer Disease model
 
 3.  **Episodes:** See below.
