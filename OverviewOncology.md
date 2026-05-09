@@ -21,7 +21,7 @@ Consequently, obtaining Real-World Evidence (RWE) in oncology presents significa
 
 Figure 1 shows the representation of metastatic NSCLC in various terminologies. Some vocabularies do not differentiate between NSCLC and SCLC, others lack hierarchical relationships, and most cannot combine all the required attributes to define clinically relevant cohorts. Table 1 highlights the inconsistent and scattered representation of lymph node involvement in CAP and NAACCR.
 
-<img src="media/image1.png" style="width:6.5in;height:2.59583in" alt="A diagram of a cancer patient AI-generated content may be incorrect." />
+<img src="figure1.png" style="width:6.5in;height:2.59583in" alt="A diagram of a cancer patient." />
 
 Figure 1. Inconsistent representation of metastatic NSCLC across terminologies
 
@@ -87,7 +87,7 @@ To avoid this, the representation of cancer in OMOP is distributed across three 
 
 2.  Attributes such as metastases, lymph nodes, biomarkers, margins, stages, and grades are included in the [**Cancer Modifiers**](<https://athena.ohdsi.org/search-terms/terms?vocabulary=Cancer+Modifier&page=1&pageSize=15&query=)> vocabulary. Document these attributes in the MEASUREMENT table and post-coordinate them with the corresponding CONDITION_OCCURRENCE record, provided that such a link is supported by the source data. Similarly, document somatic genomic variants in tumor tissue in the MEASUREMENT table using concepts from the [OMOP Genomic vocabulary](<https://athena.ohdsi.org/search-terms/terms?vocabulary=OMOP+Genomic&page=1&pageSize=15&query=)> \[cross link to chapter 7. Genomics Subchapter\].
 
-> <img src="media/image2.png" style="width:5.93794in;height:2.37518in" alt="Diagram Description automatically generated" />
+> <img src="figure2.png" style="width:5.93794in;height:2.37518in" alt="Diagram Description automatically generated" />
 
 Figure 2. Cancer Disease model
 
