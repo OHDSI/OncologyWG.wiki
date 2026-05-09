@@ -40,13 +40,13 @@ Figure 1. Inconsistent representation of metastatic NSCLC across terminologies
 <tr class="odd">
 <td>Lymph node involvement</td>
 <td><ul>
-<li><p>Nodal Status: para-aortic, mediastinal, pelvic, femora inguinal and distant (mediastinal, scalene)</p></li>
-<li><p>LN Status: femoral-inguinal, para-aortic, pelvic</p></li>
-<li><p>Clinical status of lymph node mets</p></li>
-<li><p>Clinical status of lymph nodes</p></li>
-<li><p>LN distant: mediastinal, scalene</p></li>
-<li><p>Adenopathy</p></li>
-<li><p>Nodal stations involved</p></li>
+<li>Nodal Status: para-aortic, mediastinal, pelvic, femora inguinal and distant (mediastinal, scalene)</li>
+<li>LN Status: femoral-inguinal, para-aortic, pelvic</li>
+<li>Clinical status of lymph node mets</li>
+<li>Clinical status of lymph nodes</li>
+<li>LN distant: mediastinal, scalene</li>
+<li>Adenopathy</li>
+<li>Nodal stations involved</li>
 </ul></td>
 </tr>
 <tr class="even">
