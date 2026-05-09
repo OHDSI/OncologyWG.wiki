@@ -21,7 +21,7 @@ Consequently, obtaining Real-World Evidence (RWE) in oncology presents significa
 
 Figure 1 shows the representation of metastatic NSCLC in various terminologies. Some vocabularies do not differentiate between NSCLC and SCLC, others lack hierarchical relationships, and most cannot combine all the required attributes to define clinically relevant cohorts. Table 1 highlights the inconsistent and scattered representation of lymph node involvement in CAP and NAACCR.
 
-<img src="https://githubusercontent.com/wiki/OHDSI/OncologyWG/figure1.png" width="900">
+<img src="https://raw.githubusercontent.com/wiki/OHDSI/OncologyWG/figure1.png" width="900">
 
 Figure 1. Inconsistent representation of metastatic NSCLC across terminologies
 
