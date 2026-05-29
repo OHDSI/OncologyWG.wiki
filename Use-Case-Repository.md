@@ -339,14 +339,9 @@ The chart below shows the **proportion of the 132 use cases that need each data 
 
 ### How to read this
 
-The green band — **Base Dx**, **Other Conditions**, **Lab tests**, **Drug treatments**, **Death** — is the foundational tier needed by more than half of all use cases. Anything we ship on the CDM side has to support these well.
+The color of each bar shows **how frequently that data element is needed across the 132 use cases**. We use this distribution to **prioritize what a dataset needs to have in order to be considered fit-for-purpose for oncology RWE**.
 
-The orange band (**Stage**, **-Omics**, **Dynamic disease state**, **Metastasis**) is what differentiates oncology RWE from general RWE — most workgroup modeling effort sits here.
+This is a **living analysis**. As more use cases are added and as the mix shifts toward different research questions with different data requirements, the relative priorities will move. The page will be refreshed periodically to reflect the current state of the repository.
 
-The yellow tail is highly relevant for specific use cases but does not gate release-level work.
-
-### Methodology note
-
-Each use case was independently scored on whether it requires each data element to be answerable. Scores were summed across the 132 use cases and divided by 132 to produce the proportion. Fractional scores were used where partial information would suffice. 
 
 [↑ Back to top](#use-case-repository)
