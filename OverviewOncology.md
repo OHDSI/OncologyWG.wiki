@@ -68,9 +68,9 @@ Figure 1. Inconsistent representation of metastatic NSCLC across terminologies<p
 
 Table 1. Inconsistent representation of lymph node involvement in CAP
 
-OHDSI's Solution
+**OHDSI's Solution**
 
-The [OHDSI Oncology Workgroup](https://github.com/OHDSI/OncologyWG/wiki) is collecting [analytical use cases](https://ohdsiorg.sharepoint.com/:f:/s/Workgroup-Oncology/EtmhooVBU-hLnRXjZAgL-5cBmnnjLdJrgDtjizAua9l-JA?e=QKFBHx) from the community to identify needed data elements and guide priorities for vocabulary maintenance and convention development. As a result, the Workgroup created a comprehensive data modeling convention within the OMOP CDM (1), consisting of three core components:
+The [OHDSI Oncology Workgroup](https://github.com/OHDSI/OncologyWG/wiki) is collecting [analytical use cases](https://github.com/OHDSI/OncologyWG/wiki/Use-Case-Repository) from the community to identify needed data elements and guide priorities for vocabulary maintenance and convention development. As a result, the Workgroup created a comprehensive data modeling convention within the OMOP CDM (1), consisting of three core components:
 
 -   Cancer disease model
 -   Cancer treatment model
