@@ -1,10 +1,10 @@
-# Use Case Repository
+**Use Case Repository**
 
-_Maintained by the OHDSI Oncology Workgroup 
+Maintained by the OHDSI Oncology Workgroup 
 
 This page catalogs the research use cases collected by the workgroup, the data elements each one requires, and the resulting prioritization of CDM, vocabulary, and phenotype work.
 
-**Contribute** a new use case by opening an [issue with the `use-case` label](https://github.com/OHDSI/OncologyWG/issues/new?labels=use-case), or by submitting a PR against the source spreadsheet in the repo.
+**Contribute** a new use case adding your use case to this list: [Oncology WG Use Case Repository](https://ohdsiorg.sharepoint.com/:x:/s/Workgroup-Oncology/IQCpENjR4O8qRqgXsRSObOivAQQHIXe3Kf3dkHlkCIMCb8o?e=C3kyVn).
 
 ---
 
@@ -18,7 +18,7 @@ This page catalogs the research use cases collected by the workgroup, the data e
 
 ## Use case descriptions
 
-All **132 use cases** in the order they appear in the master spreadsheet. Use the table to look up the full text of any use case referenced by `#N` in the matrix below.
+All **use cases** in the order they appear in the master spreadsheet. Use the table to look up the full text of any use case referenced by `#N` in the matrix below.
 
 | # | Use case |
 |---:|:---|
@@ -347,6 +347,6 @@ The yellow tail is highly relevant for specific use cases but does not gate rele
 
 ### Methodology note
 
-Each use case was independently scored on whether it requires each data element to be answerable. Scores were summed across the 132 use cases and divided by 132 to produce the proportion. Fractional scores were used where partial information would suffice. Source: `Use Case Repository Onc WG 2024 MASTER.xlsx`, sheet `new priorities`.
+Each use case was independently scored on whether it requires each data element to be answerable. Scores were summed across the 132 use cases and divided by 132 to produce the proportion. Fractional scores were used where partial information would suffice. 
 
 [↑ Back to top](#use-case-repository)
