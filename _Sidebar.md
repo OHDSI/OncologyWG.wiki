@@ -12,6 +12,8 @@
 
 [Instructions for Analysts](https://github.com/OHDSI/OncologyWG/wiki/RWE-Oncology)
 
+[Use Case Repository](https://github.com/OHDSI/OncologyWG/wiki/Use-Case-Repository)
+
 ### ETL
 
 [Latest Vocabularies](https://oncology.ohdsi.org/vocabularies/)
