@@ -334,7 +334,7 @@ Column headers are abbreviated — full names are listed below the table.
 
 The chart below shows the **proportion of the 132 use cases that need each data element**. Color goes from pale yellow (low priority) through orange (mid) to deep green (high priority). Sorted high → low.
 
-<img width="535" height="666" alt="priority-heatmap" src="https://github.com/user-attachments/assets/f4b569cd-7d23-47f2-ad4b-5f19b400f53b" />
+<img width="785" height="666" alt="priority-heatmap" src="https://github.com/user-attachments/assets/f4b569cd-7d23-47f2-ad4b-5f19b400f53b" />
 
 ### How to read this
 
