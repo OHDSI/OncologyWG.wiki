@@ -2,7 +2,7 @@
 
 Maintained by the OHDSI Oncology Workgroup 
 
-This page catalogs the research use cases collected by the workgroup, the data elements each one requires, and the resulting prioritization of CDM, vocabulary, and phenotype work.
+This page catalogs the research use cases collected by the workgroup, the data elements each one requires, and the resulting prioritization of the vocabulary, the development of tools and/or conventions work.
 
 **Contribute** a new use case adding your use case to this list: [Oncology WG Use Case Repository](https://ohdsiorg.sharepoint.com/:x:/s/Workgroup-Oncology/IQCpENjR4O8qRqgXsRSObOivAQQHIXe3Kf3dkHlkCIMCb8o?e=C3kyVn).
 
@@ -332,7 +332,7 @@ Column headers are abbreviated — full names are listed below the table.
 
 ## Priority heatmap
 
-The chart below shows the **proportion of the 132 use cases that need each data element**. Color goes from pale yellow (low priority) through orange (mid) to deep green (high priority). Sorted high → low.
+The chart below shows the **proportion of the 132 use cases that need each data element**. 
 
 <img width="785" height="666" alt="priority-heatmap" src="https://github.com/user-attachments/assets/f4b569cd-7d23-47f2-ad4b-5f19b400f53b" />
 
