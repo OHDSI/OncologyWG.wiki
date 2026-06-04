@@ -16,15 +16,9 @@ Group|schedule
 |Outreach/Research|Second Tue 3PM EST & Fourth Wednesday 9AM EST
 |Genomic|Second & Fourth Tue 9AM EST
 
-###   Oncology Working Group Presentation
+###   Oncology Working Group Presentation-COMING SOON
 
-[2020 OHDSI Symposium - Oncology Tutorial](https://github.com/OHDSI/OncologyWG/wiki/Oncology-Tutorial)
 
-[2020 OHDSI Symposium - Genomic Variant Harmonization Poster Presentation](https://github.com/OHDSI/OncologyWG/wiki/Genomic-Variant-Harmonization)
-
-[Bladder Cancer Study](https://github.com/OHDSI/OncologyWG/wiki/Bladder-Cancer-Study)
-
-[JCO Clinical Cancer Informatics](https://ascopubs.org/doi/10.1200/CCI.20.00079)
 
 
 
