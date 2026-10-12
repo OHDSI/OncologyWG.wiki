@@ -26,7 +26,7 @@ The first part of this document explains how you should represent data in the OM
 
 ## General instructions
 
-This guide builds on the general instructions of how to build an [OMOP CDM Version 5.4](https://ohdsi.github.io/CommonDataModel/cdm54.html), and all rules apply. But you must make special additional considerations for the CONDITION_OCCURRENCE, MEASUREMENT, PROCEDURE_OCCURRENCE and EPISODE tables.
+This guide builds on the general instructions of how to build an [OMOP CDM Version 5.5](https://ohdsi.github.io/CommonDataModel/cdm55.html), and all rules apply. But you must make special additional considerations for the CONDITION_OCCURRENCE, MEASUREMENT, PROCEDURE_OCCURRENCE and EPISODE tables.
 
 For each table, only fields requiring further attention are discussed. Do not interpret that any fields not discussed in this guide can be omitted from the model. Cancer is a dynamic disease, but relevant time frames are days, weeks and months, not minutes and hours. Therefore, fill the generic datetime with the equivalent of date fields.
 
