@@ -244,8 +244,7 @@ Only use information from the source data.
 
 **-> Nodes must be recorded in the Cancer Modifier vocabulary.**
 
-They all have concept class "Nodes". Typically, they contain a topography followed by "Lymph Nodes", like in [Pelvic Lymph Nodes](https://athena.ohdsi.org/search-terms/terms/36769961). But there are atypical concepts such as [Regional spread to lymph node](https://athena.ohdsi.org/search-terms/terms/36769269) or [Extranodal Extension (ENE)](https://athena.ohdsi.org/search-terms/terms/36770210). There is no hierarchical system of nodes, except that [Distant spread to lymph node](https://athena.ohdsi.org/search-terms/terms/36769243) is a descendant to [Metastasis](https://athena.ohdsi.org/search-terms/terms/36769180) and [Regional spread to lymph node](https://athena.ohdsi.org/search-terms/terms/36769269) and [Distant spread to lymph node](https://athena.ohdsi.org/search-terms/terms/36769243) are descendants to the generic and unspecific [Spread to lymph node](https://athena.ohdsi.org/search-terms/terms/36768587).
-
+They all have concept class "Nodes". Typically, they contain a topography followed by "Lymph Nodes", like in [Pelvic Lymph Nodes](https://athena.ohdsi.org/search-terms/terms/36769961). But there are concepts denoting whether an affected lymph node is regional to the cancer ([Regional lymph nodes](https://athena.ohdsi.org/search-terms/terms/36769269) or distant, or metastatic, ([Distant spread to lymph node](https://athena.ohdsi.org/search-terms/terms/36769243). The latter is a descendant to [Metastasis](https://athena.ohdsi.org/search-terms/terms/36769180), while all lymph nodes are descendants to the generic [Lymph nodes](https://athena.ohdsi.org/search-terms/terms/36768587). [Extranodal Extension (ENE)](https://athena.ohdsi.org/search-terms/terms/36768401) is tumor growth out of a lymph node, but not part of the lymph node Cancer Modifier class.
 <table>
 <tr>
 <td>
