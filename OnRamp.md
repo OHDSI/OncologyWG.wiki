@@ -430,7 +430,7 @@ The individual scores are all descendants of [ECOG performance status](https://a
 <p>In your source data, you will find this information:</p>
 <ul>
 <li>As a direct structured record,</li>
-<li>Inside some unstructured text containing a surgery, pathology report or discharge summary.</li>
+<li>Inside some unstructured text in a clinical note or discharge summary.</li>
 </ul>
 <p>Create Performance Status records as follows:</p>
 <ul>
