@@ -420,9 +420,7 @@ There are two sytems in use: The ECOG/Zubrod Scale (0 to 5) and the Karnofsky Pe
 
 **-> All Performance Status scores must be coded in pre-coordinated Cancer Modifier concepts.**
 
-The individual scores are all descendants of Children of [ECOG performance status] (https://athena.ohdsi.org/search-terms/terms/1345891) and [Karnofsky performance status ](https://athena.ohdsi.org/search-terms/terms/1345898). SNOMED and LOINC vocabularies also contain performance status concepts, which should not be used.
-
-https://athena.ohdsi.org/search-terms/terms?standardConcept=Standard&vocabulary=SNOMED&page=1&pageSize=15&query=%22who+performance+status+grade%22&boosts
+The individual scores are all descendants of [ECOG performance status](https://athena.ohdsi.org/search-terms/terms/1345891) and [Karnofsky performance status](https://athena.ohdsi.org/search-terms/terms/1345898), respectively. SNOMED and LOINC vocabularies also contain performance status concepts, which should not be used.
 
 <table>
 <tr>
@@ -436,7 +434,7 @@ https://athena.ohdsi.org/search-terms/terms?standardConcept=Standard&vocabulary=
 </ul>
 <p>Create Performance Status records as follows:</p>
 <ul>
-<li><p>Map this information to a standard Cancer Modifier <a href="https://athena.ohdsi.org/search-terms/terms?standardConcept=Standard&query=%22ECOG+performance+status+-+grade+">ECOG</a> or <a href="https://athena.ohdsi.org/search-terms/terms?standardConcept=Standard&query=%22Karnofsky+performance+status+-+%22">Karnofsky</a> concepts and record it in the <em>measurement_concept_id</em> field of the Measurement table. Do not use concepts from other vocabularies (LOINC, SNOMED, NAACCR etc.), even if they contain standard concepts (they will be phased out over time). If you have WHO Performance Status information in your source use the equivalent ECOG concepts.</p></li>
+<li><p>Map this information to a standard Cancer Modifier <a href="https://athena.ohdsi.org/search-terms/terms?standardConcept=Standard&query=%22ECOG+performance+status+-+grade%22">ECOG</a> or <a href="https://athena.ohdsi.org/search-terms/terms?standardConcept=Standard&query=%22Karnofsky+performance+status+-+%22">Karnofsky</a> concepts and record it in the <em>measurement_concept_id</em> field of the Measurement table. Do not use concepts from other vocabularies (LOINC, SNOMED, NAACCR etc.), even if they contain standard concepts (they will be phased out over time). If you have WHO Performance Status information in your source use the equivalent ECOG concepts.</p></li>
 <li><p><em>value_as_concept_id</em>, <em>value_as_number</em> and <em>unit_concept_id</em> fields must be NULL.</p></li>
 </ul>
 </td>
