@@ -410,6 +410,39 @@ Figure 1: OMOP Genomic concepts are organized in a hierarchical structure.
 </tr>
 </table>
 
+## Performance Status
+
+Performance status (PS) is a standard medical measure that quantifies a patient's general well-being, level of independence, and ability to perform ordinary daily activities (activities of daily living, or ADLs). It is used to predict prognosis, evaluate treatment tolerance (such as chemotherapy or surgery), adjust drug doses, and determine eligibility for clinical trials.
+
+There are two sytems in use: The ECOG/Zubrod Scale (0 to 5) and the Karnofsky Performance Status (KPS) Scale (100 to 0). The ECOG Scale is sometimes called the WHO Performance Status Scale.
+
+### Vocabularies
+
+**-> All Performance Status scores must be coded in pre-coordinated Cancer Modifier concepts.**
+
+The individual scores are all descendants of Children of [ECOG performance status] (https://athena.ohdsi.org/search-terms/terms/1345891) and [Karnofsky performance status ](https://athena.ohdsi.org/search-terms/terms/1345898). SNOMED and LOINC vocabularies also contain performance status concepts, which should not be used.
+
+https://athena.ohdsi.org/search-terms/terms?standardConcept=Standard&vocabulary=SNOMED&page=1&pageSize=15&query=%22who+performance+status+grade%22&boosts
+
+<table>
+<tr>
+<td>
+<h3>ETL guideline for Performance Status</h3>
+
+<p>In your source data, you will find this information:</p>
+<ul>
+<li>As a direct structured record,</li>
+<li>Inside some unstructured text containing a surgery, pathology report or discharge summary.</li>
+</ul>
+<p>Create Performance Status records as follows:</p>
+<ul>
+<li><p>Map this information to a standard Cancer Modifier <a href="https://athena.ohdsi.org/search-terms/terms?standardConcept=Standard&query=%22ECOG+performance+status+-+grade+">ECOG</a> or <a href="https://athena.ohdsi.org/search-terms/terms?standardConcept=Standard&query=%22Karnofsky+performance+status+-+%22">Karnofsky</a> concepts and record it in the <em>measurement_concept_id</em> field of the Measurement table. Do not use concepts from other vocabularies (LOINC, SNOMED, NAACCR etc.), even if they contain standard concepts (they will be phased out over time). If you have WHO Performance Status information in your source use the equivalent ECOG concepts.</p></li>
+<li><p><em>value_as_concept_id</em>, <em>value_as_number</em> and <em>unit_concept_id</em> fields must be NULL.</p></li>
+</ul>
+</td>
+</tr>
+</table>
+
 ## Other Cancer Modifiers
 
 There are a few more Cancer Modifiers, who are not often used in RWE use cases. All of this information is usually provided with pathology lab reports.
