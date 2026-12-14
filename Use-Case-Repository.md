@@ -4,6 +4,8 @@ Maintained by the OHDSI Oncology Workgroup
 
 This page catalogs the research use cases collected by the workgroup, the data elements each one requires, and the resulting prioritization of the vocabulary, the development of tools and/or conventions work.
 
+**Regulatory indications.** Alongside the community use cases, we mapped every FDA (2000 to 2026) and EMA oncology indication to the data elements needed to identify its patients, and checked each element against the OnRamp. See [Regulatory indications vs OnRamp](Regulatory-Indications) for the summary and the [interactive explorer](https://ohdsi.github.io/OncologyWG/regulatory-indications/).
+
 **Contribute** a new use case adding your use case to this list: [Oncology WG Use Case Repository](https://ohdsiorg.sharepoint.com/:x:/s/Workgroup-Oncology/IQCpENjR4O8qRqgXsRSObOivAQQHIXe3Kf3dkHlkCIMCb8o?e=C3kyVn).
 
 ---
